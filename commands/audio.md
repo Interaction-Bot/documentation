@@ -4,9 +4,9 @@ description: The voice commands of Interaction Bot - text to speech, transcripti
 
 # Audio commands
 
-`<arg>` is a required option, `[arg]` an optional one. The **Needs** column tells what a command needs: **Vote** = your own [top.gg](https://top.gg/bot/893494390142697493/vote) vote in the last 24 hours, or a server with [Premium](../premium/premium.md); **Premium** = the command, or one of its options, needs a server with Premium.
+`<arg>` is a required option, `[arg]` an optional one. The **Needs** column tells what a command needs: **Voice time** = the daily voice time of the server, which all the voice features share (30 minutes a day, 1 hour on a day with a [top.gg](https://top.gg/bot/893494390142697493/vote) vote, unlimited with [Premium](../premium/premium.md)); **Premium** = the command, or one of its options, needs a server with Premium.
 
-The daily limits (text to speech, transcription and recording time) are explained in [Limits and privacy](../audio/limits-and-privacy.md). The settings of the voice features are on the dashboard, in the **Audio & AI** section: [Transcription](../website/dashboard/speech-to-text.md), [Text to speech](../website/dashboard/tts-channels.md), [FAQ](../website/dashboard/faq.md), [Voice recording](../website/dashboard/voice-recording.md) and [Temp voice](../website/dashboard/temp-voice.md).
+The daily voice time (text to speech, transcription and recording) is explained in [Limits and privacy](../audio/limits-and-privacy.md). The settings of the voice features are on the dashboard, in the **Audio & AI** section: [Transcription](../website/dashboard/speech-to-text.md), [Text to speech](../website/dashboard/tts-channels.md), [FAQ](../website/dashboard/faq.md), [Voice recording](../website/dashboard/voice-recording.md) and [Temp voice](../website/dashboard/temp-voice.md).
 
 ## Text to speech and voice connection
 
@@ -16,8 +16,8 @@ See [Voice](../audio/voice.md) and [Voices and voice cloning](../audio/voices-an
 | --- | --- | --- |
 | `/connect [channel]` | Connects the bot to a voice channel. | — |
 | `/disconnect` | Disconnects the bot from the voice channel. | — |
-| `/tts say <query> [language] [voice]` | Sends a message in your voice channel. The language is detected when you leave it empty. | Vote |
-| `/tts start` | Joins your voice channel and reads the messages of this chat aloud. | Vote |
+| `/tts say <query> [language] [voice]` | Sends a message in your voice channel. The language is detected when you leave it empty. | Voice time |
+| `/tts start` | Joins your voice channel and reads the messages of this chat aloud. | Voice time |
 | `/tts stop` | Leaves the voice channel, ends the session and cuts the speech in progress. | — |
 | `/tts voice [voice] [reset]` | Chooses your voice, for all your messages. Without a voice, it shows yours. `reset` gives you an automatic voice again. | — |
 | `/tts clone create <audio> <name>` | Creates a voice from a recording of your voice. | Premium |
@@ -34,11 +34,11 @@ See [Voice](../audio/voice.md#transcription-speech-to-text) and [Live transcript
 
 | Command | Description | Needs |
 | --- | --- | --- |
-| `/transcribe start [channel] [language] [translate-to] [style]` | Transcribes a voice channel: what is said is posted in a text channel. `style` is `Webhook` (the default, as the speaker), `Message` or `Embed`. | Vote, Premium |
-| `/transcribe live` | Opens the live transcription (the [Activity](../audio/live-transcription.md)) of your voice channel. | Vote, Premium |
+| `/transcribe start [channel] [language] [translate-to] [style]` | Transcribes a voice channel: what is said is posted in a text channel. `style` is `Webhook` (the default, as the speaker), `Message` or `Embed`. | Voice time, Premium |
+| `/transcribe live` | Opens the live transcription (the [Activity](../audio/live-transcription.md)) of your voice channel. | Voice time, Premium |
 | `/transcribe stop` | Stops the transcription. | — |
 
-With a server with Premium, the transcription needs no vote. The options `translate-to` (translation of what is said) and the Activity with live translation are for Premium servers.
+The transcription needs no vote from the member who runs it. The options `translate-to` (translation of what is said) and the Activity with live translation are for Premium servers.
 
 ## Recording
 
@@ -46,7 +46,7 @@ See [Voice recording](../audio/recording.md).
 
 | Command | Description | Needs |
 | --- | --- | --- |
-| `/record start [continuous]` | Records the voice channel you are in. `continuous` keeps the recording when the channel is empty (up to 24 hours, Premium). | Vote, Premium |
+| `/record start [continuous]` | Records the voice channel you are in. `continuous` keeps the recording when the channel is empty (up to 24 hours, Premium). | Voice time, Premium |
 | `/record stop` | Stops the recording of the server. | — |
 | `/record note <message>` | Adds a timestamped note (200 characters at most) to the running recording. | — |
 | `/record list` | Lists your recordings on this server, with their links. This answer is private. | — |
@@ -104,7 +104,7 @@ See [Limits and privacy](../audio/limits-and-privacy.md).
 
 | Command | Description | Needs |
 | --- | --- | --- |
-| `/limits` | Shows the daily audio limits of the server. | — |
+| `/limits` | Shows the daily voice time of the server. | — |
 | `/privacy` | Shows what the bot keeps about you, and your opt-out. | — |
 
 The vote reminder (`/reminder`) and the other general commands are on the [General](general.md) page.

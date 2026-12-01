@@ -57,7 +57,7 @@ When a member edits a message that was translated, its translations are edited t
 
 ### Vote and promo messages
 
-When a voice feature is locked, the bot invites the members to vote on top.gg. Turn this switch off to hide these messages. (The private reminder that followed a command once a day is no longer sent since 27 November 2026.) The vote is still required to use the voice features, so a locked feature stays silent. It is on by default.
+When the free voice time of the server is used up for the day, the bot invites the members to vote on top.gg. A vote gives the server 1 hour of voice time for the day. Turn this switch off to hide these messages. The vote is not required to use the voice features. It is on by default.
 
 ### Leave the voice channel
 
@@ -69,7 +69,7 @@ The bot leaves a voice channel as soon as no feature uses it any more: text to s
 | After 1, 5, 15 or 30 minutes | |
 | After 1 hour | |
 
-If someone comes back before the end of the delay, the bot stays. A **continuous recording** (Premium) goes on in an empty channel, within its 24 hours. The daily limits of each feature still apply. The AI setup can change this setting too.
+If someone comes back before the end of the delay, the bot stays. A **continuous recording** (Premium) goes on in an empty channel, within its 24 hours. The daily voice time of the server still applies. The AI setup can change this setting too.
 
 ## Your feedback
 

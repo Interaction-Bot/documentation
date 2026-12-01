@@ -24,7 +24,7 @@ Each card shows the command with its usage, a description in the language of the
 Badges tell what a command needs:
 
 * **Premium**: a Premium server is needed for the command or for one of its options, see [Premium](../premium/premium.md).
-* **Vote**: a recent [top.gg](https://top.gg/bot/893494390142697493/vote) vote is needed, see [Limits and privacy](../audio/limits-and-privacy.md).
+* **Voice time**: the command uses the daily voice time of the server. A recent [top.gg](https://top.gg/bot/893494390142697493/vote) vote adds time for the day, see [Limits and privacy](../audio/limits-and-privacy.md).
 * **Manage Server**: only the members with this permission can use the command.
 
 The same commands are described in this documentation: [All commands](../commands/all-commands.md), with the details of the [audio commands](../commands/audio.md) and of the [general commands](../commands/general.md).

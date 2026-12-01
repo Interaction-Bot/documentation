@@ -55,14 +55,11 @@ The comparison below is the one of the Premium page of the website. The limits a
 
 | Feature | Free | Premium |
 | --- | --- | --- |
-| Transcription time per day | 30 min | 3 h |
-| Speech to text without a top.gg vote | No | Yes |
+| Voice time per day, shared by reading, transcription and recording | 30 minutes, or 1 hour with a top.gg vote | Unlimited |
 | Most accurate transcription model | No | Yes |
 | Transcription rules | 1 | 25 (3 per voice channel) |
 | Speech to text translation | No | Yes |
 | Live translation in the Activity | No | Yes |
-| Text to speech time per day | 30 min | 3 h |
-| Text to speech without a top.gg vote | No | Yes |
 | Text to speech rules (channels, categories, whole server) | 5 | 25 |
 | Translation before reading aloud | No | Yes |
 | Bot's translations read aloud | No | Yes |
@@ -74,8 +71,7 @@ The comparison below is the one of the Premium page of the website. The limits a
 
 | Feature | Free | Premium |
 | --- | --- | --- |
-| Recording time per day | 1 h 45 | 6 h |
-| Recording without a top.gg vote | No | Yes |
+| Recording per day | Included in the voice time | 6 hours |
 | Continuous mode (up to 24 h, even in an empty channel) | No | Yes |
 | Automatic recording | No | Yes |
 | Recordings kept available for | 24 h | 7 days |
@@ -100,11 +96,11 @@ These features are available without Premium, on every server:
 * the [invite tracker](../management/invite-tracker.md), including the pinned leaderboards;
 * the [honeypot](../management/honeypot.md) and the event log;
 * the [temporary voice channels](../audio/tempvoice.md), except the fallback categories;
-* the [voice messages](../audio/voice-messages.md) transcription, within the quota and the duration above;
+* the [voice messages](../audio/voice-messages.md) transcription, within the daily voice time and the duration above;
 * the [AI setup](../management/ai-setup.md), within its free daily requests;
 * the personal language, the [user app](../commands/user-app.md) and the live transcription Activity (without its live translation).
 
-On a free server, each member who voted for the bot on top.gg in the last 24 hours can use speech to text, text to speech and recording. No vote is needed during the first 24 hours after the bot is added to a server. See [Limits and privacy](../audio/limits-and-privacy.md).
+On a free server, every voice feature (reading aloud, transcription and recording) shares one daily voice time of 30 minutes. A vote on top.gg from someone in the voice channel, or from the person who runs the command, gives the server 1 hour for the day. Premium removes the voice time limit, and recording is then limited to 6 hours a day. See [Limits and privacy](../audio/limits-and-privacy.md).
 
 Example: with the role @french translated into English, Japanese, Brazilian and Spanish, a message of a member with this role produces 4 translations. A free server is limited to 3 translations per message, a Premium server to 20. The warning shown when the limit is exceeded is explained on the [Overview](../website/dashboard/overview.md) page.
 
