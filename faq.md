@@ -22,7 +22,7 @@ Yes, install it on your Discord account (**Add to my account** on the [Account p
 100 languages. Run `/languages` to list them.
 
 ### Is the bot free?
-Yes. The features are free, with limits: translation, the honeypot, the event log, the invite tracker, welcome messages, temporary voice channels and the AI setup. [Premium](premium/premium.md) is optional and raises the limits (rules, languages per rule, translations per message, voice without a vote, FAQ, AI requests...) and unlocks a few options, such as the bot profile.
+Yes. The features are free, with limits: translation, the honeypot, the event log, the invite tracker, welcome messages, temporary voice channels and the AI setup. [Premium](premium/premium.md) is optional and raises the limits (rules, languages per rule, translations per message, unlimited voice time, FAQ, AI requests...) and unlocks a few options, such as the bot profile.
 
 ## Translation
 
@@ -50,10 +50,10 @@ Members with the *Manage Server* or *Administrator* permission of the server can
 ## Voice
 
 ### How do I use `/tts say` or `/connect`?
-On a Premium server these commands work without a vote. On other servers, they need your own [top.gg vote](https://top.gg/bot/893494390142697493/vote) in the last 24 hours (the vote of another member does not count). No vote is needed during the first 24 hours after the bot is added to a server. See [Voice](audio/voice.md).
+These commands need no vote. They use the daily voice time of the server: 30 minutes a day on a free server, 1 hour on a day when someone in the voice channel, or the person who runs the command, has voted on [top.gg](https://top.gg/bot/893494390142697493/vote) in the last 24 hours, and unlimited on Premium. See [Voice](audio/voice.md).
 
 ### How long can a transcription last?
-The limit is per server: 30 minutes per day on a free server, 3 hours per day on Premium. The time of all the transcriptions adds up. The "day" is the UTC calendar day: the counter starts again at midnight UTC. When the time is used up, the bot leaves the voice channel and says when it can transcribe again. See [Daily time and stop](audio/voice.md#daily-time-and-stop).
+The limit is per server, and it is shared with reading aloud and recording: 30 minutes per day on a free server, 1 hour on a day with a vote on top.gg, and unlimited on Premium. The "day" is the UTC calendar day: the counter starts again at midnight UTC. Five minutes before the end, the server is warned. When the time is used up, the transcription stops. See [Daily time and stop](audio/voice.md#daily-time-and-stop).
 
 ## FAQ feature
 

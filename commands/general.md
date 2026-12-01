@@ -14,7 +14,7 @@ These commands are not about one feature. The complete list of every command is 
 | `/dashboard` 👤 | Sends the link to the dashboard. | Everybody |
 | `/premium add [guild-id]` | Gives Premium to a server with one of your slots. See [Usage](../premium/usage.md). | Everybody |
 | `/premium remove [guild-id]` | Removes Premium from a server. See [Usage](../premium/usage.md). | Everybody |
-| `/limits` | The daily audio limits of the server. | Everybody |
+| `/limits` | The daily voice time of the server. | Everybody |
 | `/privacy` 👤 | What the bot keeps about you, and your opt-out. | Everybody |
 | `/reminder <enable>` 👤 | Turns on or off the reminder to vote for the bot on top.gg. | Everybody |
 | `/about` | Information about the bot. | Everybody |
@@ -54,7 +54,7 @@ The bot has no configuration command. Everything is set up on the [dashboard](..
 ## Premium and limits
 
 * `/premium add` and `/premium remove` turn Premium on and off for a server. The offers and the slots are explained in [Premium](../premium/premium.md) and [Usage](../premium/usage.md).
-* `/limits` shows how much of the daily transcription, text to speech and recording time the server has used. The limits start again every day at midnight UTC. See [Limits and privacy](../audio/limits-and-privacy.md).
+* `/limits` shows how much of the daily voice time the server has used, and what is left. Reading aloud, transcription and recording share this time. It starts again every day at midnight UTC. See [Limits and privacy](../audio/limits-and-privacy.md).
 
 ## Privacy
 
@@ -62,7 +62,7 @@ The bot has no configuration command. Everything is set up on the [dashboard](..
 
 ## Vote reminder
 
-Some voice features need a vote for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote), unless the server has Premium. A vote is valid for 24 hours, and the vote of one member of a server unlocks these features for everyone in that server.
+A vote for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote) gives the server 1 hour of voice time for the day, instead of 30 minutes. A vote is valid for 24 hours, and it counts when it comes from someone in the voice channel, or from the person who runs the command. Premium makes the voice time unlimited.
 
 `/reminder enable:True` asks the bot to send you a private message, once a day, as long as your last vote is more than 24 hours old. `/reminder enable:False` turns it off. The setting is personal: it applies on every server. The same switch is on the [Account page](../website/dashboard/account.md).
 

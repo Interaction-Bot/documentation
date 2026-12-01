@@ -19,7 +19,7 @@ The bot reads text with a **voice**. A voice is chosen from the **catalogue** of
 | List and delete your cloned voices (`/tts clone list`, `/tts clone delete`) | Yes, for the voices you already have | Yes |
 | Use a cloned voice | No | Yes, see [Who can create and use a cloned voice](#who-can-create-and-use-a-cloned-voice) |
 
-Voice features need a **premium server** or a **vote on [top.gg](https://top.gg/bot/893494390142697493/vote)**, as described in [Access](voice.md#access). `/tts voice` and the `/tts clone` commands need no vote. `/tts say` needs a premium server, or a vote from a member of the server.
+The voice features use the **daily voice time** of the server, as described in [Access](voice.md#access). `/tts voice` and the `/tts clone` commands need no vote. `/tts say` uses the daily voice time of the server.
 
 {% hint style="info" %}
 The voices come from the speech service. When the service does not answer, the last catalogue known is used, and a cloning request can be refused for the moment. Try again later.
@@ -137,7 +137,7 @@ Members with the *Manage Server* permission are always allowed.
 ## Limits
 
 * **Five cloned voices** per member.
-* **Daily time**: each text read aloud counts towards the **text to speech time of the server**, cloned voices included: 30 minutes per day on a free server, 3 hours on a premium server, starting again at midnight UTC. See [Voice](voice.md) for the other limits.
+* **Daily time**: each text read aloud counts towards the **daily voice time of the server**, cloned voices included: 30 minutes per day on a free server, 1 hour on a day with a vote on top.gg, and unlimited on Premium, starting again at midnight UTC. See [Voice](voice.md) for the other limits.
 * **Cooldowns**: `/tts clone create` once every 15 seconds per member; the other voice commands have a short cooldown too. On the website, 30 seconds between two attempts.
 
 ## Troubleshooting

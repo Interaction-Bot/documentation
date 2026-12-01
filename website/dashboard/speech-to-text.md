@@ -56,9 +56,9 @@ When there are unsaved changes, the bar at the bottom of the page offers **Save*
 | Rules that listen to the same voice channel | 3 at most | 3 at most |
 | Places a voice channel is posted to at once | 1 | 3 |
 | Translation of the transcription | No | Yes |
-| Daily transcription time (per server, UTC day) | 30 minutes | 3 hours |
+| Daily voice time, shared with reading aloud and recording (per server, UTC day) | 30 minutes, or 1 hour on a day with a vote | Unlimited |
 
-Voice features need a premium server, or a [top.gg vote](https://top.gg/bot/893494390142697493/vote) in the last 24 hours: for an automatic transcription, from someone in the voice channel; for a command, from the person who runs it. A session stops when the daily time is used up, and the bot leaves the voice channel. The rules are explained in [Transcription](../../audio/voice.md#automatic-transcription).
+The transcription uses the daily voice time of the server, and needs no vote from a member. A [top.gg vote](https://top.gg/bot/893494390142697493/vote) in the last 24 hours, from someone in the voice channel or from the person who runs the command, adds 1 hour for the day. A session stops when the daily voice time is used up, and the bot leaves the voice channel. The rules are explained in [Transcription](../../audio/voice.md#automatic-transcription).
 
 ## Live transcription (Activity)
 
