@@ -57,7 +57,7 @@ When a member edits a message that was translated, its translations are edited t
 
 ### Vote and promo messages
 
-When the free voice time of the server is used up for the day, the bot invites the members to vote on top.gg. A vote gives the server 1 hour of voice time for the day. Turn this switch off to hide these messages. The vote is not required to use the voice features. It is on by default.
+Once a day, after a command, the bot can remind a member that a vote on top.gg gives every Premium voice and transcription with no time limit for 24 hours. Turn this switch off to hide this reminder. The vote is never required to use the voice features. When a limit is reached, the bot still explains it, with the vote and Premium buttons. It is on by default.
 
 ### Leave the voice channel
 
@@ -69,7 +69,7 @@ The bot leaves a voice channel as soon as no feature uses it any more: text to s
 | After 1, 5, 15 or 30 minutes | |
 | After 1 hour | |
 
-If someone comes back before the end of the delay, the bot stays. A **continuous recording** (Premium) goes on in an empty channel, within its 24 hours. The daily voice time of the server still applies. The AI setup can change this setting too.
+If someone comes back before the end of the delay, the bot stays. A **continuous recording** (Premium) goes on in an empty channel, within its 24 hours. The AI setup can change this setting too.
 
 ## Your feedback
 

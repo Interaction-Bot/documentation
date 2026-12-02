@@ -53,9 +53,14 @@ The comparison below is the one of the Premium page of the website. The limits a
 
 ### Voice
 
+A **top.gg vote**, which lasts 24 hours, also gives the 20 Premium voices and removes the time limit of a transcription session. See [Limits and privacy](../audio/limits-and-privacy.md#voice-limits-by-plan).
+
 | Feature | Free | Premium |
 | --- | --- | --- |
-| Voice time per day, shared by reading, transcription and recording | 30 minutes, or 1 hour with a top.gg vote | Unlimited |
+| Voices | 2 standard voices | All voices, and cloned voices |
+| Reading aloud (`/tts say`, `/tts start`, TTS channels) | Unlimited, 60 seconds per message | Unlimited, up to 2 minutes per message, with priority |
+| Transcription session (`/transcribe`) | 2 hours, then stopped. Start again to go on. | No time limit |
+| People transcribed at the same time | 5 | 25 |
 | Most accurate transcription model | No | Yes |
 | Transcription rules | 1 | 25 (3 per voice channel) |
 | Speech to text translation | No | Yes |
@@ -71,11 +76,11 @@ The comparison below is the one of the Premium page of the website. The limits a
 
 | Feature | Free | Premium |
 | --- | --- | --- |
-| Recording per day | Included in the voice time | 6 hours |
+| Length of one recording | 6 hours | 24 hours |
 | Continuous mode (up to 24 h, even in an empty channel) | No | Yes |
 | Automatic recording | No | Yes |
-| Recordings kept available for | 24 h | 7 days |
-| Transcription of recordings | 1 per month | 1 per day |
+| Recordings kept available for | 7 days | 30 days |
+| Transcription of recordings | 1 per month | Up to 6 hours of recording per day |
 
 ### Management
 
@@ -96,11 +101,11 @@ These features are available without Premium, on every server:
 * the [invite tracker](../management/invite-tracker.md), including the pinned leaderboards;
 * the [honeypot](../management/honeypot.md) and the event log;
 * the [temporary voice channels](../audio/tempvoice.md), except the fallback categories;
-* the [voice messages](../audio/voice-messages.md) transcription, within the daily voice time and the duration above;
+* the [voice messages](../audio/voice-messages.md) transcription, within the length limits above;
 * the [AI setup](../management/ai-setup.md), within its free daily requests;
 * the personal language, the [user app](../commands/user-app.md) and the live transcription Activity (without its live translation).
 
-On a free server, every voice feature (reading aloud, transcription and recording) shares one daily voice time of 30 minutes. A vote on top.gg from someone in the voice channel, or from the person who runs the command, gives the server 1 hour for the day. Premium removes the voice time limit, and recording is then limited to 6 hours a day. See [Limits and privacy](../audio/limits-and-privacy.md).
+On a free server, reading aloud is free and unlimited, and a transcription session lasts 2 hours. A vote on top.gg, from someone in the voice channel or from the person who runs the command, removes the session limit and unlocks the Premium voices for 24 hours. Premium raises the length and the retention of the recordings, and the transcriptions of recordings. See [Limits and privacy](../audio/limits-and-privacy.md).
 
 Example: with the role @french translated into English, Japanese, Brazilian and Spanish, a message of a member with this role produces 4 translations. A free server is limited to 3 translations per message, a Premium server to 20. The warning shown when the limit is exceeded is explained on the [Overview](../website/dashboard/overview.md) page.
 

@@ -7,11 +7,11 @@ description: The bot does not join, does not speak, or does not transcribe? Chec
 ## Quick checklist
 
 1. **Does the bot have *Connect* and *Speak*** in the voice channel? See [Permissions](voice.md#permissions).
-2. **Is the feature allowed?** The reading, the transcription and the recording use the daily voice time of the server, which is 30 minutes a day on a free server, 1 hour on a day when someone has voted on top.gg, and unlimited on Premium. Starting the live transcription from the Activity also needs *Manage Server*. `/connect`, `/tts voice` and `/tts clone` need no vote. See [Access](voice.md#access).
+2. **Is the feature allowed by the plan?** Reading aloud is free and unlimited. A free server has transcription sessions of 2 hours, and the free voices are Emily and Ethan. A [top.gg](https://top.gg/bot/893494390142697493/vote) vote or Premium unlocks more, see [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan). Starting the live transcription from the Activity also needs *Manage Server*. `/connect`, `/tts voice` and `/tts clone` need no vote. See [Access](voice.md#access).
 3. **Is the bot already busy?** It can be connected to another voice channel of the server, or already transcribing.
 4. **Is the text short enough?** `/tts say` refuses texts over 500 characters.
 5. **Is the bot still in the channel?** It leaves when no feature uses it any more, and when nobody is left in the channel for the delay of the server (30 seconds by default, see [Leave the voice channel](../website/dashboard/overview.md#leave-the-voice-channel)).
-6. **Is the daily voice time used up?** `/limits` shows the voice time left for the day, and when it resets (midnight UTC).
+6. **Is the limit of the plan reached?** `/limits` shows what the server can do now: free, with a vote, or with Premium.
 
 ## Permissions
 
@@ -41,9 +41,8 @@ These are the messages the bot shows, with the exact text.
 | *⛔ I'm not connected to this voice channel.* | `/disconnect` was run with a channel the bot is not in. |
 | *⛔ Nobody is in that voice channel. Join it yourself, or choose a channel where other members are.* | `/connect` was given an empty channel. |
 | *⛔ I can't join a voice channel that you can't join yourself.* | `/connect` was given a channel you cannot join. |
-| *This server's free voice time is over for today. The counter starts again ...* | The daily voice time of the server is used up. A vote on [top.gg](https://top.gg/bot/893494390142697493/vote) adds 1 hour for the day, and Premium makes the voice time unlimited. The counter starts again at midnight UTC. |
-| *Thanks for voting! Voice time goes on up to 1 hour today.* | A vote was counted: the voice time goes on up to 1 hour for the day. |
-| *5 minutes of voice time are left today.* | Five minutes before the end, the text channel gets this warning, in writing and out loud. Vote on top.gg to keep going up to 1 hour, or use Premium for unlimited voice time. |
+| The bot explains that a limit is reached, with a **Premium** button, and a **Vote** button when a vote is enough | The feature is limited on this plan. Use the **Vote** button, which lasts 24 hours, or the **Premium** button. See [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan). |
+| A warning five minutes before the end of a transcription session on a free server, or of a recording | Written in the text channel, and said out loud. Start the transcription again to go on, or use a vote or Premium. |
 | *⛔ You are on cooldown. Try again in {time} seconds.* | The voice commands have a short cooldown per member: 5 seconds for `/tts say` and `/tts start`, 3 seconds for `/tts stop` and `/tts voice`. Wait and run the command again. |
 | *⛔ The text is too long (maximum 500 characters).* | `/tts say` accepts 500 characters at most. Split the text. |
 | *⛔ Too many texts are waiting to be read, please wait a moment.* | The queue of 5 texts is full. Wait, or use `/tts stop`. |
@@ -52,13 +51,10 @@ These are the messages the bot shows, with the exact text.
 | *⛔ This language is currently not supported by the bot.* | The language name was not recognised. Pick it from the suggestions of the option. |
 | *⛔ I'm already transcribing a voice channel.* | A transcription is already running on the server. Stop it with `/transcribe stop`. |
 | *⛔ Too many voice channels are being transcribed right now, please try again in a few minutes.* | The bot is at its limit of simultaneous transcriptions. Try again later. |
-| *⛔ You do not have permission to execute this command.* | `/transcribe stop` was run by a member who may not stop it. See [Daily time and stop](voice.md#daily-time-and-stop). |
+| *⛔ You do not have permission to execute this command.* | `/transcribe stop` was run by a member who may not stop it. See [Session length and stop](voice.md#session-length-and-stop). |
 | *⛔ I am missing permissions in #channel: I need to send messages there (and to embed links in the embed style). Please give them to me or choose another style.* | The bot cannot post in the chosen channel. Fix the permissions or change the style. |
 | *⛔ The translation of the transcription is reserved for premium servers. Get premium or start the transcription without `translate-to`.* | `translate-to` needs a premium server. Start the transcription without it. |
 | *✅ The transcription has been stopped.* | The transcription ended: stopped by a member, or the bot left the channel. |
-| *This server has used all its daily voice time. It resets ...* | The voice time of the day is used up. Free servers get 30 minutes, or 1 hour after a vote. Premium servers have no time limit. The counter starts again at midnight UTC. |
-| *⏹️ The transcription has stopped: the daily limit is reached.* | The voice time of the server was used up during the transcription. The bot leaves the voice channel. |
-| *This server has used all its daily voice time. It resets ...* | The voice time of the day is used up, for reading aloud too. The limit is 30 minutes free, 1 hour after a vote, and unlimited on Premium, reset at midnight UTC. A warning is posted 5 minutes before the end. `/limits` shows the usage of the server. |
 | *⛔ I'm not able to use the speech recognition api.* | The speech service failed 5 times in a row, so the transcription stopped. Try again later. |
 | *⛔ I am already reading in another voice channel.* | The bot is connected to another voice channel of the server and you are in a different one. Use `/tts stop` first, or join its channel. |
 | *⛔ You are not allowed to use this on this server.* | The member lacks the *Start and stop* permission (or *Choose a voice*, for `/tts voice`). |
@@ -75,11 +71,11 @@ These are the messages the bot shows, with the exact text.
 | `/tts say` speaks in another voice channel | `/tts say` reads in the voice channel where the bot already is, when you are not in a voice channel. If you are in another one, the command refuses (*I am already reading in another voice channel.*). Use `/tts stop` (or `/disconnect`) first, then `/tts say`. |
 | The bot does not read a TTS rule message | Check that the author is in a voice channel (unless the rule has a destination), that the message has text, and that it does not start with `/`, `!`, `.` or `$`. Check that the rule is not paused, and that the **Only members whose mic is muted** option does not hide the author. The bot also ignores a member who posts 5 messages with an average gap under 1.5 seconds (for 10 seconds). Check the **voice channel for reading** of the rule: the message is read there, and only when someone is in that channel. |
 | A TTS message is read in the wrong language | Set the **Language** of the rule on the dashboard. Automatic detection is used when none is set. |
-| Automatic transcription does not start | A permission is missing (nothing is posted), the daily voice time of the server is used up, the bot is busy in another voice channel or already transcribing, or the member joined a voice channel that no rule covers. |
+| Automatic transcription does not start | A permission is missing (nothing is posted), the bot is busy in another voice channel or already transcribing, or the member joined a voice channel that no rule covers. |
 | Only some words are transcribed | Very short sounds, quiet sounds and noise are ignored. Speak closer to the microphone, and avoid overlapping voices. The speech service may also skip unclear parts. |
 | Transcriptions are plain messages, not webhooks | The bot lacks **Manage Webhooks** in that channel. Give it the permission, or choose the *message* style. |
 | The translation is not posted | Translation is premium only. On a premium server, the original text is posted when the translation fails. |
-| The transcription stops by itself | The daily voice time of the server was used up. Free servers get 30 minutes, 1 hour after a vote, and Premium is unlimited. The day is counted in UTC. The bot was disconnected, or the speech service failed 5 times in a row. |
+| The transcription stops by itself | On a free server, a session lasts 2 hours: start it again to go on. A [vote](limits-and-privacy.md#how-a-vote-works) removes the time limit, and Premium raises the number of people transcribed. Otherwise, the bot was disconnected, or the speech service failed 5 times in a row. |
 | The language of the speech is wrong | Set the **Language** of the rule on the [Transcription](../website/dashboard/speech-to-text.md) page, or leave it on automatic detection. |
 | The live view (`/transcribe live`) does not open, or says *Connecting to Discord…* forever | See [Live transcription: Troubleshooting](live-transcription.md#troubleshooting). |
 | My cloned voice is not used | Creating and using a cloned voice need Premium. The server may refuse them (*Cloned voices allowed*). See [Voices and cloning](voices-and-cloning.md#who-can-create-and-use-a-cloned-voice). |

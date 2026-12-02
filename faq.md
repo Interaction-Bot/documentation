@@ -22,7 +22,7 @@ Yes, install it on your Discord account (**Add to my account** on the [Account p
 100 languages. Run `/languages` to list them.
 
 ### Is the bot free?
-Yes. The features are free, with limits: translation, the honeypot, the event log, the invite tracker, welcome messages, temporary voice channels and the AI setup. [Premium](premium/premium.md) is optional and raises the limits (rules, languages per rule, translations per message, unlimited voice time, FAQ, AI requests...) and unlocks a few options, such as the bot profile.
+Yes. The features are free, with limits: translation, the honeypot, the event log, the invite tracker, welcome messages, temporary voice channels and the AI setup. [Premium](premium/premium.md) is optional and raises the limits (rules, languages per rule, translations per message, voice features, FAQ, AI requests...) and unlocks a few options, such as the bot profile.
 
 ## Translation
 
@@ -50,10 +50,10 @@ Members with the *Manage Server* or *Administrator* permission of the server can
 ## Voice
 
 ### How do I use `/tts say` or `/connect`?
-These commands need no vote. They use the daily voice time of the server: 30 minutes a day on a free server, 1 hour on a day when someone in the voice channel, or the person who runs the command, has voted on [top.gg](https://top.gg/bot/893494390142697493/vote) in the last 24 hours, and unlimited on Premium. See [Voice](audio/voice.md).
+These commands need no vote. Reading aloud is free and unlimited on every server, with two standard voices. A vote on [top.gg](https://top.gg/bot/893494390142697493/vote) unlocks the 20 Premium voices for 24 hours, and [Premium](premium/premium.md) unlocks all voices and cloned voices. See [Voice](audio/voice.md).
 
 ### How long can a transcription last?
-The limit is per server, and it is shared with reading aloud and recording: 30 minutes per day on a free server, 1 hour on a day with a vote on top.gg, and unlimited on Premium. The "day" is the UTC calendar day: the counter starts again at midnight UTC. Five minutes before the end, the server is warned. When the time is used up, the transcription stops. See [Daily time and stop](audio/voice.md#daily-time-and-stop).
+On a free server, a transcription session lasts 2 hours. Five minutes before the end, the server is warned. Then the transcription stops, and you can start it again. A [top.gg](https://top.gg/bot/893494390142697493/vote) vote, valid for 24 hours, removes the time limit. [Premium](premium/premium.md) raises the number of people transcribed at the same time, up to 25. See [Session length and stop](audio/voice.md#session-length-and-stop).
 
 ## FAQ feature
 

@@ -12,14 +12,20 @@ The bot reads text with a **voice**. A voice is chosen from the **catalogue** of
 
 ## Access
 
-| Feature | Free | Premium |
-| --- | --- | --- |
-| Choose a voice from the catalogue (`/tts voice`) | Yes, if the server allows it | Yes, if the server allows it |
-| Create a cloned voice (`/tts clone create`) | No | Yes, up to **5 voices** |
-| List and delete your cloned voices (`/tts clone list`, `/tts clone delete`) | Yes, for the voices you already have | Yes |
-| Use a cloned voice | No | Yes, see [Who can create and use a cloned voice](#who-can-create-and-use-a-cloned-voice) |
+| Feature | Free | With a vote | Premium |
+| --- | --- | --- | --- |
+| Standard voices, Emily and Ethan (`/tts voice`) | Yes, if the server allows it | Yes, if the server allows it | Yes, if the server allows it |
+| Premium voices, the 20 voices of the catalogue (`/tts voice`) | No. The choice is saved, and the bot reads with a standard voice. | Yes, for 24 hours after a vote | Yes, if the server allows it |
+| Create a cloned voice (`/tts clone create`) | No | No | Yes, up to **5 voices** |
+| List and delete your cloned voices (`/tts clone list`, `/tts clone delete`) | Yes, for the voices you already have | Yes, for the voices you already have | Yes |
+| Use a cloned voice | No | No | Yes, see [Who can create and use a cloned voice](#who-can-create-and-use-a-cloned-voice) |
 
-The voice features use the **daily voice time** of the server, as described in [Access](voice.md#access). `/tts voice` and the `/tts clone` commands need no vote. `/tts say` uses the daily voice time of the server.
+`/tts voice` and the `/tts clone` commands need no vote. Reading aloud is free and unlimited, see [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan).
+
+### Premium voices and votes
+
+* A Premium voice chosen on a free server is saved. The bot reads with a standard voice until the server has a vote or Premium.
+* A vote counts for 24 hours, see [How a vote works](limits-and-privacy.md#how-a-vote-works). When it expires, the members who had a Premium voice get a standard voice again. A message says so once a day.
 
 {% hint style="info" %}
 The voices come from the speech service. When the service does not answer, the last catalogue known is used, and a cloning request can be refused for the moment. Try again later.
@@ -30,6 +36,7 @@ The voices come from the speech service. When the service does not answer, the l
 * The voices come from the speech service: the bot does not keep its own list. A voice has a name, a gender and the list of the languages it speaks.
 * The text to speech reads **14 languages**: English, French, Spanish, Portuguese, Russian, German, Chinese, Korean, Italian, Japanese, Polish, Ukrainian, Turkish and Thai.
 * **All the voices of the catalogue are multilingual**: each voice reads the languages above, and may keep a slight accent outside its own language.
+* **Standard voices** are free on every server: **Emily**, a female voice, and **Ethan**, a male voice. A vote or Premium unlocks the other voices of the catalogue.
 * A text in a language that has no voice on the service is read with the **speech service's default voice** for that language.
 * A server can **switch off** voices and change their **order**, on the dashboard page [Text to speech](../website/dashboard/tts-channels.md#voices) (tab *Settings*, card *Voices*). The first voice of the list is the **default voice**, used by `/tts say` and the TTS rules when nobody has chosen one, and by the messages of the bot itself. At least one voice must stay enabled.
 
@@ -137,7 +144,7 @@ Members with the *Manage Server* permission are always allowed.
 ## Limits
 
 * **Five cloned voices** per member.
-* **Daily time**: each text read aloud counts towards the **daily voice time of the server**, cloned voices included: 30 minutes per day on a free server, 1 hour on a day with a vote on top.gg, and unlimited on Premium, starting again at midnight UTC. See [Voice](voice.md) for the other limits.
+* **Reading**: free and unlimited. A message is read for 60 seconds at most on a free server, and for up to 2 minutes with Premium. See [Voice](voice.md) for the other limits.
 * **Cooldowns**: `/tts clone create` once every 15 seconds per member; the other voice commands have a short cooldown too. On the website, 30 seconds between two attempts.
 
 ## Troubleshooting

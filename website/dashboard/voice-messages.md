@@ -18,11 +18,11 @@ The **Settings** card has three switches and a line of information. Click **Save
 
 | Field                                    | Default                                                | What it does                                                                                                                                                                                  |
 | ---------------------------------------- | ------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Transcribe voice messages**            | Off                                                    | Every voice message of the server is transcribed by the bot, and the text is posted under the message. The text is not translated. Uses the daily voice time of the server.               |
+| **Transcribe voice messages**            | Off                                                    | Every voice message of the server is transcribed by the bot, and the text is posted under the message. The text is not translated.               |
 | **Translate voice messages**             | On for a Premium server, Off for a free server         | The translations by flag reaction, translation rules and linked channels also translate the spoken content of a voice message. **Premium only**: on a free server, the switch cannot be turned on. |
-| **Generate translated voice messages**   | Off                                                    | The translated text of a voice message is also posted as a voice message, read in the target language. **Premium only.** Uses the daily voice time of the server.                             |
+| **Generate translated voice messages**   | Off                                                    | The translated text of a voice message is also posted as a voice message, read in the target language. **Premium only.**                             |
 
-The line under the switches is information only. It shows the maximum length of a voice message that the bot transcribes: **2 minutes** on a free server and **15 minutes** on a Premium server. Each transcription uses the daily voice time of the server.
+The line under the switches is information only. It shows the maximum length of a voice message that the bot transcribes: **2 minutes** on a free server and **15 minutes** on a Premium server. 
 
 ### How the settings combine
 

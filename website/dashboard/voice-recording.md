@@ -71,12 +71,12 @@ On a free server the switch cannot be turned on: the window *Automatic recording
 
 | | Free | Premium |
 | --- | --- | --- |
-| Voice recording, `/record start` | Yes, within the daily voice time of the server | Yes |
+| Voice recording, `/record start` | Yes | Yes |
 | Settings of this page | All | All |
 | Automatic recording | No | Yes |
-| Daily recording time | Included in the daily voice time of the server | 6 hours per server |
+| Length of one recording | 6 hours | 24 hours |
 
-The daily voice time, the length and the retention of the recordings are set by the bot, not by this page. See [Voice recording](../../audio/recording.md#limits).
+The length and the retention of the recordings are set by the bot, not by this page. See [Voice recording](../../audio/recording.md#limits).
 
 ## Messages of the page
 

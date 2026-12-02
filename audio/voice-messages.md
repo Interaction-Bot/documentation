@@ -1,5 +1,5 @@
 ---
-description: "Voice messages: transcribe a Discord voice message from the menu, transcribe them automatically, translate them with the translation features (Premium), and read the translation aloud (Premium). Limits, voice time, opt-out and privacy."
+description: "Voice messages: transcribe a Discord voice message from the menu, transcribe them automatically, translate them with the translation features (Premium), and read the translation aloud (Premium). Limits, opt-out and privacy."
 ---
 
 # Voice messages
@@ -29,7 +29,7 @@ The button works for 5 minutes after the answer.
 | Requirement | Detail |
 | --- | --- |
 | Transcription on | The transcription feature of the server must be on. |
-| Voice time | The transcription uses the daily voice time of the server. No vote is needed from the person who transcribes (see [Access](voice.md#access)). |
+| Time | No time limit: only the length limit applies, see [Limits](#limits). No vote is needed from the person who transcribes, see [Access](voice.md#access). |
 | Cooldown | One use every 5 seconds for each person. |
 | Length | See [Limits](#limits). |
 
@@ -39,9 +39,9 @@ The option _**Transcribe voice messages**_ on the dashboard transcribes **every*
 
 * The bot posts the transcript as a reply under the voice message, in the same channel.
 * The transcript is **not translated**.
-* The bot posts nothing when a voice message cannot be transcribed (too long, voice time used up, no speech, opt-out). No error message is shown in the channel.
+* The bot posts nothing when a voice message cannot be transcribed: it is too long, it has no speech, or its author opted out. No error message is shown in the channel.
 
-The transcription feature of the server must be on for this option to work. It uses the daily voice time of the server.
+The transcription feature of the server must be on for this option to work.
 
 ## Translate voice messages (Premium)
 
@@ -59,7 +59,6 @@ The text is not read aloud when one of these is true:
 
 * the text to speech feature (`tts`) is off on the server;
 * the server is not Premium;
-* the daily voice time of the server is used up;
 * the translated text is longer than **600 characters**;
 * the target language has no voice on the server.
 
@@ -67,20 +66,17 @@ Other rules:
 
 * **Voice:** a voice of the server that speaks the target language is used.
 * **Maximum 3 voices per voice message**, one for each target language.
-* Dubbing uses the **daily voice time** of the server, see [Text to speech](../website/dashboard/tts-channels.md).
 
 ## Limits
 
 | | Free | Premium |
 | --- | --- | --- |
 | Length of one voice message | 2 minutes | 15 minutes |
-| Daily voice time of the server | Shared with the other voice features, see [Daily time and stop](voice.md#daily-time-and-stop) | Unlimited |
 | Translation of voice messages | No | Yes |
 | Voice dubbing | No | Yes |
 
 * A voice message longer than the limit is refused, with the length limit shown.
-* Each transcription uses the daily voice time of the server, for the length of the audio. When the voice time is used up, the message says so, and the counter resets at midnight UTC.
-* A voice message that is transcribed once is kept for 10 minutes in memory. A new use of the same voice message in those 10 minutes does not use the voice time again.
+* A voice message that is transcribed once is kept for 10 minutes in memory. A new use of the same voice message in those 10 minutes does not transcribe it again.
 
 ## Opt-out
 
@@ -93,7 +89,6 @@ A member who opted out of message processing on the **Account** page of the dash
 
 * **The audio is not stored.** The bot downloads the voice message in memory, converts it, sends it to the speech to text service, and forgets it.
 * **The transcript is kept in memory for 10 minutes** (by message), so that the menu, the translations and the automatic transcription do not transcribe the same message twice. Then it is dropped. The bot does not keep it in its database.
-* **The voice time** keeps only the length of the audio, per server and per day.
 
 ## Commands and menus
 

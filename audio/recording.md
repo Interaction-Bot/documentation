@@ -17,17 +17,15 @@ Recording a voice channel means recording people. Only record when everyone in t
 
 ## Access
 
-Recording uses the **daily voice time** of the server, like reading aloud and transcription: 30 minutes a day on a free server, 1 hour on a day when someone has voted for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote), and unlimited on Premium, where a server can record 6 hours a day. The rule depends on the feature:
+Recording has no daily time limit. The length of a recording and its retention depend on the plan of the server: see [Limits](#limits). The rule depends on the feature:
 
 | Feature | Who can use it |
 | --- | --- |
-| `/record start` | Everyone, within the daily voice time of the server. The member must also be allowed to record (see [Who can start a recording](#who-can-start-a-recording)). |
+| `/record start` | Everyone. The member must also be allowed to record (see [Who can start a recording](#who-can-start-a-recording)). |
 | `/record start continuous:True` | Premium server only. |
 | [Automatic recording](#automatic-recording) | Premium server only. Set on the dashboard. |
 | `/record stop` | The member who started the recording, *Manage Server* or *Move Members*. See [Stopping](#stopping). |
 | `/record test`, `/record list`, `/record note`, `/record transcribe`, `/record transcribe-cancel` | No vote needed. See [Notes](#notes) and [Transcription](#transcription-of-a-recording) for their own rules. |
-
-When the daily voice time of the server is used up, `/record start` is refused until the counter starts again at midnight UTC. A vote on top.gg adds 1 hour for the day.
 
 ### Who can start a recording
 
@@ -108,7 +106,6 @@ Possible refusals:
 | *The bot is already in another voice channel of this server. Join that channel to use it.* | The bot is in a channel where someone is served. Join it, or wait. |
 | *Recording is disabled on this server.* | The server switched recording off on the dashboard. |
 | *Keeping the recording when the channel is empty is a premium feature.* | `continuous` needs a premium server. |
-| *This server's free voice time is over for today ...* | See [Limits](#limits). The recording is paused, and it starts again when someone in the voice channel votes on top.gg. |
 | *Recording needs a text channel to post its announcement ...* | The bot cannot send messages and embeds in the channel where you ran the command. |
 
 ### Stopping
@@ -119,13 +116,12 @@ A recording ends for one of these reasons. The panel and the channel say which o
 | --- | --- |
 | Stopped by a member | `/record stop` or the Stop button, by the member who started it, *Manage Server* or *Move Members*. |
 | Nobody left in the channel | A recording that is not `continuous` stops when the channel stays empty for the delay of the server (**30 seconds** by default, see [Leave the voice channel](../website/dashboard/overview.md#leave-the-voice-channel)), then the bot leaves. |
-| Maximum length | **24 hours** at most, for any recording. |
-| Daily time used up | The server reached its daily voice time, or the 6 hours of recording of a Premium server. On a free server the recording is paused, not stopped: it starts again when a vote adds time, and stops after 30 minutes without one. The warning is posted 5 minutes before the end. |
+| Maximum length | **6 hours** at most on a free server, and with a vote. **24 hours** at most on Premium. The warning is posted 5 minutes before the end. |
 | The bot left the channel | The bot was disconnected from the voice channel. |
 | Error | The recording could not go on. |
 | The bot restarted | The recording is saved with what had been recorded, as **interrupted**. At most about 10 seconds of audio are lost. |
 
-A `continuous` recording (premium) keeps going while the channel is empty, until the maximum length or the daily limit is reached.
+A `continuous` recording, a Premium feature, keeps going while the channel is empty, until the maximum length is reached.
 
 ## Notes
 
@@ -140,9 +136,9 @@ A note is a short text placed at the current moment of the recording. It helps t
 
 When a recording is saved, the bot sends a **private message** to the member who started it, with the link to the recording's page on the website. If the member's private messages are closed, no link is sent: the member finds the recording with `/record list`, or on the [My recordings](../website/recordings.md) page.
 
-| | Free server | Premium server |
+| | Free server, or with a vote | Premium server |
 | --- | --- | --- |
-| Kept for | **24 hours** | **7 days** |
+| Kept for | **7 days** | **30 days** |
 
 The retention is decided when the recording starts, from the server's plan at that moment. When it ends, the files are deleted, and the recording shows as *Expired*. A recording that could not be saved (*Failed*) has no file to download: its encrypted blocks are deleted after 7 days.
 
@@ -172,11 +168,11 @@ A recording can be turned into text, one speaker at a time, merged by time.
 * Cancel it with `/record transcribe-cancel`, or with the **Cancel** button on the website.
 * The server can switch transcription off for its recordings: *Allow transcription of recordings* on the [dashboard](../website/dashboard/voice-recording.md#recording).
 
-Each member can ask for a number of transcriptions, counted in a sliding window. The window depends on the plan of the server **when the recording started**:
+The limit depends on the plan of the server **when the recording started**:
 
-| | Free | Premium |
+| | Free, or with a vote | Premium |
 | --- | --- | --- |
-| Transcriptions per member | 1 every **30 days** | 1 every **24 hours** |
+| Transcriptions | 1 every **30 days** per server | Each recording can be transcribed, up to **6 hours of recording per day** for the server |
 
 Only one transcription of a member runs at a time.
 
@@ -193,23 +189,18 @@ The check runs about 2 seconds after the last arrival or departure in the channe
 
 ## Limits
 
-| | Free | Premium |
+| | Free, or with a vote | Premium |
 | --- | --- | --- |
-| Voice time per server, per day | **30 minutes**, or **1 hour** on a day with a vote. The recording uses it. | **Unlimited** |
-| Recording time per server, per day | Included in the voice time | **6 hours** |
-| Length of one recording | 24 hours | 24 hours |
+| Length of one recording | **6 hours** at most | **24 hours** at most |
 | `continuous` (keep recording when the channel is empty) | No | Yes |
 | Automatic recording | No | Yes |
-| Retention of a recording | 24 hours | 7 days |
-| Transcriptions per member | 1 every 30 days | 1 every 24 hours |
-| Start | Within the daily voice time | Always |
+| Retention of a recording | 7 days | 30 days |
+| Transcriptions of recordings | 1 every 30 days per server | Up to 6 hours of recording per day |
+| Start | Everyone | Everyone |
 
-* The **daily voice time** counts the time the bot is in a voice channel of the server with someone in it, for reading aloud, transcription and recording together. It starts again at **midnight UTC**.
-* A warning is posted in the text channel, and said out loud, 5 minutes before the end.
-* On a free server, a recording is paused when the voice time is used up, and it starts again as soon as a vote adds time. Without a vote within 30 minutes, it stops and is saved.
-* On Premium, the voice time is unlimited, but one server can record 6 hours a day. When that limit is reached, the recording stops and is saved.
-* `/limits` shows the voice time used, the time left and the time of the next reset. See [Limits and privacy](limits-and-privacy.md#daily-limits).
-* Premium removes the time limit. See [Premium](../premium/premium.md).
+* A warning is posted in the text channel, and said out loud, 5 minutes before the end of a recording.
+* There is no daily limit on recording time. The limits of the plans are summed up in [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan).
+* Premium raises the length and the retention of the recordings. See [Premium](../premium/premium.md).
 
 ## Test before recording
 
@@ -222,17 +213,14 @@ The check runs about 2 seconds after the last arrival or departure in the channe
 * no recording is running;
 * the voice announcements (text to speech) are loaded (a warning only);
 * your role may start a recording;
-* the daily recording time left.
 
 ## Troubleshooting
 
 | Symptom | What to check |
 | --- | --- |
-| The command is refused with the message that the free voice time is over for today | The daily voice time of the server is used up. A vote on top.gg adds 1 hour for the day, and Premium makes it unlimited. |
 | *Recording needs a text channel ...* | Give the bot **Send Messages** and **Embed Links** in the channel where you run the command. |
 | *The bot could not join the voice channel.* | Give the bot **Connect** in that channel, then try again. |
 | No link in private messages | Your private messages are closed. Use `/record list`. |
-| The recording stopped with *the daily recording time ... is used up* | The server's daily time is used. It starts again at midnight UTC. |
 | The recording says *interrupted* | The bot restarted during the recording. The part recorded before the restart was saved. |
 | The bot's name does not show *Recording...* | Give it **Change Nickname**. |
 | A member's voice is missing | The member opted out, or their choice could not be read. See [Opt-out](#opt-out). |
