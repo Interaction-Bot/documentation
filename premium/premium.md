@@ -45,7 +45,7 @@ The comparison below is the one of the Premium page of the website. The limits a
 | Translation rules (channels, roles and categories) | 30 in total | 200 in total |
 | Languages in one rule | 5 | 20 |
 | Translations of one message | Up to 3 | Up to 20 |
-| Mirrors | 1 mirror of 3 channels | 5 mirrors of 5 channels |
+| Mirrors | 1 mirror of 3 channels | 25 mirrors of 10 channels |
 | Messages of bots translated | No | Yes |
 | Flag reactions on messages of bots | No | Yes |
 | Embeds, buttons and link previews translated | No | Yes |
@@ -58,6 +58,7 @@ A **top.gg vote**, which lasts 24 hours, also gives the 20 Premium voices and re
 | Feature | Free | Premium |
 | --- | --- | --- |
 | Voices | 2 standard voices | All voices, and cloned voices |
+| Best text to speech model | No | Yes. Reading aloud uses OmniVoice, a more natural model, in every language. |
 | Reading aloud (`/tts say`, `/tts start`, TTS channels) | Unlimited, 60 seconds per message | Unlimited, up to 2 minutes per message, with priority |
 | Transcription session (`/transcribe`) | 2 hours, then stopped. Start again to go on. | No time limit |
 | People transcribed at the same time | 5 | 25 |
@@ -65,7 +66,7 @@ A **top.gg vote**, which lasts 24 hours, also gives the 20 Premium voices and re
 | Transcription rules | 1 | 25 (3 per voice channel) |
 | Speech to text translation | No | Yes |
 | Live translation in the Activity | No | Yes |
-| Text to speech rules (channels, categories, whole server) | 5 | 25 |
+| Text to speech rules (channels, categories, whole server) | 1 | 25 |
 | Translation before reading aloud | No | Yes |
 | Bot's translations read aloud | No | Yes |
 | Voice cloning (5 voices per member) | No | Yes |
@@ -88,6 +89,7 @@ A **top.gg vote**, which lasts 24 hours, also gives the 20 Premium voices and re
 | --- | --- | --- |
 | FAQ assistant | 1 group, 5 answers, 3 channels | 5 groups, 150 answers, 10 channels |
 | AI setup requests per day | 50 | 1000 |
+| Trap channels of the honeypot | 1 | No limit |
 | Blacklist (roles, channels, languages) | No | Yes |
 | Fallback categories for temporary voice channels | No | Yes |
 | Bot profile on your server (name, avatar, banner, bio) | No | Yes |
@@ -99,7 +101,7 @@ These features are available without Premium, on every server:
 
 * the [welcome and goodbye messages](../management/welcome-and-goodbye.md), the welcome hub and the reaction roles;
 * the [invite tracker](../management/invite-tracker.md), including the pinned leaderboards;
-* the [honeypot](../management/honeypot.md) and the event log;
+* the [honeypot](../management/honeypot.md), with one trap channel, and the event log;
 * the [temporary voice channels](../audio/tempvoice.md), except the fallback categories;
 * the [voice messages](../audio/voice-messages.md) transcription, within the length limits above;
 * the [AI setup](../management/ai-setup.md), within its free daily requests;

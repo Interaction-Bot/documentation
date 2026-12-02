@@ -101,7 +101,7 @@ A TTS rule reads the messages of a text channel, of a category, or of the whole 
 * **Translate to** translates each message before it is read. It is a premium feature.
 * **Language**: detected for each message, unless a language is set.
 * A rule can be switched off without being removed (*Enabled* on the dashboard).
-* **Limits**: 5 rules per server, or **25 with premium**.
+* **Limits**: 1 rule per server, or **25 with premium**. A free server that had more rules before keeps them and cannot add another.
 * Messages from bots, messages without text (attachments only), and messages starting with `/`, `!`, `.` or `$` are not read. Bots and webhooks are read only if the reading options of the server allow it.
 * A long message is split into parts read one after the other. Only its first **4000 characters** are read.
 * **Anti-spam**:

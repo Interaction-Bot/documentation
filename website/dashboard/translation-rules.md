@@ -82,7 +82,7 @@ If saving fails, the page shows *Saving failed. Your changes are still here: try
 | Rules per server                                      | 30    | 200     |
 | Languages in one rule (in the form)                   | 5     | 20      |
 | Translations of one message (sent by the bot)         | 3     | 20      |
-| Linked channels: links per server, channels per link  | 1, with 3 channels | 5, with 5 channels |
+| Linked channels: links per server, channels per link  | 1, with 3 channels | 25, with 10 channels |
 
 A message is translated into **3 languages at most** on a free server. When a rule would go over this, the notice at the top of the page lists the affected channels, with a **See Premium** button on a free server. The translations beyond the limit are not sent.
 

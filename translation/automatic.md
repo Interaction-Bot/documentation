@@ -78,7 +78,7 @@ Example: `#english` (English), `#francais` (French) and `#espanol` (Spanish) are
 
 In **More options > Advanced**, the option **Translate in the original channel too** translates a message written in another language than the one of its channel into the language of that channel first, then sends it to the other channels as usual. It is used only when the language is detected with confidence.
 
-Limits: a free server can have **one link of 3 channels**; a Premium server **5 links of 5 channels**.
+Limits: a free server can have **one link of 3 channels**; a Premium server **25 links of 10 channels**.
 
 ## Categories and the whole server
 

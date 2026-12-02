@@ -30,7 +30,7 @@ While a translation is prepared, the bot shows **"Interaction Bot is typing…"*
 | Translations produced by one message                   | 3     | 20      |
 | Translation rules per server                           | 30    | 200     |
 | Languages in one rule                                  | 5     | 20      |
-| Linked channels (links per server, channels per link)  | 1, 3 channels | 5, 5 channels |
+| Linked channels (links per server, channels per link)  | 1, 3 channels | 25, 10 channels |
 
 When a message needs more translations than the limit allows, the bot sends the translations in the order of the rules (the two languages of a channel, the channel, the category, the server, then the roles) and stops at the limit. It then posts a short notice, at most once a day per server. The notice can be turned off with the *Simultaneous Translation Warning* option of the [Overview](../website/dashboard/overview.md) page.
 

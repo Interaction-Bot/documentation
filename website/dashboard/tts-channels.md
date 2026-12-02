@@ -49,9 +49,9 @@ A channel can be used only once. When several rules apply to a message, see the 
 
 | Free | Premium |
 | --- | --- |
-| 5 rules | 25 rules |
+| 1 rule | 25 rules |
 
-The limit counts all the rules of the server, whatever their level. Adding one more shows *Limit reached: 5 channels at most on this server.* (or 25 with premium). The translation before reading is a premium feature.
+The limit counts all the rules of the server, whatever their level. On a free server, adding one more opens the Premium window. A free server that already has more rules keeps them: it can edit and remove them, and cannot add another. With Premium, adding the 26th shows *Limit reached: 25 channels at most on this server.* The translation before reading is a premium feature.
 
 When you are done, click **Save** in the bar at the bottom of the page. **Cancel** restores the last saved rules. After a save, the bot reloads the rules at once: no restart is needed.
 

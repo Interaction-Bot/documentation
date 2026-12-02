@@ -42,7 +42,7 @@ Quick setup only covers these five modules. Transcription, FAQ, invitations, the
 
 ## Limits and Premium
 
-Quick setup itself is free. Each step follows the rules of its module, so the limits of the module apply: for example, text to speech rules are limited to 5 on a free server and 25 on a Premium server. See [Premium](../website/dashboard/premium.md).
+Quick setup itself is free. Each step follows the rules of its module, so the limits of the module apply: for example, text to speech rules are limited to 1 on a free server and 25 on a Premium server. See [Premium](../website/dashboard/premium.md).
 
 If a rule already exists, the step says so and does not add a second one. Open the full settings page of the module to change it.
 
