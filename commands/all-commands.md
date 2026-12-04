@@ -31,7 +31,7 @@ The bot has no configuration command: the settings are made on the [dashboard](.
 | --- | --- | --- |
 | `/premium add [guild-id]` | Add premium to a guild. | Everybody |
 | `/premium remove [guild-id]` | Remove premium from a guild. | Everybody |
-| `/limits` | Daily voice time of this server, and what is left today | Everybody |
+| `/limits` | Voice time of this server today, and what it can do, by plan | Everybody |
 | `/privacy` 👤 | What the bot keeps about you, and your opt-out | Everybody |
 | `/reminder <enable>` 👤 | Remind to vote for the bot on top.gg. | Everybody |
 

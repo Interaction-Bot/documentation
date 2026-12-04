@@ -64,7 +64,7 @@ The footer of an embed-style translation shows the source and target languages, 
 | Translations of one message                                 | 3                      | 20                     |
 | Translation rules per server                                | 30                     | 200                    |
 | Languages in one rule (in the form)                         | 5                      | 20                     |
-| Linked channels: links per server, channels per link        | 1, with 3 channels     | 5, with 5 channels     |
+| Linked channels: links per server, channels per link        | 1, with 3 channels     | 25, with 10 channels   |
 | Channels with a minimum message size                        | 20                     | 500                    |
 | Channels with a flag reaction setting                       | 20                     | 500                    |
 

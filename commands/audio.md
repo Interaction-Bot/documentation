@@ -6,7 +6,7 @@ description: The voice commands of Interaction Bot - text to speech, transcripti
 
 `<arg>` is a required option, `[arg]` an optional one. The **Needs** column tells what a command needs: **Voice time** = the daily voice time of the server, which all the voice features share (30 minutes a day, 1 hour on a day with a [top.gg](https://top.gg/bot/893494390142697493/vote) vote, unlimited with [Premium](../premium/premium.md)); **Premium** = the command, or one of its options, needs a server with Premium.
 
-The daily voice time (text to speech, transcription and recording) is explained in [Limits and privacy](../audio/limits-and-privacy.md). The settings of the voice features are on the dashboard, in the **Audio & AI** section: [Transcription](../website/dashboard/speech-to-text.md), [Text to speech](../website/dashboard/tts-channels.md), [FAQ](../website/dashboard/faq.md), [Voice recording](../website/dashboard/voice-recording.md) and [Temp voice](../website/dashboard/temp-voice.md).
+The daily voice time (text to speech, transcription and recording) and the limits of each plan are explained in [Limits and privacy](../audio/limits-and-privacy.md). The settings of the voice features are on the dashboard, in the **Audio & AI** section: [Transcription](../website/dashboard/speech-to-text.md), [Text to speech](../website/dashboard/tts-channels.md), [FAQ](../website/dashboard/faq.md), [Voice recording](../website/dashboard/voice-recording.md) and [Temp voice](../website/dashboard/temp-voice.md).
 
 ## Text to speech and voice connection
 
@@ -54,7 +54,7 @@ See [Voice recording](../audio/recording.md).
 | `/record transcribe [recording]` | Transcribes a recording of this server, in the background. Your latest recording is used when you do not choose one. | — |
 | `/record transcribe-cancel` | Cancels your running transcription on this server. | — |
 
-A recording is kept for 24 hours, or 7 days on a server with Premium. Transcribing a recording is free: 1 every 30 days without Premium, 1 every 24 hours with Premium.
+A recording is kept for 7 days, or 30 days on a server with Premium. Transcribing a recording is free: 1 every 30 days without Premium. With Premium, each recording can be transcribed, up to 6 hours of recording per day. A recording uses the daily voice time of the server; a Premium server records up to 6 hours a day.
 
 ## Temporary voice channels
 
@@ -104,7 +104,7 @@ See [Limits and privacy](../audio/limits-and-privacy.md).
 
 | Command | Description | Needs |
 | --- | --- | --- |
-| `/limits` | Shows the daily voice time of the server. | — |
+| `/limits` | Shows the daily voice time of the server, and what it can do, by plan. | — |
 | `/privacy` | Shows what the bot keeps about you, and your opt-out. | — |
 
 The vote reminder (`/reminder`) and the other general commands are on the [General](general.md) page.

@@ -69,7 +69,7 @@ The list of the commands is in [All commands](commands/all-commands.md).
 | `/voice …` (its settings) | The owner of a temporary voice channel, for their own channel. `/tempvoice join` and `/find` are for everybody |
 | `/premium add` | A member who holds a Premium subscription (see [Usage](premium/usage.md)) |
 | `/premium remove` | The member who holds the Premium of the server, or an administrator of that server |
-| `/limits` | Everybody (daily voice time of the server) |
+| `/limits` | Everybody (daily voice time of the server, and what it can do) |
 | Dashboard | Members with **Manage Server** or **Administrator** |
 
 Server administrators can change who sees a command in *Server Settings > Integrations > Interaction Bot*.

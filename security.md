@@ -24,7 +24,7 @@ The bot keeps **your configuration** (channels, roles, languages, rules, options
 | --- | --- |
 | **Messages to translate** | Not kept. They are not stored in a database and do not appear in the logs. |
 | **Context of the language detection**: the last messages of a member, to read a short message in the right language | In memory only, for 10 minutes. Never in a database or a file. A server can set how many messages are used. |
-| **Recordings** of a voice channel (one track per speaker, encrypted) | 24 hours, or 7 days on a Premium server. |
+| **Recordings** of a voice channel (one track per speaker, encrypted) | 7 days, or 30 days on a Premium server. |
 | **Transcriptions of a recording** (encrypted) | With the recording they belong to. |
 | **Cloned voices** and their voice sample | Until you delete them, and at most 30 days after the end of the Premium they need. |
 | **Invitation journal** (who joined with which invitation) | The period chosen by the server (30, 90, 180 or 365 days), or until the server deletes it. |

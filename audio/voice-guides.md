@@ -15,7 +15,7 @@ Each guide starts from a server where the bot is installed, with the permissions
 5. To stop the speech and empty the queue, run `/tts stop`. To make the bot leave, run `/tts stop` or `/disconnect`, or wait: it leaves when nobody but bots is left in the channel for the delay of the server (30 seconds by default, see [Leave the voice channel](../website/dashboard/overview.md#leave-the-voice-channel)).
 
 {% hint style="info" %}
-`/tts say` needs no vote. It uses the daily voice time of the server: 30 minutes a day on a free server, 1 hour on a day when someone has voted on top.gg, and unlimited on Premium.
+`/tts say` needs no vote. It uses the daily voice time of the server: 30 minutes a day on a free server, 1 hour on a day when someone has voted on top.gg, and unlimited on Premium. A message is read for 60 seconds at most on a free server, and for up to 2 minutes with Premium.
 {% endhint %}
 
 ## 2. Read a text channel aloud (TTS rule)

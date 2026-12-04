@@ -21,7 +21,7 @@ Before you start, check that the bot has its permissions in every channel involv
 3. Choose the three channels, and the language of each one (English, French, Spanish). Save.
 4. Check with the **Check a channel** tool that the bot can read and write in the three channels.
 
-A message in any of the channels is translated into the languages of the two other channels, and sent there. A free server can have **one link of 3 channels**; a Premium server **5 links of 5 channels**.
+A message in any of the channels is translated into the languages of the two other channels, and sent there. A free server can have **one link of 3 channels**; a Premium server **25 links of 10 channels**.
 
 ## 2. Translate one channel into another
 

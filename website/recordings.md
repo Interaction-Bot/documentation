@@ -81,7 +81,7 @@ The **Transcript** section turns the recording into text: each passage comes wit
 * The text is shown when it is ready, and exported as **TXT**, **SRT**, **VTT** or **JSON**.
 * The bot also sends you a private message when the transcription is ready, or when it has failed.
 * The transcription is not possible while the recording is in progress, after it expired, or when the server turned it off.
-* The limits (one transcription every 30 days on a free server, one every 24 hours with Premium) are explained in [Transcription of a recording](../audio/recording.md#transcription-of-a-recording).
+* The limits (one transcription every 30 days on a free server, up to 6 hours of recording a day with Premium) are explained in [Transcription of a recording](../audio/recording.md#transcription-of-a-recording).
 
 Messages you can see:
 
@@ -89,7 +89,7 @@ Messages you can see:
 | --- | --- |
 | *Transcription is turned off on this server.* | The server does not allow transcriptions of its recordings. |
 | *A transcription of this recording is already running.* | Wait for it, or cancel it. |
-| *You have reached today's limit. Try again tomorrow.* / *One transcription per month on a free server, one per day with Premium.* | The limit of your account is reached. The page says when it starts again. |
+| A message about the transcription limit | The server reached its limit: one transcription a month without Premium, or 6 hours of recording a day with Premium. The page says when it starts again. |
 | *This recording is too long to be transcribed.* | A track is longer than 4 hours. |
 | *There is no speech to transcribe in this recording.* | Nothing was heard in the recording. |
 | *The transcription could not be started. Try again.* | Any other error. Try again later. |
@@ -98,7 +98,7 @@ Messages you can see:
 
 * The files are **stored encrypted**. They are decrypted only to let you listen to, download, export or transcribe them.
 * The download and listening links are not cached by the browser.
-* A recording is **deleted automatically** after its retention: **24 hours** on a free server, **7 days** with Premium. The retention is set when the recording starts. Its page then shows *Expired*, and its transcription is deleted with it.
+* A recording is **deleted automatically** after its retention: **7 days** on a free server, **30 days** with Premium. The retention is set when the recording starts. Its page then shows *Expired*, and its transcription is deleted with it.
 * There is no button to delete one recording. To delete everything the bot holds about you, including the recordings you started, use **Delete my data** on the Account page, in the **Privacy** section (see [Security and privacy](../security.md)). Your voice is also removed from the recordings where you speak. Recordings you started are deleted entirely, with the voices of everyone in them.
 * To stop being recorded, use the **Do not record me (opt-out)** switch in the same section. See [Opt-out](../audio/recording.md#opt-out).
 

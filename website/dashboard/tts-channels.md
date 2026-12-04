@@ -49,9 +49,9 @@ A channel can be used only once. When several rules apply to a message, see the 
 
 | Free | Premium |
 | --- | --- |
-| 5 rules | 25 rules |
+| 1 rule | 25 rules |
 
-The limit counts all the rules of the server, whatever their level. Adding one more shows *Limit reached: 5 channels at most on this server.* (or 25 with premium). The translation before reading is a premium feature.
+The limit counts all the rules of the server, whatever their level. On a free server, adding one more opens the Premium window. A free server that already has more rules keeps them: it can edit and remove them, and cannot add another. With Premium, adding the 26th shows *Limit reached: 25 channels at most on this server.* The translation before reading is a premium feature.
 
 When you are done, click **Save** in the bar at the bottom of the page. **Cancel** restores the last saved rules. After a save, the bot reloads the rules at once: no restart is needed.
 
@@ -131,10 +131,12 @@ For *Only the chosen roles and members*, choose roles, or add members by their D
 | --- | --- | --- |
 | Rules | 5 | 25 |
 | Daily voice time, shared with transcription and recording (per server, UTC day) | 30 minutes, or 1 hour on a day with a vote | Unlimited |
+| Voices | 2 standard voices (Emily and Ethan). A [top.gg vote](https://top.gg/bot/893494390142697493/vote) unlocks the 20 Premium voices. | All voices, and cloned voices |
+| Length of one message read | 60 seconds | 2 minutes |
 | Reading translations aloud | No | Yes |
 | Cloned voices | No | Yes, see [Voices and cloning](../../audio/voices-and-cloning.md) |
 
-Reading aloud uses the daily voice time of the server, and needs no vote from the author of the message. A **[top.gg vote](https://top.gg/bot/893494390142697493/vote)** in the last 24 hours, from someone in the voice channel or from the person who runs the command, adds 1 hour for the day. When the voice time is used up, the messages are not read until the counter starts again at midnight UTC.
+Reading aloud uses the daily voice time of the server, and needs no vote from the author of the message. A **[top.gg vote](https://top.gg/bot/893494390142697493/vote)** in the last 24 hours, from someone in the voice channel or from the person who runs the command, adds 1 hour for the day and unlocks the 20 Premium voices. When the voice time is used up, the messages are not read until the counter starts again at midnight UTC. See [Limits and privacy](../../audio/limits-and-privacy.md#voice-limits-by-plan).
 
 ## What is read
 

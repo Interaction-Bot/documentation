@@ -44,7 +44,7 @@ The list of the trap channels of the server. Each one shows its name, _Ready_ wh
 | Use an existing channel | Empty | Dropdown of the text channels of the server. Choose one, then click _**Add**_. The bot does not change the permissions of this channel. |
 | _**Add**_ | Disabled until a channel is chosen | Adds the chosen channel as a trap. |
 | _**Create #honeypot**_ | - | The bot creates a `#honeypot` channel: visible to everyone, everyone can write, threads closed, and the topic _Trap for spam bots: do not write here._ The channel becomes a trap. Needs the Manage Channels permission of the bot. |
-| Counter | `0 / 5` | Number of trap channels, out of the limit. |
+| Counter | `0 / 1` | Number of trap channels, out of the limit of a free server. With Premium there is no limit: the counter shows the number only. |
 
 Problems shown under a trap channel:
 
@@ -158,14 +158,14 @@ The history is kept for 30 days, and the list shows the last 20 catches.
 | _The history could not be loaded._ | Reload the page. |
 | _This did not work. Try again._ | A trap channel could not be added, created or removed. Try again. |
 | _This channel cannot be a trap: choose a text channel of this server._ | Choose another channel. |
-| _This server has reached its limit of trap channels._ | Remove a trap channel first. The limit is 5. |
+| _A free server gets 1 trap channel. Premium has no limit._ | A free server is at its limit: remove its trap channel first, or get Premium. |
 | _The bot needs the “Manage Channels” permission to create the channel._ | Give the bot Manage Channels, or choose an existing channel. |
 
 ## Limits
 
 | Option | Limit |
 | --- | --- |
-| Trap channels | 5 |
+| Trap channels | 1 on a free server, no limit with Premium |
 | Exempt roles | 50 |
 | Exempt members | 100 |
 | History shown | 20 catches |
