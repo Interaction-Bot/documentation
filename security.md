@@ -45,8 +45,15 @@ Discord also keeps the messages that the event log writes to your channels: they
 ## Who can read the data
 
 * The data is only accessible to the administrators of Interaction Bot.
-* Translation, language detection, text to speech, transcription and voice cloning run on **our own** models and servers. No third-party AI provider receives your messages or your voice.
-* **The AI configuration assistant is the exception.** When you use it (on the dashboard or with `/ai setup`), the messages of the administrator who started the conversation, the earlier messages of that conversation, and the settings it reads or changes are sent to an AI model provider, OpenRouter, which forwards them to the host of the model. Nothing else you write on Discord is sent to it. See [AI setup](management/ai-setup.md#privacy).
+* Language detection, voice cloning and the premium and cloned voices of text to speech run on **our own** models and servers. This data does not leave them.
+* **AI model providers** receive some data, through OpenRouter, a service that forwards each request to the company that hosts the model. They receive only what a feature needs:
+  * **translation**: the text of the message to translate;
+  * **text to speech**: the text to read aloud, with the free standard voices;
+  * **speech to text**: the voice to transcribe (live transcription, voice messages, and the tracks of a recording when its member asks for the transcription);
+  * the **AI configuration assistant**: the messages of the administrator who started the conversation, the earlier messages of that conversation, and the settings it reads or changes. See [AI setup](management/ai-setup.md#privacy).
+* **What protects it.** A request carries no Discord ID: in a text to translate, mentions, channels, roles and custom emojis are replaced by numbers. On every request, OpenRouter must use only hosts that declare *zero data retention* (they do not store the text, the audio or the answer once processed, and they do not train on it). Google's hosts are excluded. If no host meets this, our own models answer instead. A member who opted out of message or voice processing is not sent.
+* **What it does not promise.** OpenRouter keeps technical information about each request (model, number of tokens or seconds, time, cost), without your message, your voice or a Discord ID. OpenRouter and the hosts can check requests for abuse, in particular child sexual abuse material, and keep what is flagged as the law requires. These providers are outside the European Union, in particular in the United States; the transfers rely on the safeguards of the GDPR (the EU-US Data Privacy Framework or standard contractual clauses). The models, and so the hosts, can change: the [Privacy Policy](https://interaction-bot.com/privacy) names the current ones.
+* The bot never uses your data to train models.
 * Recordings are encrypted. A recording can only be downloaded by the member who started it.
 * The bot never sells your data and never uses it for advertising.
 
