@@ -61,7 +61,7 @@ Discord also keeps the messages that the event log writes to your channels: they
 
 * The bot listens to a voice channel **only while a transcription or a recording is running**: started by a command, by the automatic mode you enabled, or from the Activity.
 * A recording is announced: a message in the text channel, a spoken announcement, and the nickname of the bot (*Recording*) for as long as it records.
-* Transcription sessions are limited by plan: 2 hours on a free server, with no limit after a vote on top.gg or with Premium. Reading aloud is free. The bot leaves when no human remains.
+* Voice time is limited per server and per day: 30 minutes on a free server, 1 hour on a day with a vote on top.gg, and unlimited on Premium. The counter restarts at midnight UTC. The bot leaves when no human remains.
 
 ## Premium and ages
 

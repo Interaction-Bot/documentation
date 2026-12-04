@@ -130,12 +130,13 @@ For *Only the chosen roles and members*, choose roles, or add members by their D
 | | Free | Premium |
 | --- | --- | --- |
 | Rules | 5 | 25 |
+| Daily voice time, shared with transcription and recording (per server, UTC day) | 30 minutes, or 1 hour on a day with a vote | Unlimited |
 | Voices | 2 standard voices (Emily and Ethan). A [top.gg vote](https://top.gg/bot/893494390142697493/vote) unlocks the 20 Premium voices. | All voices, and cloned voices |
 | Length of one message read | 60 seconds | 2 minutes |
 | Reading translations aloud | No | Yes |
 | Cloned voices | No | Yes, see [Voices and cloning](../../audio/voices-and-cloning.md) |
 
-Reading aloud is free and unlimited, and needs no vote from the author of the message. A **[top.gg vote](https://top.gg/bot/893494390142697493/vote)** in the last 24 hours, from someone in the voice channel or from the person who runs the command, unlocks the 20 Premium voices. See [Limits and privacy](../../audio/limits-and-privacy.md#voice-limits-by-plan).
+Reading aloud uses the daily voice time of the server, and needs no vote from the author of the message. A **[top.gg vote](https://top.gg/bot/893494390142697493/vote)** in the last 24 hours, from someone in the voice channel or from the person who runs the command, adds 1 hour for the day and unlocks the 20 Premium voices. When the voice time is used up, the messages are not read until the counter starts again at midnight UTC. See [Limits and privacy](../../audio/limits-and-privacy.md#voice-limits-by-plan).
 
 ## What is read
 

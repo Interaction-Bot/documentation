@@ -60,7 +60,7 @@ The list of the commands is in [All commands](commands/all-commands.md).
 | Commands | Who |
 | --- | --- |
 | `/translate`, `/detect`, `/languages`, `/personal-language`, Apps > Translate / Detect, `/help`, `/config`, `/about`, `/ping`, `/invite`, `/support`, `/documentation`, `/dashboard`, `/reminder`, `/privacy`, `/rules`, `/ask` | Everybody |
-| `/tts start`, `/tts say`, `/tts stop`, `/tts voice`, `/connect`, `/disconnect`, `/transcribe start`, `/transcribe stop`, `/transcribe live`, `/record start`, `/record stop` | Everybody. Each feature has limits by plan: a [top.gg vote](https://top.gg/bot/893494390142697493/vote) and Premium unlock more, see [Limits and privacy](audio/limits-and-privacy.md) |
+| `/tts start`, `/tts say`, `/tts stop`, `/tts voice`, `/connect`, `/disconnect`, `/transcribe start`, `/transcribe stop`, `/transcribe live`, `/record start`, `/record stop` | Everybody. Voice features use the daily voice time of the server, which a [top.gg vote](https://top.gg/bot/893494390142697493/vote) extends and Premium makes unlimited |
 | `/tts clone create`, `/tts clone list`, `/tts clone delete` | Everybody with a Premium subscription, aged 18 or over (see [Voices and voice cloning](audio/voices-and-cloning.md)) |
 | `/invites`, `/invite-leaderboard`, Apps > **Transcribe voice message** | Everybody |
 | `/invite-info who`, `/invite-info codes` | Everybody, or only the members with **Manage Server**, as the server chose on the [Invitations](website/dashboard/invites.md) page |
@@ -69,7 +69,7 @@ The list of the commands is in [All commands](commands/all-commands.md).
 | `/voice …` (its settings) | The owner of a temporary voice channel, for their own channel. `/tempvoice join` and `/find` are for everybody |
 | `/premium add` | A member who holds a Premium subscription (see [Usage](premium/usage.md)) |
 | `/premium remove` | The member who holds the Premium of the server, or an administrator of that server |
-| `/limits` | Everybody (what the server can do now, by plan) |
+| `/limits` | Everybody (daily voice time of the server, and what it can do) |
 | Dashboard | Members with **Manage Server** or **Administrator** |
 
 Server administrators can change who sees a command in *Server Settings > Integrations > Interaction Bot*.

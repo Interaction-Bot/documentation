@@ -81,7 +81,7 @@ The **Transcript** section turns the recording into text: each passage comes wit
 * The text is shown when it is ready, and exported as **TXT**, **SRT**, **VTT** or **JSON**.
 * The bot also sends you a private message when the transcription is ready, or when it has failed.
 * The transcription is not possible while the recording is in progress, after it expired, or when the server turned it off.
-* The limits are explained in [Transcription of a recording](../audio/recording.md#transcription-of-a-recording). The limit is one transcription every 30 days on a free server, and up to 6 hours of recording a day with Premium.
+* The limits (one transcription every 30 days on a free server, up to 6 hours of recording a day with Premium) are explained in [Transcription of a recording](../audio/recording.md#transcription-of-a-recording).
 
 Messages you can see:
 

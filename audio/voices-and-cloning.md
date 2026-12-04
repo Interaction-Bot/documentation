@@ -20,7 +20,7 @@ The bot reads text with a **voice**. A voice is chosen from the **catalogue** of
 | List and delete your cloned voices (`/tts clone list`, `/tts clone delete`) | Yes, for the voices you already have | Yes, for the voices you already have | Yes |
 | Use a cloned voice | No | No | Yes, see [Who can create and use a cloned voice](#who-can-create-and-use-a-cloned-voice) |
 
-`/tts voice` and the `/tts clone` commands need no vote. Reading aloud is free and unlimited, see [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan).
+`/tts voice` and the `/tts clone` commands need no vote. The voice features use the **daily voice time** of the server, see [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan).
 
 ### Premium voices and votes
 
@@ -144,7 +144,7 @@ Members with the *Manage Server* permission are always allowed.
 ## Limits
 
 * **Five cloned voices** per member.
-* **Reading**: free and unlimited. A message is read for 60 seconds at most on a free server, and for up to 2 minutes with Premium. See [Voice](voice.md) for the other limits.
+* **Reading**: it uses the daily voice time of the server. A message is read for 60 seconds at most on a free server, and for up to 2 minutes with Premium. See [Voice](voice.md) for the other limits.
 * **Cooldowns**: `/tts clone create` once every 15 seconds per member; the other voice commands have a short cooldown too. On the website, 30 seconds between two attempts.
 
 ## Troubleshooting

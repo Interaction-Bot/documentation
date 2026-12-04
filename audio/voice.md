@@ -16,12 +16,12 @@ The rules of the reading and of the transcription (which channels, which voice c
 
 ## Access
 
-The voice features work on every server, and no vote is needed to use them. Each feature has its own limits, which depend on the plan of the server: **Free**, **Free with a vote** on [top.gg](https://top.gg/bot/893494390142697493/vote), which lasts 24 hours, or **Premium**. See [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan).
+The voice features work on every server, and no vote is needed to use them. They all draw on the **daily voice time** of the server: 30 minutes a day on a free server, 1 hour on a day when someone has voted for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote), and unlimited with Premium. A vote from someone in the voice channel, or from the person who runs the command, adds the extra hour for the day. See [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan).
 
 | Feature | Who can use it |
 | --- | --- |
-| `/tts say`, `/tts start`, TTS rules (set on the dashboard) | Everyone. Free and unlimited, with two standard voices. A vote or Premium unlocks the other voices. |
-| `/transcribe start`, `/transcribe live`, automatic transcription (set on the dashboard) | Everyone. A free server has sessions of 2 hours. A vote or Premium removes the time limit. |
+| `/tts say`, `/tts start`, TTS rules (set on the dashboard) | Everyone, within the daily voice time of the server. Two standard voices are free. A vote or Premium unlocks the other voices. |
+| `/transcribe start`, `/transcribe live`, automatic transcription (set on the dashboard) | Everyone, within the daily voice time of the server. |
 | `/connect` | Everyone: no vote and no Premium. |
 | `/tts voice`, `/tts clone create`, `/tts clone list`, `/tts clone delete` | No vote needed. Creating a cloned voice needs Premium, see [Voices and cloning](voices-and-cloning.md). |
 | `/tts stop`, `/disconnect`, `/transcribe stop` | No vote needed. |
@@ -51,7 +51,7 @@ Text to speech also has permissions set by the server (dashboard, tab **Permissi
 | `/tts clone create audio name` | Create a cloned voice from a recording of your voice (Premium). See [Voices and cloning](voices-and-cloning.md#create-a-cloned-voice-tts-clone-create). |
 | `/tts clone list`, `/tts clone delete voice` | List your cloned voices, or delete one. |
 | `/transcribe start [channel] [language] [translate-to] [style]` | Transcribe the voice channel you are in. The transcriptions are posted in `channel` (this channel by default). See [`/transcribe start`](#transcribe-start). |
-| `/transcribe stop` | Stop the transcription. See [Session length and stop](#session-length-and-stop). |
+| `/transcribe stop` | Stop the transcription. See [Daily time and stop](#daily-time-and-stop). |
 | `/transcribe live` | Open the live transcription Activity of your voice channel. Starts the transcription if none runs, with the checks of `/transcribe start`. See [Live transcription](live-transcription.md). |
 
 The commands that set the rules of the reading and of the transcription (`/tts settings`, `/tts-channel`, `/transcribe auto`) no longer exist. Their settings are on the dashboard: [Text to speech](../website/dashboard/tts-channels.md) and [Transcription](../website/dashboard/speech-to-text.md).
@@ -63,7 +63,7 @@ The commands that set the rules of the reading and of the transcription (`/tts s
 * **Disconnect vote**: `/disconnect` uses the same rule and the same number of votes.
 * **Administrators** do not need a vote, for `/connect` and `/disconnect`.
 * **Automatic leave**: the bot leaves its voice channel as soon as no feature uses it any more, and when nobody but bots is left in it for the delay of the server (**30 seconds** by default, see [Leave the voice channel](../website/dashboard/overview.md#leave-the-voice-channel)). If someone comes back before that, it stays.
-* **Text to speech**: the bot leaves the same way. It also leaves on `/tts stop`.
+* **Text to speech**: the bot leaves the same way. It also leaves on `/tts stop`, and when the daily voice time of the server is used up (once the queue is read).
 
 ## Text to speech (TTS)
 
@@ -76,7 +76,7 @@ The commands that set the rules of the reading and of the transcription (`/tts s
 * The bot joins your voice channel if it is not connected. If it is already connected to another voice channel of the server, the command answers *I am already reading in another voice channel.*
 * Texts are played **one after the other**. Up to **5 texts** can wait behind the one playing. Beyond that, the bot answers *Too many texts are waiting to be read, please wait a moment.*
 * `/tts say` and `/tts start` can be used once every 5 seconds per member; `/tts stop` and `/tts voice` once every 3 seconds.
-* Reading aloud is **free and unlimited** on every server. On a free server, a message is read for **60 seconds** at most, and the rest is cut. With Premium, a message is read for up to **2 minutes**.
+* The text read counts towards the **daily voice time** of the server: 30 minutes free, 1 hour on a day with a vote, unlimited on Premium. The counter starts again every day at midnight UTC. On a free server, a message is read for **60 seconds** at most, and the rest is cut. With Premium, a message is read for up to **2 minutes**.
 * Two standard voices are free, Emily and Ethan. A vote or Premium unlocks the other voices, see [Voices and cloning](voices-and-cloning.md#access).
 
 ### `/tts start` (session)
@@ -146,13 +146,13 @@ The voices of bots are ignored. The style of the automatic transcription is set 
 * On the dashboard, each rule shows **Translation only** (default) or **Original + translation**.
 * If what is said is already in the target language, nothing is translated. If the translation fails, the original text is posted.
 
-### Session length and stop
+### Daily time and stop
 
-* **Free server**: a transcription session lasts **2 hours** at most. Five minutes before the end, the server is warned in writing and out loud. Then the transcription stops. Start it again with `/transcribe start` or `/transcribe live` to go on.
-* **Free server with a vote, or Premium**: no time limit on the session.
+* The voice time is shared **per server and per day**: **30 minutes** on a free server, **1 hour** on a day when someone has voted for the bot on top.gg, and **unlimited** on a Premium server. Reading, transcription (manual, automatic and live) and recording all add up to the same counter. The transcription of voice messages uses the same daily voice time, see [Voice messages](voice-messages.md#limits).
+* The day is the **UTC day**: the counter starts again from 0 at **midnight UTC**. The server is warned 5 minutes before the end, in writing and out loud. When the voice time is used up, the transcription stops, the bot leaves the voice channel, and the bot posts the notice of the limit, which gives the time of the reset. Until then, `/transcribe start`, `/transcribe live` and the automatic transcription are refused. A session has no length of its own.
+* On a free server, the notice shows what a vote gives (1 hour a day) and what Premium gives (unlimited voice). A server that gets Premium (or loses it) is measured against the voice time of its current offer.
 * **People transcribed at the same time**: up to **5** on a free server, or with a vote. Up to **25** with Premium.
 * On a free server, the transcription can be full at busy times. Premium servers come first.
-* The limits follow the plan the server has at that moment.
 * `/transcribe stop` can be used by:
   * the member who started the transcription;
   * a member with *Manage Server* or *Move Members*;
@@ -170,7 +170,7 @@ The automatic transcription is set on the dashboard, in the tab **Transcribed ch
 
 The most precise rule applies: the rules of the voice channel, else those of its category, else the global rules.
 
-* When a member joins a matching voice channel, the bot starts a transcription by itself. The session limits of the plan apply to it too.
+* When a member joins a matching voice channel, the bot starts a transcription by itself, as long as the server has voice time left for the day.
 * A **free** server has **one** rule. A **premium** server can have up to **25 rules**. At most **3** rules can listen to the same voice channel, and a voice channel can be posted to up to 3 places at once on a premium server (1 on a free server).
 * When a session starts, the bot says *Transcription started.* in the voice channel (spoken). It posts no start message in the text channel.
 * It only starts when the bot can connect and speak in the voice channel, and can send messages in the text channel. **If a permission is missing, nothing is posted**: check the permissions first.
@@ -179,13 +179,13 @@ The most precise rule applies: the rules of the voice channel, else those of its
 
 ## Live transcription (Activity)
 
-`/transcribe live`, or **Start an Activity** in the voice channel and pick **Interaction Bot**, opens the transcription as a live view: the sentences appear line by line with the picture of each speaker. It uses the same transcription and the same limits as `/transcribe`. Translation for each viewer is premium. Details, settings and troubleshooting: [Live transcription](live-transcription.md).
+`/transcribe live`, or **Start an Activity** in the voice channel and pick **Interaction Bot**, opens the transcription as a live view: the sentences appear line by line with the picture of each speaker. It uses the same transcription and the same daily voice time. Translation for each viewer is premium. Details, settings and troubleshooting: [Live transcription](live-transcription.md).
 
 ## Related
 
 * [Voice guides](voice-guides.md): step-by-step examples.
 * [Voice troubleshooting](voice-troubleshooting.md): messages and fixes.
 * [Voices and cloning](voices-and-cloning.md): the voices used for reading.
-* [Limits and privacy](limits-and-privacy.md): the limits of each plan, `/limits` and `/privacy`.
+* [Limits and privacy](limits-and-privacy.md): the daily voice time and the limits of each plan, `/limits` and `/privacy`.
 * [Translation](../translation/overview.md): how translation works.
 * [Premium](../premium/premium.md): what changes on a premium server.

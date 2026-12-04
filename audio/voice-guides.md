@@ -4,7 +4,7 @@ description: "Step-by-step guides for the voice features: read a message aloud, 
 
 # Voice guides
 
-Each guide starts from a server where the bot is installed, with the permissions of [Voice](voice.md#permissions). Check the [access rules](voice.md#access) first: each feature has limits that depend on the plan of the server. A vote on [top.gg](https://top.gg/bot/893494390142697493/vote) or [Premium](../premium/premium.md) unlocks more, see [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan).
+Each guide starts from a server where the bot is installed, with the permissions of [Voice](voice.md#permissions). Check the [access rules](voice.md#access) first: the voice features share the daily voice time of the server, which a vote on [top.gg](https://top.gg/bot/893494390142697493/vote) extends and Premium makes unlimited.
 
 ## 1. Read a message aloud (`/tts say`)
 
@@ -15,7 +15,7 @@ Each guide starts from a server where the bot is installed, with the permissions
 5. To stop the speech and empty the queue, run `/tts stop`. To make the bot leave, run `/tts stop` or `/disconnect`, or wait: it leaves when nobody but bots is left in the channel for the delay of the server (30 seconds by default, see [Leave the voice channel](../website/dashboard/overview.md#leave-the-voice-channel)).
 
 {% hint style="info" %}
-`/tts say` needs no vote. It is free and unlimited on every server. A message is read for 60 seconds at most on a free server, and for up to 2 minutes with Premium.
+`/tts say` needs no vote. It uses the daily voice time of the server: 30 minutes a day on a free server, 1 hour on a day when someone has voted on top.gg, and unlimited on Premium. A message is read for 60 seconds at most on a free server, and for up to 2 minutes with Premium.
 {% endhint %}
 
 ## 2. Read a text channel aloud (TTS rule)
@@ -44,10 +44,10 @@ A message is read only if it has text, does not start with `/`, `!`, `.` or `$`,
    * `language`: the spoken language (detected automatically if empty);
    * `style`: `webhook` (default, under the speaker's name), `message` or `embed`.
 4. Speak. The transcriptions appear in the text channel.
-5. Run `/transcribe stop` when you are done. On a free server, the transcription stops by itself after 2 hours: five minutes before, the server is warned. Start it again to go on. A vote or Premium removes this time limit; see [Session length and stop](voice.md#session-length-and-stop).
+5. Run `/transcribe stop` when you are done. The transcription also stops when the daily voice time of the server is used up: 30 minutes on a free server, 1 hour on a day with a vote, and unlimited on Premium, counted per UTC day. The time starts again at midnight UTC; see [Daily time and stop](voice.md#daily-time-and-stop).
 
 {% hint style="info" %}
-`/transcribe start` needs no vote from the member who runs it. Only one transcription runs per server at a time.
+`/transcribe start` uses the daily voice time of the server, and needs no vote from the member who runs it. Only one transcription runs per server at a time.
 {% endhint %}
 
 ## 4. Transcribe automatically when someone joins
@@ -83,7 +83,7 @@ On a free server, `/transcribe start translate-to:...` answers *The translation 
 
 ## 6. Follow the transcription live (`/transcribe live`)
 
-1. Join the voice channel. On a free server, a transcription session lasts 2 hours.
+1. Join the voice channel. Make sure the server still has voice time left for the day.
 2. Run `/transcribe live`. If no transcription runs, the command starts one (same rules as `/transcribe start`). If one already runs in this channel, the view opens at once.
 3. Click **Open the live transcription**. The Activity opens with the sentences as they are said.
 4. On a premium server, choose the language you read in the **Translate** button. Only your view changes.

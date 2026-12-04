@@ -8,7 +8,7 @@ This is the complete list of the slash commands of Interaction Bot, grouped in t
 
 `<arg>` is a required option, `[arg]` an optional one. The options are shown with their names as Discord shows them.
 
-* **Plan limits**: some voice commands have limits that depend on the plan of the server: free, with a [top.gg](https://top.gg/bot/893494390142697493/vote) vote, or [Premium](../premium/premium.md). See [Limits and privacy](../audio/limits-and-privacy.md).
+* **Voice time**: the command uses the daily voice time of the server, which all the voice features share. A [top.gg](https://top.gg/bot/893494390142697493/vote) vote adds time for the day, and a server with [Premium](../premium/premium.md) has unlimited voice time.
 * **Premium**: the command, or one of its options, needs a server with [Premium](../premium/premium.md).
 * **Manage Server**: only the members with the **Manage Server** permission see and use the command.
 * 👤: the command also works as a [user app](user-app.md), on your account, without the bot in the server.
@@ -31,7 +31,7 @@ The bot has no configuration command: the settings are made on the [dashboard](.
 | --- | --- | --- |
 | `/premium add [guild-id]` | Add premium to a guild. | Everybody |
 | `/premium remove [guild-id]` | Remove premium from a guild. | Everybody |
-| `/limits` | What this server can do now, by plan | Everybody |
+| `/limits` | Voice time of this server today, and what it can do, by plan | Everybody |
 | `/privacy` 👤 | What the bot keeps about you, and your opt-out | Everybody |
 | `/reminder <enable>` 👤 | Remind to vote for the bot on top.gg. | Everybody |
 
@@ -50,8 +50,8 @@ The bot has no configuration command: the settings are made on the [dashboard](.
 
 | Command | Description | Who |
 | --- | --- | --- |
-| `/transcribe live` | Open the live transcription (Activity) of your voice channel. | Everybody (Premium for some options) |
-| `/transcribe start [channel] [language] [translate-to] [style]` | Transcribe a voice channel. | Everybody (Premium for some options) |
+| `/transcribe live` | Open the live transcription (Activity) of your voice channel. | Voice time, Premium |
+| `/transcribe start [channel] [language] [translate-to] [style]` | Transcribe a voice channel. | Voice time, Premium |
 | `/transcribe stop` | Stop the transcription. | Everybody |
 
 ### Text to speech
@@ -61,8 +61,8 @@ The bot has no configuration command: the settings are made on the [dashboard](.
 | `/tts clone create <audio> <name>` | Create a voice from your recording (premium) | Premium |
 | `/tts clone delete <voice>` | Delete one of your cloned voices | Everybody |
 | `/tts clone list` | Show your cloned voices | Everybody |
-| `/tts say <query> [language] [voice]` | Send a message in a voice channel. | Everybody |
-| `/tts start` | Join your voice channel and read the messages of this chat aloud | Everybody |
+| `/tts say <query> [language] [voice]` | Send a message in a voice channel. | Voice time |
+| `/tts start` | Join your voice channel and read the messages of this chat aloud | Voice time |
 | `/tts stop` | Leave the voice channel, end the session and cut the speech in progress | Everybody |
 | `/tts voice [voice] [reset]` | Choose your voice (all voices are multilingual) | Everybody |
 | `/connect [channel]` | Connects the bot to a voice channel. | Everybody |
@@ -80,7 +80,7 @@ The bot has no configuration command: the settings are made on the [dashboard](.
 | --- | --- | --- |
 | `/record list` | Your recordings on this server, with their links | Everybody |
 | `/record note <message>` | Add a timestamped note to the running recording | Everybody |
-| `/record start [continuous]` | Record the voice channel you are in | Everybody (Premium for some options) |
+| `/record start [continuous]` | Record the voice channel you are in | Voice time, Premium |
 | `/record stop` | Stop the recording of this server | Everybody |
 | `/record test` | Checks that a recording will work here, without starting one | Everybody |
 | `/record transcribe [recording]` | Transcribe a recording of this server, in the background (free) | Everybody |
