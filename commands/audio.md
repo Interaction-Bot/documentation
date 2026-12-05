@@ -10,7 +10,7 @@ The daily voice time (text to speech, transcription and recording) and the limit
 
 ## Text to speech and voice connection
 
-See [Voice](../audio/voice.md) and [Voices and voice cloning](../audio/voices-and-cloning.md).
+See [Voice](../audio/voice.md) and [Voices](../audio/voices.md).
 
 | Command | Description | Needs |
 | --- | --- | --- |
@@ -20,13 +20,8 @@ See [Voice](../audio/voice.md) and [Voices and voice cloning](../audio/voices-an
 | `/tts start` | Joins your voice channel and reads the messages of this chat aloud. | Voice time |
 | `/tts stop` | Leaves the voice channel, ends the session and cuts the speech in progress. | — |
 | `/tts voice [voice] [reset]` | Chooses your voice, for all your messages. Without a voice, it shows yours. `reset` gives you an automatic voice again. | — |
-| `/tts clone create <audio> <name>` | Creates a voice from a recording of your voice. | Premium |
-| `/tts clone list` | Shows your cloned voices. | — |
-| `/tts clone delete <voice>` | Deletes one of your cloned voices. | — |
 
 The text to speech rules (which channels are read aloud, and with which voice) are set on the dashboard, see [Text to speech](../website/dashboard/tts-channels.md).
-
-Cloning a voice needs a recording of 3 to 30 seconds, and the consent of the owner of the voice, who must be 18 or over. A member can have up to 5 cloned voices. See [Voices and voice cloning](../audio/voices-and-cloning.md).
 
 ## Speech to text (transcription)
 

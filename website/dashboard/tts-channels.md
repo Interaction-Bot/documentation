@@ -69,7 +69,6 @@ The **Settings** tab holds the reading options. Each has a switch, and all the s
 | The author must be in the voice channel | Off | Only reads the members who are in the voice channel where the bot is. |
 | Skip emojis | Off | Emojis are removed before reading. |
 | Members can choose their voice | On | `/tts voice` works on the server. |
-| Cloned voices allowed | On | Premium members can read with their own cloned voice. |
 | Read translations aloud | On | **Premium.** On a premium server, the translations made by the bot are read after the original message, with the voice of the server. |
 | Read mentions as words | On | A mention is read "mention <name>" in the language of the server, instead of "@name". |
 | Expand chat abbreviations | On | Abbreviations like *idk*, *lol* or *vc* are read as full words, because the voices do not know them. |
@@ -111,7 +110,7 @@ The **Voices** tab lists every voice the bot can use, in the order it gives them
 
 Members choose their own voice with `/tts voice`, when the switch *Members can choose their voice* is on. Each voice can be listened to with its sample. The **voice gallery** has a search and filters (language, engine, category), and each character shows its credit, which must be kept when the voice is used.
 
-See [Voices and cloning](../../audio/voices-and-cloning.md#the-voice-catalogue) for the catalogue, and the cloned voices of the members.
+See [Voices](../../audio/voices.md#the-voice-catalogue) for the catalogue.
 
 ## Permissions
 
@@ -131,10 +130,9 @@ For *Only the chosen roles and members*, choose roles, or add members by their D
 | --- | --- | --- |
 | Rules | 5 | 25 |
 | Daily voice time, shared with transcription and recording (per server, UTC day) | 30 minutes, or 1 hour on a day with a vote | Unlimited |
-| Voices | 2 standard voices (Emily and Ethan). A [top.gg vote](https://top.gg/bot/893494390142697493/vote) unlocks the 20 Premium voices. | All voices, and cloned voices |
+| Voices | 2 standard voices (Emily and Ethan). A [top.gg vote](https://top.gg/bot/893494390142697493/vote) unlocks the 20 Premium voices. | All voices |
 | Length of one message read | 60 seconds | 2 minutes |
 | Reading translations aloud | No | Yes |
-| Cloned voices | No | Yes, see [Voices and cloning](../../audio/voices-and-cloning.md) |
 
 Reading aloud uses the daily voice time of the server, and needs no vote from the author of the message. A **[top.gg vote](https://top.gg/bot/893494390142697493/vote)** in the last 24 hours, from someone in the voice channel or from the person who runs the command, adds 1 hour for the day and unlocks the 20 Premium voices. When the voice time is used up, the messages are not read until the counter starts again at midnight UTC. See [Limits and privacy](../../audio/limits-and-privacy.md#voice-limits-by-plan).
 
