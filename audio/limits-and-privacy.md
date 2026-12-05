@@ -86,7 +86,7 @@ The voice features do not need a vote from the member who uses them. They work o
 | Your **notes** in the recordings | As long as the recording that holds them. |
 | Your **settings** (language, notifications, voice, preferences) | Until you change them or delete your account. |
 | **`/ai setup`** (administrators) | The messages written to the assistant are sent to an AI provider to answer, and are not kept once the conversation ends. |
-| **Texts and voice sent to AI providers** | To translate, read aloud and transcribe, the text or the audio is sent to AI providers through OpenRouter. They keep neither the text nor the audio once it is processed, and they do not train on it. No Discord ID is sent. See [Security and privacy](../security.md#who-can-read-the-data). |
+| **Texts and voice sent to AI providers** | To translate, read aloud and transcribe, the text or the audio is sent to AI providers through OpenRouter. They do not keep the text or the audio once it is processed, except a request their safety filters flag as abusive. They do not train on it. No Discord ID is sent. See [Security and privacy](../security.md#who-can-read-the-data). |
 | **Invitation tracking** (only on servers that turned it on) | Which invitation you came with, who created it, and when you joined and left. Kept as long as the bot is on the server (the administrators may choose a shorter period), and erased when the bot leaves the server. |
 
 The rest of what the bot handles:
