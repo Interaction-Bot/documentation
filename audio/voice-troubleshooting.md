@@ -7,7 +7,7 @@ description: The bot does not join, does not speak, or does not transcribe? Chec
 ## Quick checklist
 
 1. **Does the bot have *Connect* and *Speak*** in the voice channel? See [Permissions](voice.md#permissions).
-2. **Is the feature allowed?** The reading, the transcription and the recording use the daily voice time of the server, which is 30 minutes a day on a free server, 1 hour on a day when someone has voted on top.gg, and unlimited on Premium. The free voices are Emily and Ethan. A [top.gg](https://top.gg/bot/893494390142697493/vote) vote or Premium unlocks more, see [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan). Starting the live transcription from the Activity also needs *Manage Server*. `/connect`, `/tts voice` and `/tts clone` need no vote. See [Access](voice.md#access).
+2. **Is the feature allowed?** The reading, the transcription and the recording use the daily voice time of the server, which is 30 minutes a day on a free server, 1 hour on a day when someone has voted on top.gg, and unlimited on Premium. The free voices are Emily and Ethan. A [top.gg](https://top.gg/bot/893494390142697493/vote) vote or Premium unlocks more, see [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan). Starting the live transcription from the Activity also needs *Manage Server*. `/connect` and `/tts voice` need no vote. See [Access](voice.md#access).
 3. **Is the bot already busy?** It can be connected to another voice channel of the server, or already transcribing.
 4. **Is the text short enough?** `/tts say` refuses texts over 500 characters.
 5. **Is the bot still in the channel?** It leaves when no feature uses it any more, and when nobody is left in the channel for the delay of the server (30 seconds by default, see [Leave the voice channel](../website/dashboard/overview.md#leave-the-voice-channel)).
@@ -62,7 +62,6 @@ These are the messages the bot shows, with the exact text.
 | *⛔ You are not allowed to use this on this server.* | The member lacks the *Start and stop* permission (or *Choose a voice*, for `/tts voice`). |
 | *This voice does not exist on this server, or it is switched off.* | Use the suggestions of `/tts voice`; the server may have switched the voice off. |
 | *Choosing a voice is turned off on this server.* | The server did not allow members to choose their voice. |
-| Messages about a cloned voice | See [Voices and cloning: Troubleshooting](voices-and-cloning.md#troubleshooting). |
 
 ## Typical problems
 
@@ -80,7 +79,6 @@ These are the messages the bot shows, with the exact text.
 | The transcription stops by itself | The daily voice time of the server was used up. Free servers get 30 minutes, 1 hour after a vote, and Premium is unlimited. The day is counted in UTC. The bot was disconnected, or the speech service failed 5 times in a row. |
 | The language of the speech is wrong | Set the **Language** of the rule on the [Transcription](../website/dashboard/speech-to-text.md) page, or leave it on automatic detection. |
 | The live view (`/transcribe live`) does not open, or says *Connecting to Discord…* forever | See [Live transcription: Troubleshooting](live-transcription.md#troubleshooting). |
-| My cloned voice is not used | Creating and using a cloned voice need Premium. The server may refuse them (*Cloned voices allowed*). See [Voices and cloning](voices-and-cloning.md#who-can-create-and-use-a-cloned-voice). |
 | My voice changed, or I have the default voice | Your voice is used from your next message when no one else in the channel has it. Otherwise you keep your current voice until you rejoin the channel. A voice given to someone else is not taken away. |
 
 Still stuck? Join the [support server](https://discord.gg/wjWjf6mCjf). To check a working setup step by step, see the [Voice guides](voice-guides.md).

@@ -57,7 +57,7 @@ A **top.gg vote**, which lasts 24 hours, also gives the 20 Premium voices and ra
 
 | Feature | Free | Premium |
 | --- | --- | --- |
-| Voices | 2 standard voices | All voices, and cloned voices |
+| Voices | 2 standard voices | All voices |
 | Best text to speech model | No | Yes. Reading aloud uses OmniVoice, a more natural model, in every language. |
 | Voice time per day, shared by reading, transcription and recording | 30 minutes, or 1 hour with a top.gg vote | Unlimited |
 | Length of a message read aloud (`/tts say`, `/tts start`, TTS channels) | 60 seconds | Up to 2 minutes, with priority |
@@ -69,7 +69,6 @@ A **top.gg vote**, which lasts 24 hours, also gives the 20 Premium voices and ra
 | Text to speech rules (channels, categories, whole server) | 1 | 25 |
 | Translation before reading aloud | No | Yes |
 | Bot's translations read aloud | No | Yes |
-| Voice cloning (5 voices per member) | No | Yes |
 | Voice messages transcribed up to | 2 min | 15 min |
 | Voice messages translated and dubbed | No | Yes |
 
