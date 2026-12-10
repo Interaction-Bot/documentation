@@ -60,7 +60,7 @@ The list of the commands is in [All commands](commands/all-commands.md).
 | Commands | Who |
 | --- | --- |
 | `/translate`, `/detect`, `/languages`, `/personal-language`, Apps > Translate / Detect, `/help`, `/config`, `/about`, `/ping`, `/invite`, `/support`, `/documentation`, `/dashboard`, `/reminder`, `/privacy`, `/rules`, `/ask` | Everybody |
-| `/tts start`, `/tts say`, `/tts stop`, `/tts voice`, `/connect`, `/disconnect`, `/transcribe start`, `/transcribe stop`, `/transcribe live`, `/record start`, `/record stop` | Everybody. Voice features use the daily voice time of the server, which a [top.gg vote](https://top.gg/bot/893494390142697493/vote) extends and Premium makes unlimited |
+| `/tts start`, `/tts say`, `/tts stop`, `/connect`, `/disconnect`, `/transcribe start`, `/transcribe stop`, `/transcribe live`, `/record start`, `/record stop` | Everybody. Voice features use the daily voice time of the server, which a [top.gg vote](https://top.gg/bot/893494390142697493/vote) extends and Premium makes unlimited |
 | `/invites`, `/invite-leaderboard`, Apps > **Transcribe voice message** | Everybody |
 | `/invite-info who`, `/invite-info codes` | Everybody, or only the members with **Manage Server**, as the server chose on the [Invitations](website/dashboard/invites.md) page |
 | `/ai setup` | Members with **Manage Server** (or Administrator) |

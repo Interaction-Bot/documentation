@@ -61,7 +61,6 @@ The bot has no configuration command: the settings are made on the [dashboard](.
 | `/tts say <query> [language] [voice]` | Send a message in a voice channel. | Voice time |
 | `/tts start` | Join your voice channel and read the messages of this chat aloud | Voice time |
 | `/tts stop` | Leave the voice channel, end the session and cut the speech in progress | Everybody |
-| `/tts voice [voice] [reset]` | Choose your voice (all voices are multilingual) | Everybody |
 | `/connect [channel]` | Connects the bot to a voice channel. | Everybody |
 | `/disconnect` | Disconnects the bot from the voice channel. | Everybody |
 

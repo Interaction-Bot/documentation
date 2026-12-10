@@ -1,10 +1,10 @@
 ---
-description: Choose the voice that reads your messages and understand the voice catalogue.
+description: The voice that reads the messages, the voice of each member in a session, and the voice catalogue.
 ---
 
 # Voices
 
-The bot reads text with a **voice**. A voice is chosen from the **catalogue** of the speech service, either by you (with `/tts voice`) or by the server.
+The bot reads text with a **voice**, taken from the **catalogue** of the speech service. The server sets the **order** of the voices on the dashboard. Members do not have a voice of their own to choose: in a session, each member gets a different voice of that order.
 
 * Commands and limits of the voice features: [Voice (TTS and transcription)](voice.md).
 * Step-by-step examples: [Voice guides](voice-guides.md).
@@ -13,15 +13,15 @@ The bot reads text with a **voice**. A voice is chosen from the **catalogue** of
 
 | Feature | Free | With a vote | Premium |
 | --- | --- | --- | --- |
-| Standard voices, Emily and Ethan (`/tts voice`) | Yes, if the server allows it | Yes, if the server allows it | Yes, if the server allows it |
-| Premium voices, the 20 voices of the catalogue (`/tts voice`) | No. The choice is saved, and the bot reads with a standard voice. | Yes, for 24 hours after a vote | Yes, if the server allows it |
+| Standard voices, Emily and Ethan | Yes | Yes | Yes |
+| Premium voices, the 20 voices of the catalogue | No. A message read in a session or in a TTS channel takes the standard voices. | Yes, for 24 hours after a vote | Yes |
 
-`/tts voice` needs no vote. The voice features use the **daily voice time** of the server, see [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan).
+The voices need no vote to be used. The voice features use the **daily voice time** of the server, see [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan).
 
 ### Premium voices and votes
 
-* A Premium voice chosen on a free server is saved. The bot reads with a standard voice until the server has a vote or Premium.
-* A vote counts for 24 hours, see [How a vote works](limits-and-privacy.md#how-a-vote-works). When it expires, the members who had a Premium voice get a standard voice again. A message says so once a day.
+* On a free server, the voices given in a session and the default voice come from the standard voices. With `/tts say voice:<name>`, naming a Premium voice shows a message that says so, and nothing is read.
+* A vote counts for 24 hours, see [How a vote works](limits-and-privacy.md#how-a-vote-works). During that time, all the voices of the server's order are used.
 
 {% hint style="info" %}
 The voices come from the speech service. When the service does not answer, the last catalogue known is used, and the list of voices may be out of date for the moment.
@@ -34,48 +34,31 @@ The voices come from the speech service. When the service does not answer, the l
 * **All the voices of the catalogue are multilingual**: each voice reads the languages above, and may keep a slight accent outside its own language.
 * **Standard voices** are free on every server: **Emily**, a female voice, and **Ethan**, a male voice. A vote or Premium unlocks the other voices of the catalogue.
 * A text in a language that has no voice on the service is read with the **speech service's default voice** for that language.
-* A server can **switch off** voices and change their **order**, on the dashboard page [Text to speech](../website/dashboard/tts-channels.md#voices) (tab *Settings*, card *Voices*). The first voice of the list is the **default voice**, used by `/tts say` and the TTS rules when nobody has chosen one, and by the messages of the bot itself. At least one voice must stay enabled.
+* A server can **switch off** voices and change their **order**, on the dashboard page [Text to speech](../website/dashboard/tts-channels.md#voices) (tab *Settings*, card *Voices*). The first voice of the list is the **default voice**, used by `/tts say` and the TTS rules, and by the messages of the bot itself. At least one voice must stay enabled. A new order applies from the next message, even in a session that is running.
 
-## Choose your voice (`/tts voice`)
+## Voices in a session
 
-| Command | What it does |
-| --- | --- |
-| `/tts voice` | Shows the voice you chose. Without a choice, the message says that you get an automatic voice. |
-| `/tts voice voice:<name or id>` | Chooses a voice. The name is not case sensitive. The autocompletion lists the voices you can choose. |
-| `/tts voice reset:True` | Removes your choice: you get an automatic voice again. |
+When a session starts (`/tts start`), the bot gives **each member of the voice channel a different voice**, so that the listeners can tell who is talking:
 
-* The command works only if the server allows members to choose a voice (**Members can choose their voice** in the *Settings* tab, on by default) and if you have the permission **Choose a voice** (see [Who can do what](#who-can-do-what)).
-* In a session started with `/tts start`, your voice is used from your next message, when no one else in the channel has it. Otherwise you keep the voice you have, and your choice is applied the next time you join the channel.
-* A voice that does not exist on the server, or that is switched off, is refused: *This voice does not exist on this server, or it is switched off.*
+1. the first free voice of the server's order;
+2. when every voice is taken, the voices are given in turn.
 
-### Voices in a session
+A member keeps the same voice while they stay in the channel. The voice is freed when they leave. The setting **Different voice for each member** in the *Settings* tab (on by default) controls this: when it is off, every message is read with the default voice of the server.
 
-When a session starts (`/tts start`) and the server lets members choose their voice, the bot gives **each member of the voice channel a voice of its own**, so that the listeners can tell who is talking:
+When the order of the voices is changed on the dashboard, the voices given in a running session are given again from the next message.
 
-1. the voice the member chose with `/tts voice`, when it is free and allowed;
-2. otherwise the first free voice of the server's order;
-3. when every voice is taken, the voices are given in turn.
+## Voice of a single message (`/tts say`)
 
-A member keeps the same voice while they stay in the channel. The voice is freed when they leave.
+`/tts say` has an optional `voice` option, for this message only. The voice is chosen in this order:
 
-### Voice of a single message (`/tts say`)
+1. the `voice` given in the command (the autocompletion lists the voices of the server; the name is not case sensitive);
+2. the **default voice of the server**.
 
-`/tts say` has an optional `voice` option. The voice is chosen in this order:
-
-1. the `voice` given in the command;
-2. your voice (`/tts voice`), when it is allowed;
-3. the **default voice of the server**.
+A voice that does not exist on the server, or that is switched off, is refused: *This voice does not exist on this server, or it is switched off.*
 
 ## Who can do what
 
-The settings of the voice features are on the dashboard page [Text to speech](../website/dashboard/tts-channels.md): the *Settings* tab, and the *Permissions* tab.
-
-| Setting | Default | What it controls |
-| --- | --- | --- |
-| Members can choose their voice | On | Whether `/tts voice` works on the server |
-| Choose a voice (permission) | Everyone | Who can use `/tts voice` (everyone, or a list of roles and members) |
-
-Members with the *Manage Server* permission are always allowed.
+The settings of the voice features are on the dashboard page [Text to speech](../website/dashboard/tts-channels.md): the *Settings* tab, and the *Permissions* tab. Members with the *Manage Server* permission are always allowed.
 
 ## Limits
 

@@ -68,7 +68,6 @@ The **Settings** tab holds the reading options. Each has a switch, and all the s
 | Ignore the audience of stages | On | Messages from the audience of a stage channel are not read. |
 | The author must be in the voice channel | Off | Only reads the members who are in the voice channel where the bot is. |
 | Skip emojis | Off | Emojis are removed before reading. |
-| Members can choose their voice | On | `/tts voice` works on the server. |
 | Read translations aloud | On | **Premium.** On a premium server, the translations made by the bot are read after the original message, with the voice of the server. |
 | Read mentions as words | On | A mention is read "mention <name>" in the language of the server, instead of "@name". |
 | Expand chat abbreviations | On | Abbreviations like *idk*, *lol* or *vc* are read as full words, because the voices do not know them. |
@@ -106,21 +105,20 @@ The reading style has a **Reset to defaults** button. Changes apply from the nex
 
 ## Voices
 
-The **Voices** tab lists every voice the bot can use, in the order it gives them. Drag a voice to move it, use the arrow keys, or switch it off. The first enabled voice is the **default voice**: it is used by `/tts say`, by the rules when nobody has chosen a voice, and by the messages of the bot itself (*Léa said*, the transcription and recording notices). At least one voice must stay enabled.
+The **Voices** tab lists every voice the bot can use, in the order it gives them. Drag a voice to move it, use the arrow keys, or switch it off. The first enabled voice is the **default voice**: it is used by `/tts say`, by the rules, and by the messages of the bot itself (*Léa said*, the transcription and recording notices). At least one voice must stay enabled.
 
-Members choose their own voice with `/tts voice`, when the switch *Members can choose their voice* is on. Each voice can be listened to with its sample. The **voice gallery** has a search and filters (language, engine, category), and each character shows its credit, which must be kept when the voice is used.
+In a `/tts start` session, each member gets the next voice of this order (switch *Different voice for each member*). When you change the order, the voices given in a running session are given again from the next message. Each voice can be listened to with its sample. The **voice gallery** has a search and filters (language, engine, category), and each character shows its credit, which must be kept when the voice is used.
 
 See [Voices](../../audio/voices.md#the-voice-catalogue) for the catalogue.
 
 ## Permissions
 
-The **Permissions** tab has three rules. Each one is set to *Everyone* or *Only the chosen roles and members*:
+The **Permissions** tab has two rules. Each one is set to *Everyone* or *Only the chosen roles and members*:
 
 | Rule | Command | Who it allows |
 | --- | --- | --- |
 | **Start and stop** | `/tts start`, `/tts stop` | Who can make the bot join or leave a voice channel for a session. |
 | **Automatic reading** | Messages read in a session | Whose messages are read automatically. |
-| **Choose a voice** | `/tts voice` | Who can change the voice used for their messages. |
 
 For *Only the chosen roles and members*, choose roles, or add members by their Discord ID. Members with the *Manage Server* permission are always allowed.
 

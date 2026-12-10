@@ -7,7 +7,7 @@ description: The bot does not join, does not speak, or does not transcribe? Chec
 ## Quick checklist
 
 1. **Does the bot have *Connect* and *Speak*** in the voice channel? See [Permissions](voice.md#permissions).
-2. **Is the feature allowed?** The reading, the transcription and the recording use the daily voice time of the server, which is 30 minutes a day on a free server, 1 hour on a day when someone has voted on top.gg, and unlimited on Premium. The free voices are Emily and Ethan. A [top.gg](https://top.gg/bot/893494390142697493/vote) vote or Premium unlocks more, see [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan). Starting the live transcription from the Activity also needs *Manage Server*. `/connect` and `/tts voice` need no vote. See [Access](voice.md#access).
+2. **Is the feature allowed?** The reading, the transcription and the recording use the daily voice time of the server, which is 30 minutes a day on a free server, 1 hour on a day when someone has voted on top.gg, and unlimited on Premium. The free voices are Emily and Ethan. A [top.gg](https://top.gg/bot/893494390142697493/vote) vote or Premium unlocks more, see [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan). Starting the live transcription from the Activity also needs *Manage Server*. `/connect` needs no vote. See [Access](voice.md#access).
 3. **Is the bot already busy?** It can be connected to another voice channel of the server, or already transcribing.
 4. **Is the text short enough?** `/tts say` refuses texts over 500 characters.
 5. **Is the bot still in the channel?** It leaves when no feature uses it any more, and when nobody is left in the channel for the delay of the server (30 seconds by default, see [Leave the voice channel](../website/dashboard/overview.md#leave-the-voice-channel)).
@@ -44,7 +44,7 @@ These are the messages the bot shows, with the exact text.
 | *Voice time used up* (title), then *Today's voice time is over, it comes back ...* | The daily voice time of the server is used up. A vote on [top.gg](https://top.gg/bot/893494390142697493/vote) adds 1 hour for the day, and Premium makes the voice time unlimited. The counter starts again at midnight UTC. |
 | *Thanks for the vote, the recording resumes.* | A vote was counted while a recording waited for it: the recording goes on, and the voice time goes up to 1 hour for the day. |
 | *5 minutes of voice time left today.* | Five minutes before the end, the text channel gets this warning, in writing and out loud, with a **Vote** and a **Premium** button. |
-| *⛔ You are on cooldown. Try again in {time} seconds.* | The voice commands have a short cooldown per member: 5 seconds for `/tts say` and `/tts start`, 3 seconds for `/tts stop` and `/tts voice`. Wait and run the command again. |
+| *⛔ You are on cooldown. Try again in {time} seconds.* | The voice commands have a short cooldown per member: 5 seconds for `/tts say` and `/tts start`, 3 seconds for `/tts stop`. Wait and run the command again. |
 | *⛔ The text is too long (maximum 500 characters).* | `/tts say` accepts 500 characters at most. Split the text. |
 | *⛔ Too many texts are waiting to be read, please wait a moment.* | The queue of 5 texts is full. Wait, or use `/tts stop`. |
 | *There is nothing to stop.* | `/tts stop` was run with no session and nothing to read. |
@@ -59,9 +59,8 @@ These are the messages the bot shows, with the exact text.
 | *⏹️ The transcription has stopped: the voice time is over.* | The voice time of the server was used up during the transcription. The bot leaves the voice channel. |
 | *⛔ I'm not able to use the speech recognition api.* | The speech service failed 5 times in a row, so the transcription stopped. Try again later. |
 | *⛔ I am already reading in another voice channel.* | The bot is connected to another voice channel of the server and you are in a different one. Use `/tts stop` first, or join its channel. |
-| *⛔ You are not allowed to use this on this server.* | The member lacks the *Start and stop* permission (or *Choose a voice*, for `/tts voice`). |
-| *This voice does not exist on this server, or it is switched off.* | Use the suggestions of `/tts voice`; the server may have switched the voice off. |
-| *Choosing a voice is turned off on this server.* | The server did not allow members to choose their voice. |
+| *⛔ You are not allowed to use this on this server.* | The member lacks the *Start and stop* permission. |
+| *This voice does not exist on this server, or it is switched off.* | Use the suggestions of the `voice` option of `/tts say`; the server may have switched the voice off. |
 
 ## Typical problems
 
