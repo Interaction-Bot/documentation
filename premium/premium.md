@@ -75,7 +75,7 @@ The comparison below is the one of the Premium page of the website. The limits a
 | Continuous mode (up to 24 h, even in an empty channel) | No | Yes |
 | Automatic recording | No | Yes |
 | Recordings kept available for | 24 h | 7 days |
-| Transcription of recordings | 1 per month | 1 per day |
+| Transcription of recordings | 1 per month | 6 per day |
 
 ### Management
 
