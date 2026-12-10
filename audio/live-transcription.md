@@ -93,7 +93,7 @@ The Activity can also start and stop an audio recording of the voice channel (th
 * **The link**: the recording is sent by private message to the member who started it, when it is ready. It is kept 7 days on a free server and 30 days on a Premium server.
 * **Listening**: **My recordings** in the Activity lists your own recordings of the server and plays them. The download is not offered in the Activity: use the [My recordings](../website/recordings.md) page of the website.
 
-Daily recording time: the recording uses the daily voice time, which is 30 minutes on a free server and 1 hour on a day with a vote. A Premium server can record 6 hours a day. See [Voice recording](recording.md#limits).
+Daily recording time: the recording uses the daily voice time, which is 1 hour 30 minutes on a free server and 2 hours 30 minutes on a day with a vote. A Premium server can record 6 hours a day. See [Voice recording](recording.md#limits).
 
 ## Transcript
 
@@ -123,7 +123,7 @@ The settings are on the dashboard page [Transcription](../website/dashboard/spee
 
 | Limit | Free | With a vote | Premium |
 | --- | --- | --- | --- |
-| Daily voice time, shared with `/transcribe`, reading aloud and recording (per server, UTC day) | 30 minutes | 1 hour | Unlimited |
+| Daily voice time, shared with `/transcribe`, reading aloud and recording (per server, UTC day) | 1 h 30 | 2 h 30 | Unlimited |
 | People transcribed at the same time | 5 | 5 | 25 |
 | Translation of the lines (languages translated at the same time, per server) | Not available | Not available | 4 |
 | Viewers in the same Activity | 100 | 100 | 100 |
@@ -148,7 +148,7 @@ When the daily voice time is used up, the transcription stops, the bot leaves th
 | *A transcription is already running on this server.* | The conversation is shown. Nothing to start. |
 | *I'm transcribing another voice channel. Join it to open the live transcription.* | The bot is busy in another voice channel of the server. Join that channel. |
 | *The bot lacks the permissions needed in this voice channel or text channel.* | Give the bot **Connect** and **Speak** in the voice channel, and the permissions of the text channel (see [Requirements](#requirements)). |
-| *The voice time of this server is over for today.* | Wait for the reset at midnight UTC. A vote on [top.gg](https://top.gg/bot/893494390142697493/vote) gives 1 hour for the day, and [Premium](../premium/premium.md) makes the voice time unlimited. |
+| *The voice time of this server is over for today.* | Wait for the reset at midnight UTC. A vote on [top.gg](https://top.gg/bot/893494390142697493/vote) gives 2 h 30 for the day, and [Premium](../premium/premium.md) makes the voice time unlimited. |
 | *Too many transcriptions running, or the request was too soon.* | Wait a few seconds and try again. |
 | The lines do not appear while people speak | Nobody is heard by the bot (the **Halo** does not light up): check that the speakers are in the voice channel and that the bot is connected to it. Very quiet speech is ignored. |
 | Only one language is translated for some viewers | The server translates at most 4 languages at the same time (see [Reading in your own language](#reading-in-your-own-language-premium)). |
