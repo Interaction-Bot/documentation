@@ -116,6 +116,7 @@ On a **Premium** server, text to speech also reads the **translations made by th
 
 * The setting is **Read translations aloud**, **on by default**, in the **Settings** tab of [Text to speech](../website/dashboard/tts-channels.md#settings). Turn it off to read only the original messages.
 * On a free server the translations are never read, whatever the setting.
+* Only the translations sent in the *As the author* style are read. A translation in a bot card, including the [grouped card](../translation/styles-and-options.md#the-grouped-card), is not read.
 * Links are removed from the text before reading, and a translation that starts with a command prefix is not read.
 
 ## Transcription (speech to text)

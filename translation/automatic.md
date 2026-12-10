@@ -40,6 +40,8 @@ Every rule has the same options. They are in the popup of the rule, and the less
 | **Languages**                | The target language(s). Up to 5 languages per rule (20 with Premium). A message is still translated into 3 languages at most (20 with Premium). |
 | **Send the translations to** | The channel where the translation is posted. _The same channel_ by default. Not used by linked channels, or by a rule of two languages.      |
 | **Send style**               | *As the author* (name and avatar of the author, the default), *Bot message* (plain message), *Bot card* (embed with the languages), or, for a channel rule, *In a thread* (see [threads](threads.md)). |
+| **Group the languages in one card** | With the *Bot card* style: one card with a section per language instead of one message per language. See [The grouped card](styles-and-options.md#the-grouped-card). |
+| **Show the original message in the card** | With the grouped card: the original text is shown at the top of the card (always, when the rule deletes the original message). |
 | **Delete the original message** | The original message is deleted once a translation is sent. Needs the *Manage Messages* permission. Not available with the thread style.   |
 | **Delete the translation after** | *Never*, *Automatic (reading time)* (0.13 second per character, 25 seconds at least), or *After N seconds* (from 5 seconds to 24 hours).     |
 | **Translate bots**           | Also translate the messages of bots (Premium).                                                                                                 |
