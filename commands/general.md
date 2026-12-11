@@ -70,7 +70,7 @@ A vote for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote) gives
 
 Most answers are posted in the channel, for everybody to see. These answers are private, shown only to the person who ran the command:
 
-* `/config`, `/privacy`, `/rules`, `/personal-language`, `/record list`, `/tts clone` and `/invite-info`;
+* `/config`, `/privacy`, `/rules`, `/personal-language`, `/record list` and `/invite-info`;
 * the answers of the commands that only members with a Discord permission can run, such as `/ai setup`, `/check-permissions` and the `/invite-admin` commands;
 * the commands of the temporary voice channels menus, and the right-click menus **Translate**, **Detect** and the transcription of a voice message.
 

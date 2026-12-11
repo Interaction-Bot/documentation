@@ -13,7 +13,7 @@ Each feature has its own public page, with a short description, how to start in 
 | Translation | `/features/discord-translator-bot` | [Translation](../translation/overview.md) |
 | FAQ and Q&A | `/features/discord-faq-bot` | [FAQ and /ask](../qa/faq.md) |
 | Speech to Text | `/features/speech-to-text-bot` | [Voice](../audio/voice.md) |
-| Text to Speech | `/features/tts-bot` | [Voice](../audio/voice.md), [Voices and voice cloning](../audio/voices-and-cloning.md) |
+| Text to Speech | `/features/tts-bot` | [Voice](../audio/voice.md), [Voices](../audio/voices.md) |
 | Discord Activity | `/features/discord-activity` | [Live transcription](../audio/live-transcription.md) |
 | Voice recording | `/features/discord-voice-recorder-bot` | [Voice recording](../audio/recording.md) |
 | Temp voice | `/features/discord-temp-voice-bot` | [Temporary voice channels](../audio/tempvoice.md) |

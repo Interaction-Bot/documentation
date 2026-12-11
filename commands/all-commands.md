@@ -58,9 +58,6 @@ The bot has no configuration command: the settings are made on the [dashboard](.
 
 | Command | Description | Who |
 | --- | --- | --- |
-| `/tts clone create <audio> <name>` | Create a voice from your recording (premium) | Premium |
-| `/tts clone delete <voice>` | Delete one of your cloned voices | Everybody |
-| `/tts clone list` | Show your cloned voices | Everybody |
 | `/tts say <query> [language] [voice]` | Send a message in a voice channel. | Voice time |
 | `/tts start` | Join your voice channel and read the messages of this chat aloud | Voice time |
 | `/tts stop` | Leave the voice channel, end the session and cut the speech in progress | Everybody |

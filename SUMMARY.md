@@ -24,7 +24,7 @@
 
 * [Overview](audio/overview.md)
 * [Voice (TTS and transcription)](audio/voice.md)
-* [Voices and voice cloning](audio/voices-and-cloning.md)
+* [Voices](audio/voices.md)
 * [Live transcription (Activity)](audio/live-transcription.md)
 * [Voice recording](audio/recording.md)
 * [Temporary voice channels](audio/tempvoice.md)
@@ -78,7 +78,6 @@
 * [Feature pages](website/features.md)
 * [Commands page](website/commands.md)
 * [My recordings](website/recordings.md)
-* [My voice](website/my-voice.md)
 * [Status](website/status.md)
 
 ## Commands
