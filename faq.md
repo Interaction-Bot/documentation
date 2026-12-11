@@ -27,7 +27,7 @@ Yes. The features are free, with limits: translation, the honeypot, the event lo
 ## Translation
 
 ### Why is the translation of a message wrong?
-The bot translates for free on tens of thousands of servers, with automatic translation models. The quality depends on the languages and on the message (slang, abbreviations and very short texts are harder). We keep improving the translation models, and premium servers get the best model with priority.
+The bot translates for free on tens of thousands of servers, with automatic translation models. The quality depends on the languages and on the message (slang, abbreviations and very short texts are harder). We keep improving the translation models.
 
 ### Why is my message detected in the wrong language?
 The bot must recognize 100 languages in any message. A message that is too short, or full of emojis and other elements, can be mistaken. The bot reads the last messages of the same author to decide. You can set the minimum size of the messages to translate in the [Exceptions](website/dashboard/exceptions.md) page, and the number of messages used for the detection in the [Overview](website/dashboard/overview.md). Blacklisting a language that is too often confused with another one is a Premium option, in the same page. See [language detection](translation/language-detection.md).

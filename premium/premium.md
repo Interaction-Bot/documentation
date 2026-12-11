@@ -4,7 +4,7 @@ description: What Interaction Bot Premium brings to your servers, the offers and
 
 # Premium
 
-Premium adds higher limits, the best translation quality and the voice features to the servers you choose. It is set **per server**: a member buys server slots, and each server with Premium uses one slot.
+Premium adds higher limits and more voice features to the servers you choose. It is set **per server**: a member buys server slots, and each server with Premium uses one slot.
 
 The offers are monthly, and bought on the [Premium page](https://interaction-bot.com/premium) of the website, with Stripe:
 
@@ -30,13 +30,6 @@ A yearly offer is shown on the Premium page but is not available yet. Premium is
 ## What Premium brings
 
 The comparison below is the one of the Premium page of the website. The limits are for each server (for the user app, see above).
-
-### Translation quality
-
-| Feature | Free | Premium |
-| --- | --- | --- |
-| Best translation model | Unless the service is busy | Always |
-| Priority when the service is busy | No | Yes |
 
 ### Translation
 

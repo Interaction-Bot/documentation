@@ -74,4 +74,4 @@ The translation keeps the message readable:
 
 ## Translation quality
 
-Interaction Bot uses neural translation models. Short messages, slang, abbreviations and words that exist in several languages are the hardest cases. The language is generally detected right from about ten characters. Premium servers always get the best model and a priority when the service is busy.
+Interaction Bot uses neural translation models. Short messages, slang, abbreviations and words that exist in several languages are the hardest cases. The language is generally detected right from about ten characters.
