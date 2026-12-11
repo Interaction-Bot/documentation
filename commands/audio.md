@@ -4,7 +4,7 @@ description: The voice commands of Interaction Bot - text to speech, transcripti
 
 # Audio commands
 
-`<arg>` is a required option, `[arg]` an optional one. The **Needs** column tells what a command needs: **Voice time** = the daily voice time of the server, which all the voice features share (1 h 30 a day, 2 h 30 on a day with a [top.gg](https://top.gg/bot/893494390142697493/vote) vote, unlimited with [Premium](../premium/premium.md)); **Premium** = the command, or one of its options, needs a server with Premium.
+`<arg>` is a required option, `[arg]` an optional one. The **Needs** column tells what a command needs: **Voice time** = the daily voice time of the server, which all the voice features share (1 h 30 a day, 3 h on a day with a [top.gg](https://top.gg/bot/893494390142697493/vote) vote, unlimited with [Premium](../premium/premium.md)); **Premium** = the command, or one of its options, needs a server with Premium.
 
 The daily voice time (text to speech, transcription and recording) and the limits of each plan are explained in [Limits and privacy](../audio/limits-and-privacy.md). The settings of the voice features are on the dashboard, in the **Audio & AI** section: [Transcription](../website/dashboard/speech-to-text.md), [Text to speech](../website/dashboard/tts-channels.md), [FAQ](../website/dashboard/faq.md), [Voice recording](../website/dashboard/voice-recording.md) and [Temp voice](../website/dashboard/temp-voice.md).
 

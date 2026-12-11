@@ -17,7 +17,7 @@ Recording a voice channel means recording people. Only record when everyone in t
 
 ## Access
 
-Recording uses the **daily voice time** of the server, like reading aloud and transcription: 1 hour 30 minutes a day on a free server, 2 hours 30 minutes on a day when someone has voted for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote), and unlimited on Premium, where a server can record 6 hours a day. The rule depends on the feature:
+Recording uses the **daily voice time** of the server, like reading aloud and transcription: 1 hour 30 minutes a day on a free server, 3 hours on a day when someone has voted for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote), and unlimited on Premium, where a server can record 6 hours a day. The rule depends on the feature:
 
 | Feature | Who can use it |
 | --- | --- |
@@ -27,7 +27,7 @@ Recording uses the **daily voice time** of the server, like reading aloud and tr
 | `/record stop` | The member who started the recording, *Manage Server* or *Move Members*. See [Stopping](#stopping). |
 | `/record test`, `/record list`, `/record note`, `/record transcribe`, `/record transcribe-cancel` | No vote needed. See [Notes](#notes) and [Transcription](#transcription-of-a-recording) for their own rules. |
 
-When the daily voice time of the server is used up, `/record start` is refused until the counter starts again at midnight UTC. A vote on top.gg gives 2 h 30 for the day.
+When the daily voice time of the server is used up, `/record start` is refused until the counter starts again at midnight UTC. A vote on top.gg gives 3 h for the day.
 
 ### Who can start a recording
 
@@ -108,7 +108,7 @@ Possible refusals:
 | *The bot is already in another voice channel of this server. Join that channel to use it.* | The bot is in a channel where someone is served. Join it, or wait. |
 | *Recording is disabled on this server.* | The server switched recording off on the dashboard. |
 | *Keeping the recording when the channel is empty is a premium feature.* | `continuous` needs a premium server. |
-| *Voice time used up (title)* | The voice time of the server is over for today. See [Limits](#limits). A vote on top.gg gives 2 h 30 for the day. |
+| *Voice time used up (title)* | The voice time of the server is over for today. See [Limits](#limits). A vote on top.gg gives 3 h for the day. |
 | *Recording needs a text channel to post its announcement ...* | The bot cannot send messages and embeds in the channel where you ran the command. |
 
 ### Stopping
@@ -195,7 +195,7 @@ The check runs about 2 seconds after the last arrival or departure in the channe
 
 | | Free, or with a vote | Premium |
 | --- | --- | --- |
-| Voice time per server, per day | **1 h 30**, or **2 h 30** on a day with a vote. The recording uses it. | **Unlimited** |
+| Voice time per server, per day | **1 h 30**, or **3 h** on a day with a vote. The recording uses it. | **Unlimited** |
 | Recording time per server, per day | Included in the voice time | **6 hours** |
 | Length of one recording | 24 hours at most | 24 hours at most |
 | `continuous` (keep recording when the channel is empty) | No | Yes |
@@ -228,7 +228,7 @@ The check runs about 2 seconds after the last arrival or departure in the channe
 
 | Symptom | What to check |
 | --- | --- |
-| The command is refused with the message that the voice time is over for today | The daily voice time of the server is used up. A vote on top.gg gives 2 h 30 for the day, and Premium makes it unlimited. |
+| The command is refused with the message that the voice time is over for today | The daily voice time of the server is used up. A vote on top.gg gives 3 h for the day, and Premium makes it unlimited. |
 | *Recording needs a text channel ...* | Give the bot **Send Messages** and **Embed Links** in the channel where you run the command. |
 | *The bot could not join the voice channel.* | Give the bot **Connect** in that channel, then try again. |
 | No link in private messages | Your private messages are closed. Use `/record list`. |

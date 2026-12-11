@@ -23,7 +23,7 @@ The voice time counts the time the bot spends in a voice channel of the server w
 | Plan | Voice time per day | Recording per day |
 | --- | --- | --- |
 | Free | 1 h 30 | Included in the voice time |
-| Free, on a day when someone voted for the bot | 2 h 30 | Included in the voice time |
+| Free, on a day when someone voted for the bot | 3 h | Included in the voice time |
 | Premium | Unlimited | 6 hours |
 
 | Feature | Free | With a top.gg vote | Premium |
@@ -39,7 +39,7 @@ The voice time counts the time the bot spends in a voice channel of the server w
 
 ### How a vote adds time
 
-A vote for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote) gives the server **2 h 30** of voice time for the day, instead of 1 h 30. It also unlocks all the Premium voices for 24 hours, 48 hours for a vote of the weekend.
+A vote for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote) gives the server **3 h** of voice time for the day, instead of 1 h 30. It also unlocks all the Premium voices for 24 hours, 48 hours for a vote of the weekend.
 
 * A vote counts when the person who starts the feature, or a person in the bot's voice channel, has voted in the last 24 hours (48 hours for a vote of the weekend). The vote of someone who is not there does not count.
 * A member can vote every 12 hours.
@@ -47,9 +47,9 @@ A vote for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote) gives
 
 ### What happens near the end
 
-* **5 minutes before the end**: the bot posts a message in the text channel, and says the same sentence out loud in the voice channel. The message is: *5 minutes of voice time left today.* On a free server, it also shows what a vote gives (2 h 30 of voice a day) and what Premium gives (unlimited voice), with a **Vote** and a **Premium** button.
+* **5 minutes before the end**: the bot posts a message in the text channel, and says the same sentence out loud in the voice channel. The message is: *5 minutes of voice time left today.* On a free server, it also shows what a vote gives (3 h of voice a day) and what Premium gives (unlimited voice), with a **Vote** and a **Premium** button.
 * **At the end**: the reading and the transcription stop, and the bot leaves the voice channel. The message says that the voice time of the day is used up and when it comes back.
-* **Recording**: on a free server, a recording is paused, and nothing is lost. It starts again as soon as someone in the voice channel votes for the bot, if the vote adds time, from 1 h 30 to 2 h 30. Without a vote within 30 minutes, the recording stops, it is saved, and the bot sends the link.
+* **Recording**: on a free server, a recording is paused, and nothing is lost. It starts again as soon as someone in the voice channel votes for the bot, if the vote adds time, from 1 h 30 to 3 h. Without a vote within 30 minutes, the recording stops, it is saved, and the bot sends the link.
 * Once the hour from a vote is used up, nothing starts again that day, except on Premium. A command that starts a voice feature is refused with the same message.
 
 ### Recording limit on Premium
@@ -64,7 +64,7 @@ When a limit is reached, the bot explains it in a short message, with a **Premiu
 
 Run `/limits` to see the voice time of your server and what it can do. The answer is private and shows:
 
-* the sentence *1 h 30 min of voice a day, 2 h 30 min with a vote, unlimited with Premium*;
+* the sentence *1 h 30 min of voice a day, 3 h with a vote, unlimited with Premium*;
 * the voice time used today and when it comes back, or *unlimited* on Premium;
 * one line for each feature: reading aloud, transcription and recording, for the plan in use;
 * the **Vote** and **Premium** buttons, when they give more.

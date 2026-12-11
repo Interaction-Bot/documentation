@@ -53,13 +53,13 @@ The comparison below is the one of the Premium page of the website. The limits a
 
 ### Voice
 
-A **top.gg vote**, which lasts 24 hours, also gives the 20 Premium voices and raises the voice time of the day from 1 h 30 to 2 h 30. See [Limits and privacy](../audio/limits-and-privacy.md#voice-limits-by-plan).
+A **top.gg vote**, which lasts 24 hours, also gives the 20 Premium voices and raises the voice time of the day from 1 h 30 to 3 h. See [Limits and privacy](../audio/limits-and-privacy.md#voice-limits-by-plan).
 
 | Feature | Free | Premium |
 | --- | --- | --- |
 | Voices | 2 standard voices | All voices |
 | Best text to speech model | No | Yes. Reading aloud uses Google Gemini, a more natural model, in every language. |
-| Voice time per day, shared by reading, transcription and recording | 1 h 30, or 2 h 30 with a top.gg vote | Unlimited |
+| Voice time per day, shared by reading, transcription and recording | 1 h 30, or 3 h with a top.gg vote | Unlimited |
 | Length of a message read aloud (`/tts say`, `/tts start`, TTS channels) | 60 seconds | Up to 2 minutes, with priority |
 | People transcribed at the same time | 5 | 25 |
 | Most accurate transcription model | No | Yes |
@@ -106,7 +106,7 @@ These features are available without Premium, on every server:
 * the [AI setup](../management/ai-setup.md), within its free daily requests;
 * the personal language, the [user app](../commands/user-app.md) and the live transcription Activity (without its live translation).
 
-On a free server, every voice feature (reading aloud, transcription and recording) shares one daily voice time of 1 h 30. A vote on top.gg from someone in the voice channel, or from the person who runs the command, gives the server 2 h 30 for the day and unlocks the Premium voices for 24 hours. Premium removes the voice time limit, and recording is then limited to 6 hours a day. See [Limits and privacy](../audio/limits-and-privacy.md).
+On a free server, every voice feature (reading aloud, transcription and recording) shares one daily voice time of 1 h 30. A vote on top.gg from someone in the voice channel, or from the person who runs the command, gives the server 3 h for the day and unlocks the Premium voices for 24 hours. Premium removes the voice time limit, and recording is then limited to 6 hours a day. See [Limits and privacy](../audio/limits-and-privacy.md).
 
 Example: with the role @french translated into English, Japanese, Brazilian and Spanish, a message of a member with this role produces 4 translations. A free server is limited to 3 translations per message, a Premium server to 20. The warning shown when the limit is exceeded is explained on the [Overview](../website/dashboard/overview.md) page.
 

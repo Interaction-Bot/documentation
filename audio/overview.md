@@ -22,7 +22,7 @@ Interaction Bot can **speak** in a voice channel (text to speech, TTS) and **wri
 
 ## Before you start
 
-* Every voice feature shares one **daily voice time** per server: 1 hour 30 minutes on a free server, 2 hours 30 minutes on a day when someone has voted for the bot on top.gg, and unlimited with Premium. No vote is needed to use a feature yourself. See [Access](voice.md#access).
+* Every voice feature shares one **daily voice time** per server: 1 hour 30 minutes on a free server, 3 hours on a day when someone has voted for the bot on top.gg, and unlimited with Premium. No vote is needed to use a feature yourself. See [Access](voice.md#access).
 * The bot needs **Connect** and **Speak** in the voice channel, and permission to post in the text channel of a transcription, see [Permissions](voice.md#permissions).
 * The day starts again at midnight UTC. See [Daily time and stop](voice.md#daily-time-and-stop) and [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan).
 
