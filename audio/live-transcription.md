@@ -114,7 +114,7 @@ The settings are on the dashboard page [Transcription](../website/dashboard/spee
 
 ## Privacy
 
-* The voice of the channel is sent to the speech service, as for any transcription. The bot writes **nothing** of the transcript to its database.
+* The voice of the channel is sent to the speech service, as for any transcription. The speech service can use an AI speech-to-text provider, which does not keep the audio once it is processed. See [Security and privacy](../security.md#who-can-read-the-data). The bot writes **nothing** of the transcript to its database.
 * The finished lines are kept **in memory**, only while the transcription runs. When the transcription stops, the lines are dropped. The Activity server keeps the lines of a room while someone watches it, and forgets them 30 seconds after the last viewer left.
 * A viewer's language choice is kept in the browser of the viewer only.
 * The recording of a voice channel respects the **Do not record me** opt-out of the [Account](../website/dashboard/account.md#privacy) page. The transcription respects it too: a member who opted out is not transcribed. See [Limits and privacy](limits-and-privacy.md#privacy-opt-outs).
