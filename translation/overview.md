@@ -24,7 +24,7 @@ Translation is configured on the [dashboard](../website/dashboard/) or with the 
 
 ## Translation from the first minute
 
-A new server gets one rule when the bot joins it: the whole server is translated into the language of the server on Discord. Change it or delete it in the [Translation rules](../website/dashboard/translation-rules.md#the-rule-of-a-new-server) page.
+A new server has no rule: nothing is translated until you make one in the [Translation rules](../website/dashboard/translation-rules.md#a-new-server) page, with `/rules` or with the AI setup.
 
 ## How the bot translates a message
 
