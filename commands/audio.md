@@ -48,7 +48,7 @@ See [Voice recording](../audio/recording.md).
 | `/record transcribe [recording]` | Transcribes a recording of this server, in the background. Your latest recording is used when you do not choose one. | — |
 | `/record transcribe-cancel` | Cancels your running transcription on this server. | — |
 
-A recording is kept for 7 days, or 30 days on a server with Premium. Transcribing a recording is free: 1 every 30 days without Premium. With Premium, each recording can be transcribed, up to 6 hours of recording per day. A recording uses the daily voice time of the server; a Premium server records up to 6 hours a day.
+A recording is kept for 7 days, or 30 days on a server with Premium. Transcribing a recording is free: 1 every 30 days without Premium, 6 every 24 hours with Premium. A recording uses the daily voice time of the server; a Premium server records up to 6 hours a day.
 
 ## Temporary voice channels
 

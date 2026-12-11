@@ -80,7 +80,7 @@ A **top.gg vote**, which lasts 24 hours, also gives the 20 Premium voices and ra
 | Continuous mode (up to 24 h, even in an empty channel) | No | Yes |
 | Automatic recording | No | Yes |
 | Recordings kept available for | 7 days | 30 days |
-| Transcription of recordings | 1 per month | Up to 6 hours of recording per day |
+| Transcription of recordings | 1 per month | 6 per day |
 
 ### Management
 

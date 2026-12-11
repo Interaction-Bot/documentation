@@ -81,7 +81,7 @@ The **Transcript** section turns the recording into text: each passage comes wit
 * The text is shown when it is ready, and exported as **TXT**, **SRT**, **VTT** or **JSON**.
 * The bot also sends you a private message when the transcription is ready, or when it has failed.
 * The transcription is not possible while the recording is in progress, after it expired, or when the server turned it off.
-* The limits (one transcription every 30 days on a free server, up to 6 hours of recording a day with Premium) are explained in [Transcription of a recording](../audio/recording.md#transcription-of-a-recording).
+* The limits (one transcription every 30 days on a free server, six every 24 hours with Premium) are explained in [Transcription of a recording](../audio/recording.md#transcription-of-a-recording).
 
 Messages you can see:
 
@@ -89,7 +89,7 @@ Messages you can see:
 | --- | --- |
 | *Transcription is turned off on this server.* | The server does not allow transcriptions of its recordings. |
 | *A transcription of this recording is already running.* | Wait for it, or cancel it. |
-| A message about the transcription limit | The server reached its limit: one transcription a month without Premium, or 6 hours of recording a day with Premium. The page says when it starts again. |
+| *You have reached today's limit. Try again tomorrow.* / *One transcription per month on a free server, six per day with Premium.* | The server reached its limit. The page says when it starts again. |
 | *This recording is too long to be transcribed.* | A track is longer than 4 hours. |
 | *There is no speech to transcribe in this recording.* | Nothing was heard in the recording. |
 | *The transcription could not be started. Try again.* | Any other error. Try again later. |

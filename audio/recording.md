@@ -172,11 +172,11 @@ A recording can be turned into text, one speaker at a time, merged by time.
 * Cancel it with `/record transcribe-cancel`, or with the **Cancel** button on the website.
 * The server can switch transcription off for its recordings: *Allow transcription of recordings* on the [dashboard](../website/dashboard/voice-recording.md#recording).
 
-The limit depends on the plan of the server **when the recording started**:
+A server can ask for a number of transcriptions, counted in a sliding window. The window depends on the plan of the server **when the recording started**. A transcription is one request for one recording, whatever its length. One that failed or was cancelled is not counted:
 
 | | Free, or with a vote | Premium |
 | --- | --- | --- |
-| Transcriptions | 1 every **30 days** per server | Each recording can be transcribed, up to **6 hours of recording per day** for the server |
+| Transcriptions per server | 1 every **30 days**, and 1 more per vote given to the server (3 more at most) | **6** every **24 hours** |
 
 Only one transcription of a member runs at a time.
 
@@ -201,7 +201,7 @@ The check runs about 2 seconds after the last arrival or departure in the channe
 | `continuous` (keep recording when the channel is empty) | No | Yes |
 | Automatic recording | No | Yes |
 | Retention of a recording | 7 days | 30 days |
-| Transcriptions of recordings | 1 every 30 days per server | Up to 6 hours of recording per day |
+| Transcriptions per server | 1 every 30 days, 1 more per vote | 6 every 24 hours |
 | Start | Within the daily voice time | Always |
 
 * The **daily voice time** counts the time the bot is in a voice channel of the server with someone in it, for reading aloud, transcription and recording together. It starts again at **midnight UTC**.
