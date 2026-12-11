@@ -23,7 +23,6 @@ The voice features work on every server, and no vote is needed to use them. They
 | `/tts say`, `/tts start`, TTS rules (set on the dashboard) | Everyone, within the daily voice time of the server. Two standard voices are free. A vote or Premium unlocks the other voices. |
 | `/transcribe start`, `/transcribe live`, automatic transcription (set on the dashboard) | Everyone, within the daily voice time of the server. |
 | `/connect` | Everyone: no vote and no Premium. |
-| `/tts voice` | No vote needed. See [Voices](voices.md). |
 | `/tts stop`, `/disconnect`, `/transcribe stop` | No vote needed. |
 
 ## Permissions
@@ -36,7 +35,7 @@ The bot needs these permissions. See also [Permissions](../permissions.md).
 | Text channel of a transcription | **Send Messages**; **Embed Links** for the *embed* style; **Manage Webhooks** for the *webhook* style (without it, plain messages are posted) |
 | Text channel of a TTS rule | **View Channel** and **Read Message History**, so that the bot reads the messages. The bot also needs **Connect** and **Speak** in the voice channel where the messages are read. |
 
-Text to speech also has permissions set by the server (dashboard, tab **Permissions**): **Start and stop** (`/tts start`, `/tts stop`), **Automatic reading** (messages read without `/tts say`), and **Choose a voice** (`/tts voice`). Each one is open to everyone unless the server lists roles and members. Members with *Manage Server* are always allowed.
+Text to speech also has permissions set by the server (dashboard, tab **Permissions**): **Start and stop** (`/tts start`, `/tts stop`), and **Automatic reading** (messages read without `/tts say`). Each one is open to everyone unless the server lists roles and members. Members with *Manage Server* are always allowed.
 
 ## Commands
 
@@ -44,10 +43,9 @@ Text to speech also has permissions set by the server (dashboard, tab **Permissi
 | --- | --- |
 | `/connect [channel]` | Connect the bot to a voice or stage channel (yours by default). If the bot is already connected to another channel, members vote to move it. See [Access](#access). |
 | `/disconnect` | Disconnect the bot from its voice channel. Members vote when enough of them are in the channel. |
-| `/tts say query [language] [voice]` | Read a text aloud in your voice channel (the bot joins it). The text can have up to **500 characters**. `voice` chooses the voice for this message, see [Voices](voices.md). |
+| `/tts say query [language] [voice]` | Read a text aloud in your voice channel (the bot joins it). The text can have up to **500 characters**. `voice` chooses the voice for this message only, see [Voices](voices.md#voice-of-a-single-message-tts-say). |
 | `/tts start` | Join your voice channel and read the messages of this chat and of the chat of the voice channel. See [`/tts start` (session)](#tts-start-session). |
 | `/tts stop` | Leave the voice channel, end the session and cut the speech in progress. |
-| `/tts voice [voice] [reset]` | Show or choose your voice. See [Voices](voices.md#choose-your-voice-tts-voice). |
 | `/transcribe start [channel] [language] [translate-to] [style]` | Transcribe the voice channel you are in. The transcriptions are posted in `channel` (this channel by default). See [`/transcribe start`](#transcribe-start). |
 | `/transcribe stop` | Stop the transcription. See [Daily time and stop](#daily-time-and-stop). |
 | `/transcribe live` | Open the live transcription Activity of your voice channel. Starts the transcription if none runs, with the checks of `/transcribe start`. See [Live transcription](live-transcription.md). |
@@ -69,17 +67,17 @@ The commands that set the rules of the reading and of the transcription (`/tts s
 
 * The text can have up to **500 characters**. Longer texts are refused with *The text is too long (maximum 500 characters).*
 * The language is **detected automatically** when you leave it empty. Otherwise, start typing the language name (or its code) and pick it from the suggestions.
-* The voice is chosen in this order: the `voice` of the command, then your own voice (when the server lets members choose one, see [Voices](voices.md#who-can-do-what)), then the default voice of the server.
+* The voice is the `voice` of the command, else the default voice of the server (the first enabled voice of its order, see [Voices](voices.md)).
 * If the chosen language has no voice, the text is read with the **speech service's default voice** for that language.
 * The bot joins your voice channel if it is not connected. If it is already connected to another voice channel of the server, the command answers *I am already reading in another voice channel.*
 * Texts are played **one after the other**. Up to **5 texts** can wait behind the one playing. Beyond that, the bot answers *Too many texts are waiting to be read, please wait a moment.*
-* `/tts say` and `/tts start` can be used once every 5 seconds per member; `/tts stop` and `/tts voice` once every 3 seconds.
+* `/tts say` and `/tts start` can be used once every 5 seconds per member; `/tts stop` once every 3 seconds.
 * The text read counts towards the **daily voice time** of the server: 30 minutes free, 1 hour on a day with a vote, unlimited on Premium. The counter starts again every day at midnight UTC. On a free server, a message is read for **60 seconds** at most, and the rest is cut. With Premium, a message is read for up to **2 minutes**.
 * Two standard voices are free, Emily and Ethan. A vote or Premium unlocks the other voices, see [Voices](voices.md#access).
 
 ### `/tts start` (session)
 
-Joins your voice channel and reads the messages of **this chat** and of the **chat of the voice channel** aloud, without a command for each message. When the server lets members choose their voice, each member of the voice channel gets a voice of its own; otherwise everybody is read with the voice of the server. Use `/tts stop` to leave.
+Joins your voice channel and reads the messages of **this chat** and of the **chat of the voice channel** aloud, without a command for each message. Each member of the voice channel gets a different voice, in the order set by the server; when the server turned this off, everybody is read with the voice of the server. Use `/tts stop` to leave.
 
 The reading options of a session (who is read, the prefix, the name of the author, the emojis, the notices, the length limit...) are on the [Settings tab](../website/dashboard/tts-channels.md#settings) of the dashboard. Who can start and stop a session is set on the [Permissions tab](../website/dashboard/tts-channels.md#permissions).
 

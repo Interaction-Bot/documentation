@@ -13,7 +13,7 @@ Interaction Bot can **speak** in a voice channel (text to speech, TTS) and **wri
 | Have the bot read a text aloud, once | [`/tts say`](voice.md#tts-say) | No setting needed |
 | Have the bot read the messages of a text channel, a forum or a server | [TTS rules](voice.md#tts-channels) | Dashboard, [Text to speech](../website/dashboard/tts-channels.md) |
 | Read the messages of a voice channel session, without a command for each message | [`/tts start`](voice.md#tts-start-session) | Dashboard, [Text to speech](../website/dashboard/tts-channels.md#settings) (reading options) |
-| Choose the voice that reads my messages | [`/tts voice`](voices.md#choose-your-voice-tts-voice) | Dashboard, [Text to speech](../website/dashboard/tts-channels.md#voices) |
+| Choose the voices of the server and their order | [Voices](voices.md) | Dashboard, [Text to speech](../website/dashboard/tts-channels.md#voices) |
 | Transcribe a voice channel on demand | [`/transcribe start`](voice.md#transcribe-start) | No setting needed |
 | Transcribe automatically when someone joins a voice channel | [Automatic transcription](voice.md#automatic-transcription) | Dashboard, [Transcription](../website/dashboard/speech-to-text.md) |
 | See the transcription live, line by line, in a Discord Activity | [Live transcription](live-transcription.md) (`/transcribe live`) | Dashboard, [Transcription](../website/dashboard/speech-to-text.md#live-transcription-activity) |

@@ -83,7 +83,7 @@ The voice features do not need a vote from the member who uses them. They work o
 | `/transcribe start`, `/transcribe live`, automatic transcription | Voice time of the server |
 | Live transcription from the Activity | Voice time of the server |
 | Recording (`/record start`) | Voice time of the server, and the recording permission |
-| `/connect`, `/tts voice`, `/tts stop`, `/transcribe stop`, `/disconnect` | Nothing |
+| `/connect`, `/tts stop`, `/transcribe stop`, `/disconnect` | Nothing |
 
 ## Vote reminder (`/reminder`)
 
