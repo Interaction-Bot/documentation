@@ -80,7 +80,7 @@ Example: `#english` (English), `#francais` (French) and `#espanol` (Spanish) are
 
 In **More options > Advanced**, the option **Translate in the original channel too** translates a message written in another language than the one of its channel into the language of that channel first, then sends it to the other channels as usual. It is used only when the language is detected with confidence.
 
-Pictures and files sent **without text** have no language to detect: they are copied to the other channels when **Send even if the text seems already translated** is on. It is on for a new link. A picture sent with text always goes with its translation (8 MB of files at most per message).
+Pictures and files sent **without text** have no language to detect: they are copied to the other channels when **Always send** is on in the options of the link. It is on for a new link. A picture sent with text always goes with its translation (8 MB of files at most per message).
 
 Limits: a free server can have **one link of 3 channels**; a Premium server **25 links of 10 channels**.
 
