@@ -35,6 +35,7 @@ The bot never pings anybody in a translation: `@everyone`, roles and members app
 | **Languages**                           | The rule         | The target language(s). Every message that is not in this language is translated into it.                                    |
 | **Send the translations to**            | Sending          | The channel where the translation is posted. *The same channel* by default. Not used by linked channels.                      |
 | **Send style**                          | Sending          | As the author, bot message, bot card, or thread (channel rules only, see below).                                              |
+| **Group the languages in one card**, **Show the original message in the card** | Sending, with the bot card style | One card for all the languages of the rule instead of one message per language, and the original text at the top of the card. See [The grouped card](#the-grouped-card). |
 | **Look in the thread**, **Archive the thread after**, **Show the language** | Advanced, with the thread style | How the translations look in the thread (as the author, bot message or bot card), the inactivity before the thread is archived (1 h, 24 h, 3 d or 7 d), and whether the language is written above each translation (on by default). |
 | **Delete the original message**         | Deletion         | The original message is deleted when a translation is really sent. Needs *Manage Messages*. Not available with the thread style, which keeps the original message. |
 | **Delete the translation after**        | Deletion         | *Never*, *Automatic (reading time)* (0.13 second per character, at least 25 seconds), or *After N seconds* (from 5 seconds to 24 hours). |
@@ -42,6 +43,35 @@ The bot never pings anybody in a translation: `@everyone`, roles and members app
 | **Send even if the text seems already translated** | Advanced | Send the translation even if the message already seems to be in the target language, or when the bot is not sure of the detected language. |
 | **Translate in the original channel too** | Advanced, linked channels | A message written in another language than the one of its channel is first translated into the language of that channel. |
 | **Enabled** (switch)                    | The rules page   | Pause a rule without deleting it.                                                                                             |
+
+### The grouped card
+
+With the **bot card** style, a rule that translates into several languages normally sends **one card per language**. Turn on **Group the languages in one card** (in **More options**, under the style) and the bot sends **one card** with a section for each language:
+
+```
+Author name
+English (en)
+Hello everyone, good morning!
+
+Spanish (es)
+¡Hola a todos, buenos días!
+
+French (fr)
+Bonjour à tous, bon matin !
+Portuguese (pt) -> English (en), Spanish (es), French (fr).
+```
+
+The footer lists the original language and the languages of the card. The option is free and is only offered with the *Bot card* style. It works for every kind of rule (channel, category, server, role, two languages in one channel); linked channels send one language to each channel, so they have nothing to group.
+
+* **Show the original message in the card** (only when the languages are grouped) puts the original text first, in its own section. It is always on when the rule **deletes the original message**: the card keeps the text that would otherwise disappear. The original is deleted only once the card has been sent.
+* **A long text** is never cut. A card holds about 3,900 characters; what does not fit goes on a second card, and so on. A section that is longer than a card continues on the next card, under its language name.
+* **One language alone** (the others were skipped because the message was already in that language) is sent as the usual card without sections, unless the original is shown.
+* **Buttons and embeds**: if the original message has buttons, menus or embeds that are translated (Premium), the bot keeps one message per language, as a rule that is not grouped. A message holds a single set of buttons.
+* **Files** are attached once, to the first card.
+* **Editing** the original message translates every language again and edits the card. It counts as one new translation per language in the limit of 5 translations an hour for one message (a card with more than 5 languages can be edited once an hour). **Deleting** the original message deletes the card.
+* **The limit of translations per message** counts one translation per language: a card of 3 languages uses 3 (3 on a free server, 20 with Premium). Languages beyond the limit are not in the card.
+* The card is a bot message: it is not read aloud by [Read translations aloud](../audio/voice.md#reading-the-translations-aloud-premium), which reads the translations in the *As the author* style.
+* Like the *Bot card* style, it needs *Embed Links* (and *Attach Files* for the files).
 
 ### "Delete the original message" in practice
 

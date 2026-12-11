@@ -52,7 +52,7 @@ The popup asks first for what the rule applies to (the channel, the category, th
 
 The popup holds the options you change often. **More options** holds three groups:
 
-* **Sending**: the **channel** where the translations are sent (*The same channel* by default); the **style**: *As the author* (name and avatar of the author), *Bot message*, or *Bot card* (an embed).
+* **Sending**: the **channel** where the translations are sent (*The same channel* by default); the **style**: *As the author* (name and avatar of the author), *Bot message*, or *Bot card* (an embed). With the bot card, **Group the languages in one card** sends one card with a section per language instead of one message per language, and **Show the original message in the card** adds the original text at the top (it is always shown when the rule deletes the original message). See [The grouped card](../../translation/styles-and-options.md#the-grouped-card).
 * **Deletion**: **Delete the translation after**: *Never*, *Automatic (reading time)*, or *After N seconds* (from 5 seconds to 24 hours); and **Delete the original message** (needs the *Manage Messages* permission).
 * **Advanced**: **In a thread under the original message** (channel rules only, the original message is kept), with its look, archive delay and language label; **Translate bots** (Premium); **Send even if the text seems already translated**; and, for linked channels, **Translate in the original channel too**.
 
