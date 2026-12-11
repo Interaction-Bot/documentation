@@ -53,7 +53,7 @@ A **top.gg vote**, which lasts 24 hours, also gives the 20 Premium voices and ra
 | Voices | 2 standard voices | All voices |
 | Best text to speech model | No | Yes. Reading aloud uses Google Gemini, a more natural model, in every language. |
 | Voice time per day, shared by reading, transcription and recording | 1 h 30, or 3 h with a top.gg vote | Unlimited |
-| Length of a message read aloud (`/tts say`, `/tts start`, TTS channels) | 60 seconds | Up to 2 minutes, with priority |
+| Length of a message read aloud (`/tts say`, `/tts start`, TTS channels) | 60 seconds | Up to 2 minutes |
 | People transcribed at the same time | 5 | 25 |
 | Most accurate transcription model | No | Yes |
 | Transcription rules | 1 | 25 (3 per voice channel) |

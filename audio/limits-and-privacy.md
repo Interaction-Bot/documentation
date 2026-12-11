@@ -28,10 +28,10 @@ The voice time counts the time the bot spends in a voice channel of the server w
 
 | Feature | Free | With a top.gg vote | Premium |
 | --- | --- | --- | --- |
-| Text to speech (`/tts say`, `/tts start`, TTS channels) | Two standard voices: Emily, a female voice, and Ethan, a male voice. Both speak every language. A message is read for 60 seconds at most, the rest is cut. | All the voices of the Premium catalogue (20 voices) | All voices and cloned voices. Messages are read for up to 2 minutes. Priority. |
+| Text to speech (`/tts say`, `/tts start`, TTS channels) | Two standard voices: Emily, a female voice, and Ethan, a male voice. Both speak every language. A message is read for 60 seconds at most, the rest is cut. | All the voices of the Premium catalogue (20 voices) | All voices. Messages are read for up to 2 minutes. |
 | Live transcription (`/transcribe start`, `/transcribe live`, automatic transcription) | Up to 5 people transcribed at the same time. | Up to 5 people transcribed at the same time. | Up to 25 people transcribed at the same time, with the most accurate model. |
 | Translation of the transcription | No | No | Yes |
-| Recording (`/record start`) | Kept for 7 days. One transcription of a recording per month. | Same as free | Up to 6 hours a day, 24 hours at most per recording. Kept for 30 days. Recordings can be transcribed, up to 6 hours of recording per day. |
+| Recording (`/record start`) | Kept for 7 days. One transcription of a recording per month. | Same as free | Up to 6 hours a day, 24 hours at most per recording. Kept for 30 days. 6 transcriptions of recordings every 24 hours. |
 
 * Reading aloud, transcription and recording add up in the voice time. A session has no length of its own: the voice time of the day decides.
 * On a free server, the live transcription can be full at busy times. Premium servers come first.
