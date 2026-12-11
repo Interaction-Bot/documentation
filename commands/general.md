@@ -62,7 +62,7 @@ The bot has no configuration command. Everything is set up on the [dashboard](..
 
 ## Vote reminder
 
-A vote for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote) gives the server 1 hour of voice time for the day, instead of 30 minutes, and unlocks the Premium voices for 24 hours. A vote is valid for 24 hours, and it counts when it comes from someone in the voice channel, or from the person who runs the command. [Premium](../premium/premium.md) makes the voice time unlimited.
+A vote for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote) gives the server 3 h of voice time for the day, instead of 1 h 30, and unlocks the Premium voices for 24 hours. A vote is valid for 24 hours, and it counts when it comes from someone in the voice channel, or from the person who runs the command. [Premium](../premium/premium.md) makes the voice time unlimited.
 
 `/reminder enable:True` asks the bot to send you a private message, once a day, as long as your last vote is more than 24 hours old. `/reminder enable:False` turns it off. The setting is personal: it applies on every server. The same switch is on the [Account page](../website/dashboard/account.md).
 

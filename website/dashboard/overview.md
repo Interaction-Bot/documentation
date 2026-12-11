@@ -57,7 +57,7 @@ When a member edits a message that was translated, its translations are edited t
 
 ### Vote and promo messages
 
-Once a day, after a command, the bot can remind a member that a vote on top.gg gives every Premium voice for 24 hours and 1 hour of voice time for the day. Turn this switch off to hide this reminder. The vote is never required to use the voice features. When the voice time is used up, the bot still explains it, with the vote and Premium buttons. It is on by default.
+Once a day, after a command, the bot can remind a member that a vote on top.gg gives every Premium voice for 24 hours and 3 h of voice time for the day. Turn this switch off to hide this reminder. The vote is never required to use the voice features. When the voice time is used up, the bot still explains it, with the vote and Premium buttons. It is on by default.
 
 ### Leave the voice channel
 
