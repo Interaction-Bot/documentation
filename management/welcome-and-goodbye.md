@@ -84,7 +84,7 @@ Notes:
 Turn on _**Show the message as a card**_ to show the text in a card: a title, a text, a colored edge and a picture, like a Discord embed. The card can also show:
 
 * the **avatar** of the member as a small picture (_**Show the member's avatar**_, on by default);
-* a **large picture** at the bottom, chosen in the card editor (see [Your pictures](#your-pictures));
+* a **large picture** at the bottom, chosen in the card editor (see [Your pictures](#your-pictures)). It can be an **animated GIF**, which stays animated in Discord;
 * a small **footer** text.
 
 The card needs the *Embed Links* permission in the channel.
@@ -104,7 +104,9 @@ Without a picture of your own, the banner uses one of the gradient designs (_Aur
 
 ### Your pictures
 
-Drop a picture in the _**Your picture**_ area, or click it to choose one. Accepted formats: **PNG, JPEG or WebP**, **4 MB** at most. The bot resizes and cleans the picture before it keeps it. A server can keep **10 pictures** and **20 MB** in total. Delete a picture with its trash button; a banner that used it goes back to the default design.
+Drop a picture in the _**Your picture**_ area, or click it to choose one. Accepted formats: **PNG, JPEG or WebP**, **4 MB** at most. The bot resizes and cleans the picture before it keeps it.
+
+The picture of a card and the pictures of the message builder also accept an **animated GIF**: up to **4 MB** and **300 images**, at most **800 px** on its longest side. A GIF is not cropped, so that it stays animated. For a bigger GIF, paste its address in the _**Address**_ field instead of sending the file. A server can keep **10 pictures** and **20 MB** in total. Delete a picture with its trash button; a banner that used it goes back to the default design.
 
 The recommended size is **1000 × 350 px** for a banner, and **1200 × 675 px** for the large picture of a card.
 
@@ -199,7 +201,7 @@ Errors shown by the test:
 | Elements in a custom banner | 20 |
 | Pictures in a custom banner | 4 |
 | Pictures kept by a server | 10 pictures, 20 MB in total |
-| Picture sent from the page | PNG, JPEG or WebP, 4 MB |
+| Picture sent from the page | PNG, JPEG or WebP, 4 MB; an animated GIF for the picture of a card, 4 MB and 300 images |
 | Variants of a message | 20 |
 | Ghost mention channels | 5 |
 | Reactions on the welcome | 2 |
