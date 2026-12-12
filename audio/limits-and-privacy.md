@@ -34,7 +34,6 @@ The voice time counts the time the bot spends in a voice channel of the server w
 | Recording (`/record start`) | Kept for 7 days. One transcription of a recording per month. | Same as free | Up to 6 hours a day, 24 hours at most per recording. Kept for 30 days. 6 transcriptions of recordings every 24 hours. |
 
 * Reading aloud, transcription and recording add up in the voice time. A session has no length of its own: the voice time of the day decides.
-* On a free server, the live transcription can be full at busy times. Premium servers come first.
 * The other features, such as the translation of messages, do not change with these plans.
 
 ### How a vote adds time
