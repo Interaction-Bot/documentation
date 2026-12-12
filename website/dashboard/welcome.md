@@ -52,8 +52,7 @@ The welcome message is posted in a channel when a member joins. The tab has two 
 | **Send a message when someone joins** | Off | Turns the message on. |
 | **Channel** | Nothing chosen | A text channel or an announcement channel. A channel is required when the message is on. |
 | **Message** | Empty | The text of the message, written with the message builder (see [The message builder](#the-message-builder)). Up to **2000** characters. |
-| **Insert a detail** | - | Buttons that add a variable at the cursor, such as _**Mention the member**_, _**Member name**_ or _**Member rank (1st, 2nd…)**_. |
-| **Mention the new member** | On | The new member is mentioned and notified. Off: the name is written as plain text, and nobody is pinged. |
+| **Insert a detail** | - | Buttons that add a variable at the cursor, such as _**Mention the member**_, _**Member name**_ or _**Member rank (1st, 2nd…)**_. `{user}` mentions the new member (they are notified); `{user.display_name}` writes the name as plain text (nobody is pinged). |
 | **Show the message as a card** | Off | Shows the text as a card: see [Card](#card). |
 | **Send a welcome banner** | Off | Sends a banner with the message: see [Banner](#banner). |
 | **Delete the message automatically** | Never | The welcome message is deleted after 10 seconds, 30 seconds, 1 minute, 5 minutes or 1 hour. _Never_ keeps it. |
