@@ -23,6 +23,7 @@ The bot has no configuration command: the settings are made on the [dashboard](.
 | --- | --- | --- |
 | `/config` | How to set up the bot: the dashboard or the AI setup | Everybody |
 | `/ai setup` | Start a conversation with the AI in this channel to configure the bot | Manage Server |
+| `/bot-language <language>` | Sets the language of the bot on this server | Manage Server |
 | `/dashboard` 👤 | Sends the link to the dashboard of the Interaction Bot. | Everybody |
 
 ### Premium

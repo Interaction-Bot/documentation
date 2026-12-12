@@ -50,7 +50,7 @@ A vote for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote) gives
 * **5 minutes before the end**: the bot posts a message in the text channel, and says the same sentence out loud in the voice channel. The message is: *5 minutes of voice time left today.* On a free server, it also shows what a vote gives (3 h of voice a day) and what Premium gives (unlimited voice), with a **Vote** and a **Premium** button.
 * **At the end**: the reading and the transcription stop, and the bot leaves the voice channel. The message says that the voice time of the day is used up and when it comes back.
 * **Recording**: on a free server, a recording is paused, and nothing is lost. It starts again as soon as someone in the voice channel votes for the bot, if the vote adds time, from 1 h 30 to 3 h. Without a vote within 30 minutes, the recording stops, it is saved, and the bot sends the link.
-* Once the hour from a vote is used up, nothing starts again that day, except on Premium. A command that starts a voice feature is refused with the same message.
+* Once the voice time of the day is used up, with or without a vote, nothing starts again that day, except on Premium. A command that starts a voice feature is refused with the same message.
 
 ### Recording limit on Premium
 

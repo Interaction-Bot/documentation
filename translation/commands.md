@@ -35,7 +35,7 @@ Right click (long press on mobile) any message, then **Apps**:
 * **Translate**: translates the message into your personal language (see above). The result is only visible to you.
 * **Detect**: tells you in which language the message is written. The answer is only visible to you.
 
-The **Translate** menu on a message written by **another bot** needs [Premium](../premium/premium.md) (the server or your personal subscription).
+The **Translate** menu is free for the messages written by members. Only the messages of **another bot** or of a **webhook** need [Premium](../premium/premium.md) (the server or your personal subscription).
 
 <figure><img src="../.gitbook/assets/discord-apps-translate.png" alt="Apps > Translate: the translation, only visible to you"><figcaption><p>Apps > Translate: the translation, only visible to you</p></figcaption></figure>
 

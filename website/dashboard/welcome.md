@@ -129,7 +129,7 @@ The card is shown when _**Show the message as a card**_ is on.
 | **Text of the card** | Empty | The body of the card. Up to **4096** characters. |
 | **Color** | Blue (`#3894FE`) | The color of the edge of the card. |
 | **Show the member's avatar** | On | Shows the avatar of the member as a small picture. |
-| **Picture of the card** | None | A large picture at the bottom of the card. Recommended size: **1200 × 675 px** (16:9). |
+| **Picture of the card** | None | A large picture at the bottom of the card. Recommended size: **1200 × 675 px** (16:9). PNG, JPEG, WebP or **animated GIF** (4 MB and 300 images at most; a GIF is not cropped, so that it stays animated). A bigger GIF can be given by its address. |
 | **Small text at the bottom** | Empty | The footer of the card. Up to **2048** characters. |
 
 The title, the text and the footer together cannot be more than **6000** characters (the limit of Discord).
@@ -285,7 +285,7 @@ When the save fails, the page shows the reason:
 | Elements of a custom banner | 20 |
 | Pictures of a custom banner | 4 |
 | Pictures kept by a server | 10 pictures, 20 MB in total |
-| Picture sent from the page | PNG, JPEG or WebP, 4 MB |
+| Picture sent from the page | PNG, JPEG or WebP, 4 MB; an animated GIF for the picture of a card, 4 MB and 300 images |
 | Variants of a message | 20 |
 | Ghost mention channels | 5 |
 | Reactions | 2 |

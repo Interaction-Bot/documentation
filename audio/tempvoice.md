@@ -61,7 +61,7 @@ Each command of this table can also be run from the buttons of the control panel
 
 | Command | Description |
 | --- | --- |
-| `/voice name <name>` | Renames the channel (64 characters at most for your text; the channel name has 100 at most, Discord's limit). A rename is accepted once every **5 minutes**. |
+| `/voice name <name>` | Renames the channel (64 characters at most for your text; the channel name has 100 at most, Discord's limit). Discord accepts **2 renames per 10 minutes** for a channel; the bot follows the same limit. |
 | `/voice limit <0-99>` | Sets the user limit. `0` means no limit. |
 | `/voice privacy <mode>` | Locks, unlocks, hides, unhides, locks or unlocks the chat of your channel. Lock and hide are independent: both can be on at once. |
 | `/voice claim` | Takes over the channel when its owner has left (refused while the owner is still connected). Any member of the channel can run it. |
@@ -76,7 +76,7 @@ Each command of this table can also be run from the buttons of the control panel
 | `/voice bitrate <kbps>` | Sets the audio quality, from **8** to **384** kbps. |
 | `/voice request <channel>` | Asks the owner of a locked or hidden channel to let you in. |
 | `/voice purge` | Disconnects everybody except you, your trusted members and the moderators. |
-| `/voice reset` | Back to the defaults of the Join to create channel: name, limit, privacy, chat, bitrate, region. Removes the trusted, blocked and invited members, the password, the waiting room and the thread. Forgets the saved settings of the owner. |
+| `/voice reset` | Back to the defaults of the Join to create channel: name, limit, privacy, chat, bitrate, region. Removes the trusted, blocked and invited members, the password, the waiting room and the thread. Forgets the saved settings of the owner. Everything is reset at once; if Discord does not accept a new rename yet, the channel keeps its name for now and gets its default name back as soon as Discord allows it. |
 | `/voice profile save`, `load`, `delete`, `list` | Saves the settings of your channel under a name, and applies them to a later channel. |
 
 ### `/voice user` (members of the channel)
@@ -169,7 +169,7 @@ When the server has a log channel (set on the [dashboard](../website/dashboard/t
 | Item | Limit |
 | --- | --- |
 | Name of a channel | 100 characters (Discord's limit), template included. |
-| Renames | One rename every **5 minutes** per channel. Other settings are not delayed. |
+| Renames | **2 renames per 10 minutes** per channel, the limit of Discord. Other settings are not delayed. |
 | User limit | 0 (no limit) to 99. |
 | Bitrate | 8 to 384 kbps. |
 | Status | 500 characters. |

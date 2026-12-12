@@ -97,6 +97,7 @@
 ## Changelogs
 
 * [Changelogs](changelogs/README.md)
+  * [December 2026](changelogs/2026-12.md)
   * [November 2026](changelogs/2026-11.md)
   * [October 2026 - server management](changelogs/2026-10-management.md)
   * [October 2026 - audio update](changelogs/2026-10-audio.md)

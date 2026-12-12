@@ -33,11 +33,13 @@ Each line shows a colored dot, its state, the response time when the service ans
 
 The service checks run in the background about every minute, whether or not the page is open, so a change can take up to a minute to appear.
 
+Each line shows what the members get. While the services answer well, the line is read from the real requests of the bot. When a request fails, the website sends a real test request, which takes the same path as a member's: when the main provider fails, a backup answers. If the backup answers, the line stays green or yellow.
+
 The states are:
 
 * <mark style="color:green;">Operational</mark>: the service answers, and the response time is under the limit of the service. The limits are 1.5 s for language detection, 4 s for translation, 8 s for text to speech and 15 s for speech to text.
 * <mark style="color:yellow;">Degraded</mark>: the service answers too slowly, or it is busy and refuses some requests for now. Translations can take longer than usual.
-* <mark style="color:red;">Outage</mark>: the service does not answer, or returns a server error. The bot cannot use it.
+* <mark style="color:red;">Outage</mark>: the service does not answer at all, not even through its backup. The bot cannot use it.
 * <mark style="color:gray;">Unknown</mark>: the state cannot be known for sure yet, for example until the first check has finished.
 
 ## Bot statistics

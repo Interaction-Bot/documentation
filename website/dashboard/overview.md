@@ -35,7 +35,13 @@ The **Bot settings** card has one line per setting, with its command on the righ
 
 ### Bot language
 
-The language of the messages of the bot on this server: its help, errors, panels and confirmations. **Automatic (server language)** (the default) uses the language of the server on Discord. You can also choose one of the available languages.
+The language of the messages of the bot on this server: its help, errors, panels and confirmations. **Automatic (server language)** (the default) uses the language of the server on Discord. You can also choose one of the available languages. The same setting is the `/bot-language` command.
+
+When the bot is added from the website to a server that is not a community server, it takes the Discord language of the person who adds it. Its welcome message has a language menu: a manager of the server can change the language of the bot there.
+
+### Answer everyone in the server language
+
+By default, the bot answers each person in the language of their Discord app. Turn on _**Answer everyone in the server language**_ to answer everyone in the bot language chosen above. It is off by default.
 
 ### Announcements channel
 

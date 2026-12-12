@@ -11,6 +11,7 @@ These commands are not about one feature. The complete list of every command is 
 | `/help [command]` 👤 | A card with the sections of the bot. `/help <command>` shows the details of one command. | Everybody |
 | `/config` | Says how the bot is set up, with two buttons: **Set up with AI** and the link to the dashboard. | Everybody |
 | `/ai setup` | Opens the AI setup conversation in the channel. See [AI setup](../management/ai-setup.md). | Manage Server |
+| `/bot-language <language>` | Sets the language of the bot on this server: automatic, or one of the 14 languages. The same setting is on the [Overview](../website/dashboard/overview.md#bot-language) page. | Manage Server |
 | `/dashboard` 👤 | Sends the link to the dashboard. | Everybody |
 | `/premium add [guild-id]` | Gives Premium to a server with one of your slots. See [Usage](../premium/usage.md). | Everybody |
 | `/premium remove [guild-id]` | Removes Premium from a server. See [Usage](../premium/usage.md). | Everybody |
@@ -28,7 +29,7 @@ These commands are not about one feature. The complete list of every command is 
 
 ## Setting up the bot
 
-The bot has no configuration command. Everything is set up on the [dashboard](../website/dashboard/README.md) of [interaction-bot.com](https://interaction-bot.com), or by talking to the AI setup: `/ai setup`, or the **Set up with AI** button of `/config` and `/help`. The AI setup reads the settings of the server, writes the plan of its changes, and changes nothing until you confirm it. See [AI setup](../management/ai-setup.md).
+Apart from `/bot-language`, the bot has no configuration command. Everything is set up on the [dashboard](../website/dashboard/README.md) of [interaction-bot.com](https://interaction-bot.com), or by talking to the AI setup: `/ai setup`, or the **Set up with AI** button of `/config` and `/help`. The AI setup reads the settings of the server, writes the plan of its changes, and changes nothing until you confirm it. See [AI setup](../management/ai-setup.md).
 
 `/config` needs a server: it does not work in private messages.
 
