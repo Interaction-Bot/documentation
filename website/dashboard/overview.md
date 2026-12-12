@@ -61,10 +61,6 @@ A server without Premium gets up to 3 translations of one message; a server with
 
 When a member edits a message that was translated, its translations are edited too, for a few hours after the message was sent. The bot translates again at most 5 times per message and per hour. It is on by default.
 
-### Vote and promo messages
-
-Once a day, after a command, the bot can remind a member that a vote on top.gg gives every Premium voice for 24 hours and 3 h of voice time for the day. Turn this switch off to hide this reminder. The vote is never required to use the voice features. When the voice time is used up, the bot still explains it, with the vote and Premium buttons. It is on by default.
-
 ### Leave the voice channel
 
 The bot leaves a voice channel as soon as no feature uses it any more: text to speech, transcription, recording, or the bot brought by `/connect` or `/tts say`. When **nobody but bots** is left in the channel, it waits the delay you choose here, then stops what it was doing there (each feature tells its usual end) and leaves:

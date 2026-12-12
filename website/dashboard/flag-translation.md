@@ -1,5 +1,5 @@
 ---
-description: "The Flags page of the dashboard: let members translate a message with a flag reaction, configure it per channel, and add flags automatically under the messages."
+description: "The Flags page of the dashboard: let members translate a message with a flag reaction, configure it for the whole server, a category, a channel or a role, and add flags automatically under the messages."
 ---
 
 # Flags
@@ -20,47 +20,52 @@ The **Flags** page is the second page of the **Translation** section of the dash
 A member adds a flag reaction under a message, for example 🇫🇷 (French), 🇪🇸 (Spanish) or 🇯🇵 (Japanese). The bot replies under this message with the translation into the language of the flag, so everybody can read it. See [Languages and flags](../../translation/languages.md).
 
 {% hint style="success" %}
-Flag translation works **without any configuration**, in every channel. The popup of this card is only needed to change the behaviour of a channel: turn it off, choose how often a message is translated, or choose whether the translation is deleted.
+Flag translation works **without any configuration**, in every channel. The settings below are only needed to change its behaviour, for the whole server or for a category, a channel or a role.
 {% endhint %}
 
 Without any configuration, the reply is deleted automatically after the reading time (0.13 second per character, at least 25 seconds).
 
-### The list of channels
+### Whole server
 
-The card lists the channels that have their own settings. Each row is a sentence, for example *In #general, members translate by reacting with a flag · once per message · translation deleted automatically*. The switch of a row turns the flag translation of this channel on or off.
+The **Whole server** card is always there, at the top. Its settings apply in every channel, unless a rule of a category or a channel says something else:
 
-The **⋯** menu of a row has **Edit** (opens the popup) and **Delete** (the channel goes back to the default behaviour, once you click **Save**).
-
-### Add a channel
-
-Click **Add a channel**. The popup has these fields:
-
-* **Which channel?**: the channel where members translate by reacting. Each channel has only one setting.
-* **Members can translate by reacting with a flag here** (switch): on by default for a new channel. Turn it off to stop flag translations in this channel.
-
-Click **More options** to show the other settings:
-
+* **Members can translate by reacting with a flag** (switch): on by default.
 * **Style of the translation**: how the translation is sent. *Embed* (the default, a card), *Webhook* (with the name and avatar of the author), *Message* (a plain message), *Thread* (a thread under the original message, with three options: *Look in the thread*, *Archive the thread after* and *Show the language*), or *Private message* (sent to the member who reacted; nothing is posted in the channel).
 * **How often is it translated?**:
   * **Each time someone reacts** (the default): each flag reaction makes a translation, even if the message was already translated.
   * **Once per message**: only the first flag reaction on a message is translated. The bot remembers the last 1,000 translated messages, in its memory: this list is cleared when the bot restarts.
-* **Delete the translation automatically**: when on, the translation is deleted after the reading time (0.13 second per character, at least 25 seconds). A new channel starts with this option **off**, so its translations stay in the channel.
+* **Delete the translation automatically**: the translation is deleted after a time that depends on the length of the message. **Time before deletion, per character** goes from **0.05** to **2** seconds per character (**0.13** by default), with **25 seconds** at least. An example under the slider gives the time for a message of 100 and of 500 characters.
+* **Remove the flag reaction after translating**: once the translation is sent, the bot removes the flag that the member added. It needs the *Manage Messages* permission; without it, the translation still works and the flag stays.
 
-Click **Save** in the popup, then **Save** in the bar at the bottom of the page.
+### Rules by category, channel and role
+
+A rule changes the settings of a **category** or of a **channel**, or adds flags under the messages of a **role**. The most precise rule applies: the channel, then its category, then the whole server. Threads and forum posts follow their channel.
+
+Each rule is one sentence, for example *In #general: translates once per message, sent as a card, deleted after 0.13 s per character*, or *Messages from @Moderators get 🇬🇧 🇪🇸*. Its switch turns it on or off, and its **⋯** menu has **Edit** and **Delete**.
+
+Click **Add a rule**, then choose **What does the rule apply to?**:
+
+* **Category** or **Channel**: choose the category or the channel, then its settings. They are the same as the ones of the whole server.
+* **Role**: choose the role and **1 to 5 flags**. The bot adds these flags under each message from the members who have the role, where flag translation is on, so that the others only have to click one. It needs the *Add Reactions* and *Read Message History* permissions.
+
+A server has up to **20 rules**, or **500** with [Premium](../../premium/premium.md). The rule of the whole server does not count. Click **Add this rule**, then **Save** in the bar at the bottom of the page.
 
 ### Example
 
-In #general, the translations should be shown once per message, and disappear by themselves. In #announcements, flags should be disabled.
+In #general, the translations should be shown once per message, and disappear by themselves. In #announcements, flags should be disabled. The members of @Staff write in French, and the others should translate them in one click.
 
-* **#general**: *Members can translate by reacting with a flag here* on, *How often is it translated?* **Once per message**, *Delete the translation automatically* on.
-* **#announcements**: *Members can translate by reacting with a flag here* off.
+* **Channel #general**: **Once per message**, *Delete the translation automatically* on.
+* **Channel #announcements**: *Members can translate by reacting with a flag* off.
+* **Role @Staff**: flags 🇬🇧 and 🇪🇸.
 
 ### Errors
 
-Messages under the popup keep the **Add the channel** button disabled:
+Messages in the popup keep the **Add this rule** button disabled:
 
-* **Choose a channel first.**: no channel is selected.
-* **This channel already has a configuration. Edit it instead.**: the channel is already configured.
+* **Pick a channel first.**, **Pick a category first.** or **Pick a role first.**: no target is selected.
+* **Pick between 1 and 5 flags.**: a role rule needs flags.
+* **This one already has a rule. Edit it instead.**: the channel, category or role already has a rule.
+* **The limit of 20 rules is reached.**: delete a rule, or get Premium.
 
 When the save fails, *Saving failed. Your changes are still here: try again.* appears above the list. Nothing has been saved.
 

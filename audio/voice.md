@@ -149,7 +149,6 @@ The voices of bots are ignored. The style of the automatic transcription is set 
 * The day is the **UTC day**: the counter starts again from 0 at **midnight UTC**. The server is warned 5 minutes before the end, in writing and out loud. When the voice time is used up, the transcription stops, the bot leaves the voice channel, and the bot posts the notice of the limit, which gives the time of the reset. Until then, `/transcribe start`, `/transcribe live` and the automatic transcription are refused. A session has no length of its own.
 * On a free server, the notice shows what a vote gives (3 h a day) and what Premium gives (unlimited voice). A server that gets Premium (or loses it) is measured against the voice time of its current offer.
 * **People transcribed at the same time**: up to **5** on a free server, or with a vote. Up to **25** with Premium.
-* On a free server, the transcription can be full at busy times. Premium servers come first.
 * `/transcribe stop` can be used by:
   * the member who started the transcription;
   * a member with *Manage Server* or *Move Members*;

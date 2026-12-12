@@ -18,6 +18,7 @@ The first time you open the page, the former configurations of your server are c
 
 * One **section** per type of rule. Each rule is written as a sentence, for example *Messages in #announcements are translated into French, in #annonces*.
 * A rule that is paused is shown as **Paused**. The switch of its row turns it on or off.
+* The switch at the top of the page turns all the translation rules on or off: channels, categories, roles and linked channels. When a kind of rule is turned off while one of its rules is on, a banner says so, with a **Turn back on** button. Saving a rule or a link that is on also turns its kind back on.
 * The **⋯** menu of a rule: **Edit**, **Copy** (to other channels; not for linked channels) and **Delete**.
 * A line under a rule states its problems (a paused rule, a missing permission). When a rule has no problem, a **Why isn't it translating?** link opens the **Check a channel** tool for its channel.
 * A banner at the top counts the paused rules and the rules that lack a permission, with a **See** button that goes to the first one.
@@ -84,7 +85,7 @@ If saving fails, the page shows *Saving failed. Your changes are still here: try
 | Translations of one message (sent by the bot)         | 3     | 20      |
 | Linked channels: links per server, channels per link  | 1, with 3 channels | 25, with 10 channels |
 
-A message is translated into **3 languages at most** on a free server. When a rule would go over this, the notice at the top of the page lists the affected channels, with a **See Premium** button on a free server. The translations beyond the limit are not sent.
+A message is translated into **3 languages at most** on a free server. When you add a 4th language to a rule, the Premium window opens once; the rule can still keep its languages (5 at most without Premium). When a rule would go over the limit, a warning banner at the top of the page lists the affected channels, with a **See Premium** button on a free server. The translations beyond the limit are not sent.
 
 ## Tools
 

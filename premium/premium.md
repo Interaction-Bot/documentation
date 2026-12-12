@@ -42,7 +42,7 @@ The comparison below is the one of the Premium page of the website. The limits a
 | Messages of bots translated | No | Yes |
 | Flag reactions on messages of bots | No | Yes |
 | Embeds, buttons and link previews translated | No | Yes |
-| Channels for flag reactions and minimum message size | 20 | 500 |
+| Flag translation rules, and channels with a minimum message size | 20 | 500 |
 
 ### Voice
 

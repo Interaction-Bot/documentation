@@ -132,7 +132,7 @@ The settings are on the dashboard page [Transcription](../website/dashboard/spee
 | Recording, length of one recording | 24 hours at most | 24 hours at most | 24 hours at most |
 | Recording, continuous mode | Not available | Not available | Available, it keeps recording when the channel is empty |
 
-When the daily voice time is used up, the transcription stops, the bot leaves the voice channel and the Activity shows *The transcription has ended.* until the next day (midnight UTC). Five minutes before the end, the text channel is warned, in writing and out loud. On a free server, the transcription can be full at busy times: Premium servers come first.
+When the daily voice time is used up, the transcription stops, the bot leaves the voice channel and the Activity shows *The transcription has ended.* until the next day (midnight UTC). Five minutes before the end, the text channel is warned, in writing and out loud.
 
 ## Troubleshooting
 

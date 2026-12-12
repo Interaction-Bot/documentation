@@ -23,7 +23,7 @@ These commands are not about one feature. The complete list of every command is 
 | `/invite` 👤 | The invitation card of the bot. | Everybody |
 | `/support` 👤 | The invitation to the support server. | Everybody |
 | `/documentation` 👤 | The link to this documentation. | Everybody |
-| `/check-permissions` | Lists the permissions the bot lacks in the channels that are set up. | Manage Server |
+| `/check-permissions` | Lists the permissions the bot lacks in the channels that are set up. It also says when a feature is turned off while some of your rules or links need it, with a button to the dashboard. | Manage Server |
 
 👤 means that the command also works as a [user app](user-app.md).
 

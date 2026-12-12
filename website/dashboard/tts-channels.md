@@ -107,6 +107,8 @@ The reading style has a **Reset to defaults** button. Changes apply from the nex
 
 The **Voices** tab lists every voice the bot can use, in the order it gives them. Drag a voice to move it, use the arrow keys, or switch it off. The first enabled voice is the **default voice**: it is used by `/tts say`, by the rules, and by the messages of the bot itself (*Léa said*, the transcription and recording notices). At least one voice must stay enabled.
 
+Without Premium or a vote of the day, the Premium voices are greyed: they cannot be moved, turned on, or be the default voice. A click on their switch opens the Premium window. You can still listen to them.
+
 In a `/tts start` session, each member gets the next voice of this order (switch *Different voice for each member*). When you change the order, the voices given in a running session are given again from the next message. Each voice can be listened to with its sample. The **voice gallery** has a search and filters (language, engine, category), and each character shows its credit, which must be kept when the voice is used.
 
 See [Voices](../../audio/voices.md#the-voice-catalogue) for the catalogue.
