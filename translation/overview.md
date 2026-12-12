@@ -24,7 +24,7 @@ Translation is configured on the [dashboard](../website/dashboard/) or with the 
 
 ## Translation from the first minute
 
-A new server gets one rule when the bot joins it: the whole server is translated into the language of the server on Discord. Change it or delete it in the [Translation rules](../website/dashboard/translation-rules.md#the-rule-of-a-new-server) page.
+A new server has no rule: nothing is translated until you make one in the [Translation rules](../website/dashboard/translation-rules.md#a-new-server) page, with `/rules` or with the AI setup.
 
 ## How the bot translates a message
 
@@ -64,7 +64,7 @@ The footer of an embed-style translation shows the source and target languages, 
 | Translations of one message                                 | 3                      | 20                     |
 | Translation rules per server                                | 30                     | 200                    |
 | Languages in one rule (in the form)                         | 5                      | 20                     |
-| Linked channels: links per server, channels per link        | 1, with 3 channels     | 5, with 5 channels     |
+| Linked channels: links per server, channels per link        | 1, with 3 channels     | 25, with 10 channels   |
 | Channels with a minimum message size                        | 20                     | 500                    |
 | Channels with a flag reaction setting                       | 20                     | 500                    |
 

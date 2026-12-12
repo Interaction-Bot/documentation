@@ -119,7 +119,7 @@ The bot's top role must be above the roles of the members it punishes.
 
 | Option | Limit |
 | --- | --- |
-| Trap channels | 5 per server |
+| Trap channels | 1 per server on a free server, no limit with Premium |
 | Exempt roles | 50 per server |
 | Exempt members | 100 per server |
 | History shown | The last 20 catches |
@@ -130,7 +130,7 @@ The bot's top role must be above the roles of the members it punishes.
 
 ## Free or premium
 
-The honeypot is **free for every server**. All the options above are available to all servers, and no premium plan or top.gg vote is needed.
+The honeypot is **free for every server**. All the options above are available to all servers, and no top.gg vote is needed. A free server has **one trap channel**. A Premium server has no limit of trap channels. A free server that already has more keeps them, and cannot add another.
 
 ## Troubleshooting
 

@@ -16,17 +16,14 @@ The rules of the reading and of the transcription (which channels, which voice c
 
 ## Access
 
-The voice features work on every server, and no vote is needed to use them. They all draw on the **daily voice time** of the server: 30 minutes a day on a free server, 1 hour on a day when someone has voted for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote), and unlimited with Premium. A vote from someone in the voice channel, or from the person who runs the command, adds the extra hour for the day. See [Limits and privacy](limits-and-privacy.md#daily-limits).
+The voice features work on every server, and no vote is needed to use them. They all draw on the **daily voice time** of the server: 1 hour 30 minutes a day on a free server, 3 hours on a day when someone has voted for the bot on [top.gg](https://top.gg/bot/893494390142697493/vote), and unlimited with Premium. A vote from someone in the voice channel, or from the person who runs the command, raises the day to 3 h. See [Limits and privacy](limits-and-privacy.md#voice-limits-by-plan).
 
 | Feature | Who can use it |
 | --- | --- |
-| `/tts say`, `/tts start`, TTS rules (set on the dashboard) | Everyone, within the daily voice time of the server. |
+| `/tts say`, `/tts start`, TTS rules (set on the dashboard) | Everyone, within the daily voice time of the server. Two standard voices are free. A vote or Premium unlocks the other voices. |
 | `/transcribe start`, `/transcribe live`, automatic transcription (set on the dashboard) | Everyone, within the daily voice time of the server. |
 | `/connect` | Everyone: no vote and no Premium. |
-| `/tts voice`, `/tts clone create`, `/tts clone list`, `/tts clone delete` | No vote needed. Creating a cloned voice needs Premium, see [Voices and cloning](voices-and-cloning.md). |
 | `/tts stop`, `/disconnect`, `/transcribe stop` | No vote needed. |
-
-When the daily voice time is almost used up, the bot warns the text channel, and says it out loud, 5 minutes before the end. On a free server, the warning invites the server to vote on top.gg.
 
 ## Permissions
 
@@ -38,7 +35,7 @@ The bot needs these permissions. See also [Permissions](../permissions.md).
 | Text channel of a transcription | **Send Messages**; **Embed Links** for the *embed* style; **Manage Webhooks** for the *webhook* style (without it, plain messages are posted) |
 | Text channel of a TTS rule | **View Channel** and **Read Message History**, so that the bot reads the messages. The bot also needs **Connect** and **Speak** in the voice channel where the messages are read. |
 
-Text to speech also has permissions set by the server (dashboard, tab **Permissions**): **Start and stop** (`/tts start`, `/tts stop`), **Automatic reading** (messages read without `/tts say`), and **Choose a voice** (`/tts voice`). Each one is open to everyone unless the server lists roles and members. Members with *Manage Server* are always allowed.
+Text to speech also has permissions set by the server (dashboard, tab **Permissions**): **Start and stop** (`/tts start`, `/tts stop`), and **Automatic reading** (messages read without `/tts say`). Each one is open to everyone unless the server lists roles and members. Members with *Manage Server* are always allowed.
 
 ## Commands
 
@@ -46,12 +43,9 @@ Text to speech also has permissions set by the server (dashboard, tab **Permissi
 | --- | --- |
 | `/connect [channel]` | Connect the bot to a voice or stage channel (yours by default). If the bot is already connected to another channel, members vote to move it. See [Access](#access). |
 | `/disconnect` | Disconnect the bot from its voice channel. Members vote when enough of them are in the channel. |
-| `/tts say query [language] [voice]` | Read a text aloud in your voice channel (the bot joins it). The text can have up to **500 characters**. `voice` chooses the voice for this message, see [Voices and cloning](voices-and-cloning.md). Uses the daily voice time of the server. |
-| `/tts start` | Join your voice channel and read the messages of this chat and of the chat of the voice channel. Uses the daily voice time of the server. See [`/tts start` (session)](#tts-start-session). |
+| `/tts say query [language] [voice]` | Read a text aloud in your voice channel (the bot joins it). The text can have up to **500 characters**. `voice` chooses the voice for this message only, see [Voices](voices.md#voice-of-a-single-message-tts-say). |
+| `/tts start` | Join your voice channel and read the messages of this chat and of the chat of the voice channel. See [`/tts start` (session)](#tts-start-session). |
 | `/tts stop` | Leave the voice channel, end the session and cut the speech in progress. |
-| `/tts voice [voice] [reset]` | Show or choose your voice. See [Voices and cloning](voices-and-cloning.md#choose-your-voice-tts-voice). |
-| `/tts clone create audio name` | Create a cloned voice from a recording of your voice (Premium). See [Voices and cloning](voices-and-cloning.md#create-a-cloned-voice-tts-clone-create). |
-| `/tts clone list`, `/tts clone delete voice` | List your cloned voices, or delete one. |
 | `/transcribe start [channel] [language] [translate-to] [style]` | Transcribe the voice channel you are in. The transcriptions are posted in `channel` (this channel by default). See [`/transcribe start`](#transcribe-start). |
 | `/transcribe stop` | Stop the transcription. See [Daily time and stop](#daily-time-and-stop). |
 | `/transcribe live` | Open the live transcription Activity of your voice channel. Starts the transcription if none runs, with the checks of `/transcribe start`. See [Live transcription](live-transcription.md). |
@@ -73,16 +67,17 @@ The commands that set the rules of the reading and of the transcription (`/tts s
 
 * The text can have up to **500 characters**. Longer texts are refused with *The text is too long (maximum 500 characters).*
 * The language is **detected automatically** when you leave it empty. Otherwise, start typing the language name (or its code) and pick it from the suggestions.
-* The voice is chosen in this order: the `voice` of the command, then your own voice (when the server lets members choose one, see [Voices and cloning](voices-and-cloning.md#who-can-do-what)), then the default voice of the server.
+* The voice is the `voice` of the command, else the default voice of the server (the first enabled voice of its order, see [Voices](voices.md)).
 * If the chosen language has no voice, the text is read with the **speech service's default voice** for that language.
 * The bot joins your voice channel if it is not connected. If it is already connected to another voice channel of the server, the command answers *I am already reading in another voice channel.*
 * Texts are played **one after the other**. Up to **5 texts** can wait behind the one playing. Beyond that, the bot answers *Too many texts are waiting to be read, please wait a moment.*
-* `/tts say` and `/tts start` can be used once every 5 seconds per member; `/tts stop` and `/tts voice` once every 3 seconds.
-* The text read counts towards the **daily voice time** of the server: 30 minutes free, 1 hour on a day with a vote, unlimited on Premium. The counter starts again every day at midnight UTC.
+* `/tts say` and `/tts start` can be used once every 5 seconds per member; `/tts stop` once every 3 seconds.
+* The text read counts towards the **daily voice time** of the server: 1 h 30 free, 3 h on a day with a vote, unlimited on Premium. The counter starts again every day at midnight UTC. On a free server, a message is read for **60 seconds** at most, and the rest is cut. With Premium, a message is read for up to **2 minutes**.
+* Two standard voices are free, Emily and Ethan. A vote or Premium unlocks the other voices, see [Voices](voices.md#access).
 
 ### `/tts start` (session)
 
-Joins your voice channel and reads the messages of **this chat** and of the **chat of the voice channel** aloud, without a command for each message. When the server lets members choose their voice, each member of the voice channel gets a voice of its own; otherwise everybody is read with the voice of the server. Use `/tts stop` to leave.
+Joins your voice channel and reads the messages of **this chat** and of the **chat of the voice channel** aloud, without a command for each message. Each member of the voice channel gets a different voice, in the order set by the server; when the server turned this off, everybody is read with the voice of the server. Use `/tts stop` to leave.
 
 The reading options of a session (who is read, the prefix, the name of the author, the emojis, the notices, the length limit...) are on the [Settings tab](../website/dashboard/tts-channels.md#settings) of the dashboard. Who can start and stop a session is set on the [Permissions tab](../website/dashboard/tts-channels.md#permissions).
 
@@ -102,7 +97,7 @@ A TTS rule reads the messages of a text channel, of a category, or of the whole 
 * **Translate to** translates each message before it is read. It is a premium feature.
 * **Language**: detected for each message, unless a language is set.
 * A rule can be switched off without being removed (*Enabled* on the dashboard).
-* **Limits**: 5 rules per server, or **25 with premium**.
+* **Limits**: 1 rule per server, or **25 with premium**. A free server that had more rules before keeps them and cannot add another.
 * Messages from bots, messages without text (attachments only), and messages starting with `/`, `!`, `.` or `$` are not read. Bots and webhooks are read only if the reading options of the server allow it.
 * A long message is split into parts read one after the other. Only its first **4000 characters** are read.
 * **Anti-spam**:
@@ -116,6 +111,7 @@ On a **Premium** server, text to speech also reads the **translations made by th
 
 * The setting is **Read translations aloud**, **on by default**, in the **Settings** tab of [Text to speech](../website/dashboard/tts-channels.md#settings). Turn it off to read only the original messages.
 * On a free server the translations are never read, whatever the setting.
+* Only the translations sent in the *As the author* style are read. A translation in a bot card, including the [grouped card](../translation/styles-and-options.md#the-grouped-card), is not read.
 * Links are removed from the text before reading, and a translation that starts with a command prefix is not read.
 
 ## Transcription (speech to text)
@@ -125,7 +121,7 @@ On a **Premium** server, text to speech also reads the **translations made by th
 * You must be in a voice channel (*You are not connected to a voice channel.* otherwise).
 * If the bot is already connected to a voice channel of the server, it transcribes **that** channel. Otherwise it joins the voice channel you are in.
 * Only **one transcription runs per server** at a time (*I'm already transcribing a voice channel.* otherwise).
-* Each bot cluster also limits the number of transcriptions running at the same time. When that limit is reached, the bot answers *Too many voice channels are being transcribed right now, please try again in a few minutes.*
+* The bot can transcribe only so many voice channels at the same time. When that limit is reached, the bot answers *Too many voice channels are being transcribed right now, please try again in a few minutes.*
 * `channel`: where the transcriptions are posted. Default: the channel where you run the command.
 * `language`: the spoken language. It is **detected automatically** when you leave it empty.
 * `translate-to`: translates what is said. **Premium only**. See [Translation](#translation).
@@ -149,9 +145,11 @@ The voices of bots are ignored. The style of the automatic transcription is set 
 
 ### Daily time and stop
 
-* The voice time is shared **per server and per day**: **30 minutes** on a free server, **1 hour** on a day when someone has voted for the bot on top.gg, and **unlimited** on a Premium server. Reading, transcription (manual, automatic and live) and recording all add up to the same counter. The transcription of voice messages uses the same daily voice time, see [Voice messages](voice-messages.md#limits).
-* The day is the **UTC day**: the counter starts again from 0 at **midnight UTC**. The server is warned 5 minutes before the end, in writing and out loud. When the voice time is used up, the transcription stops, and the bot posts the notice of the limit, which gives the time of the reset. Until then, `/transcribe start`, `/transcribe live` and the automatic transcription are refused.
-* On a free server, the notice invites the server to vote on top.gg, and says that Premium makes the voice time unlimited. A server that gets Premium (or loses it) is measured against the voice time of its current offer.
+* The voice time is shared **per server and per day**: **1 h 30** on a free server, **3 h** on a day when someone has voted for the bot on top.gg, and **unlimited** on a Premium server. Reading, transcription (manual, automatic and live) and recording all add up to the same counter. The transcription of voice messages uses the same daily voice time, see [Voice messages](voice-messages.md#limits).
+* The day is the **UTC day**: the counter starts again from 0 at **midnight UTC**. The server is warned 5 minutes before the end, in writing and out loud. When the voice time is used up, the transcription stops, the bot leaves the voice channel, and the bot posts the notice of the limit, which gives the time of the reset. Until then, `/transcribe start`, `/transcribe live` and the automatic transcription are refused. A session has no length of its own.
+* On a free server, the notice shows what a vote gives (3 h a day) and what Premium gives (unlimited voice). A server that gets Premium (or loses it) is measured against the voice time of its current offer.
+* **People transcribed at the same time**: up to **5** on a free server, or with a vote. Up to **25** with Premium.
+* On a free server, the transcription can be full at busy times. Premium servers come first.
 * `/transcribe stop` can be used by:
   * the member who started the transcription;
   * a member with *Manage Server* or *Move Members*;
@@ -184,7 +182,7 @@ The most precise rule applies: the rules of the voice channel, else those of its
 
 * [Voice guides](voice-guides.md): step-by-step examples.
 * [Voice troubleshooting](voice-troubleshooting.md): messages and fixes.
-* [Voices and cloning](voices-and-cloning.md): the voices used for reading.
-* [Limits and privacy](limits-and-privacy.md): daily limits, `/limits` and `/privacy`.
+* [Voices](voices.md): the voices used for reading.
+* [Limits and privacy](limits-and-privacy.md): the daily voice time and the limits of each plan, `/limits` and `/privacy`.
 * [Translation](../translation/overview.md): how translation works.
 * [Premium](../premium/premium.md): what changes on a premium server.

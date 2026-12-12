@@ -31,7 +31,7 @@ The bot has no configuration command: the settings are made on the [dashboard](.
 | --- | --- | --- |
 | `/premium add [guild-id]` | Add premium to a guild. | Everybody |
 | `/premium remove [guild-id]` | Remove premium from a guild. | Everybody |
-| `/limits` | Daily voice time of this server, and what is left today | Everybody |
+| `/limits` | Voice time of this server today, and what it can do, by plan | Everybody |
 | `/privacy` 👤 | What the bot keeps about you, and your opt-out | Everybody |
 | `/reminder <enable>` 👤 | Remind to vote for the bot on top.gg. | Everybody |
 
@@ -58,13 +58,9 @@ The bot has no configuration command: the settings are made on the [dashboard](.
 
 | Command | Description | Who |
 | --- | --- | --- |
-| `/tts clone create <audio> <name>` | Create a voice from your recording (premium) | Premium |
-| `/tts clone delete <voice>` | Delete one of your cloned voices | Everybody |
-| `/tts clone list` | Show your cloned voices | Everybody |
 | `/tts say <query> [language] [voice]` | Send a message in a voice channel. | Voice time |
 | `/tts start` | Join your voice channel and read the messages of this chat aloud | Voice time |
 | `/tts stop` | Leave the voice channel, end the session and cut the speech in progress | Everybody |
-| `/tts voice [voice] [reset]` | Choose your voice (all voices are multilingual) | Everybody |
 | `/connect [channel]` | Connects the bot to a voice channel. | Everybody |
 | `/disconnect` | Disconnects the bot from the voice channel. | Everybody |
 

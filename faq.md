@@ -27,7 +27,7 @@ Yes. The features are free, with limits: translation, the honeypot, the event lo
 ## Translation
 
 ### Why is the translation of a message wrong?
-The bot translates for free on tens of thousands of servers, with automatic translation models. The quality depends on the languages and on the message (slang, abbreviations and very short texts are harder). We keep improving the translation models, and premium servers get the best model with priority.
+The bot translates for free on tens of thousands of servers, with automatic translation models. The quality depends on the languages and on the message (slang, abbreviations and very short texts are harder). We keep improving the translation models.
 
 ### Why is my message detected in the wrong language?
 The bot must recognize 100 languages in any message. A message that is too short, or full of emojis and other elements, can be mistaken. The bot reads the last messages of the same author to decide. You can set the minimum size of the messages to translate in the [Exceptions](website/dashboard/exceptions.md) page, and the number of messages used for the detection in the [Overview](website/dashboard/overview.md). Blacklisting a language that is too often confused with another one is a Premium option, in the same page. See [language detection](translation/language-detection.md).
@@ -50,10 +50,10 @@ Members with the *Manage Server* or *Administrator* permission of the server can
 ## Voice
 
 ### How do I use `/tts say` or `/connect`?
-These commands need no vote. They use the daily voice time of the server: 30 minutes a day on a free server, 1 hour on a day when someone in the voice channel, or the person who runs the command, has voted on [top.gg](https://top.gg/bot/893494390142697493/vote) in the last 24 hours, and unlimited on Premium. See [Voice](audio/voice.md).
+These commands need no vote. They use the daily voice time of the server: 1 hour 30 minutes a day on a free server, 3 hours on a day when someone in the voice channel, or the person who runs the command, has voted on [top.gg](https://top.gg/bot/893494390142697493/vote) in the last 24 hours, and unlimited on Premium. A vote also unlocks the 20 Premium voices for 24 hours. See [Voice](audio/voice.md).
 
 ### How long can a transcription last?
-The limit is per server, and it is shared with reading aloud and recording: 30 minutes per day on a free server, 1 hour on a day with a vote on top.gg, and unlimited on Premium. The "day" is the UTC calendar day: the counter starts again at midnight UTC. Five minutes before the end, the server is warned. When the time is used up, the transcription stops. See [Daily time and stop](audio/voice.md#daily-time-and-stop).
+The limit is per server, and it is shared with reading aloud and recording: 1 hour 30 minutes per day on a free server, 3 hours on a day with a vote on top.gg, and unlimited on Premium. The "day" is the UTC calendar day: the counter starts again at midnight UTC. Five minutes before the end, the server is warned. When the time is used up, the transcription stops. See [Daily time and stop](audio/voice.md#daily-time-and-stop).
 
 ## FAQ feature
 

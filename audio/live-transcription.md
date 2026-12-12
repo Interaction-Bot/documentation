@@ -4,7 +4,7 @@ description: The live transcription Activity of a voice channel - how to open it
 
 # Live transcription (Activity)
 
-The live transcription is a **Discord Activity** (an embedded app in the voice channel) that shows the transcription of the voice channel as it happens: the sentences appear line by line, with the profile picture of each speaker. It uses the **same transcription** as [`/transcribe start`](voice.md#transcribe-start): the bot does not make any extra speech request for the Activity, and the time spent counts in the [daily transcription time](limits-and-privacy.md#daily-limits) of the server.
+The live transcription is a **Discord Activity** (an embedded app in the voice channel) that shows the transcription of the voice channel as it happens: the sentences appear line by line, with the profile picture of each speaker. It uses the **same transcription** as [`/transcribe start`](voice.md#transcribe-start): the bot does not make any extra speech request for the Activity, and the time spent counts in the [daily voice time](limits-and-privacy.md#voice-limits-by-plan) of the server.
 
 * Access rules, daily limits and posting styles of the transcription: [Voice](voice.md).
 * Settings of the Activity on the website: [Transcription](../website/dashboard/speech-to-text.md#live-transcription-activity).
@@ -90,10 +90,10 @@ The Activity can also start and stop an audio recording of the voice channel (th
 * **Who may start**: members who may use the recording permission of the server (by default everyone, the dashboard can restrict it). The recording uses the daily voice time of the server, as the transcription does.
 * **Continuous mode**: keeps recording when the channel is empty, up to 24 hours. **Premium only**.
 * **Stop**: the **Stop** button ends the recording. Only the member who started the recording, a member with *Manage Server* or *Move Members* can stop it.
-* **The link**: the recording is sent by private message to the member who started it, when it is ready. It is kept 24 hours on a free server and 7 days on a premium server.
+* **The link**: the recording is sent by private message to the member who started it, when it is ready. It is kept 7 days on a free server and 30 days on a Premium server.
 * **Listening**: **My recordings** in the Activity lists your own recordings of the server and plays them. The download is not offered in the Activity: use the [My recordings](../website/recordings.md) page of the website.
 
-Daily recording time: the recording uses the daily voice time, which is 30 minutes on a free server and 1 hour on a day with a vote. A Premium server can record 6 hours a day. See [Daily limits](limits-and-privacy.md#daily-limits).
+Daily recording time: the recording uses the daily voice time, which is 1 hour 30 minutes on a free server and 3 hours on a day with a vote. A Premium server can record 6 hours a day. See [Voice recording](recording.md#limits).
 
 ## Transcript
 
@@ -114,25 +114,25 @@ The settings are on the dashboard page [Transcription](../website/dashboard/spee
 
 ## Privacy
 
-* The voice of the channel is sent to the speech service, as for any transcription. The bot writes **nothing** of the transcript to its database.
+* The voice of the channel is sent to the speech service, as for any transcription. The speech service can use an AI speech-to-text provider, which does not keep the audio once it is processed. See [Security and privacy](../security.md#who-can-read-the-data). The bot writes **nothing** of the transcript to its database.
 * The finished lines are kept **in memory**, only while the transcription runs. When the transcription stops, the lines are dropped. The Activity server keeps the lines of a room while someone watches it, and forgets them 30 seconds after the last viewer left.
 * A viewer's language choice is kept in the browser of the viewer only.
 * The recording of a voice channel respects the **Do not record me** opt-out of the [Account](../website/dashboard/account.md#privacy) page. The transcription respects it too: a member who opted out is not transcribed. See [Limits and privacy](limits-and-privacy.md#privacy-opt-outs).
 
 ## Limits
 
-| Limit | Free | Premium |
-| --- | --- | --- |
-| Daily voice time, shared with `/transcribe`, reading aloud and recording (per server, UTC day) | 30 minutes, or 1 hour on a day with a vote | Unlimited |
-| Translation of the lines (languages translated at the same time, per server) | Not available | 4 |
-| Viewers in the same Activity | 100 | 100 |
-| Lines kept on screen | 30 to 200 (dashboard) | 30 to 200 (dashboard) |
-| Simultaneous transcriptions of the bot cluster | 20 | 20 |
-| Recording, daily time | Included in the voice time | 6 hours |
-| Recording, length of one recording | 24 hours at most (the recording stops by itself) | 24 hours at most |
-| Recording, continuous mode (keeps recording when the channel is empty) | Not available | Available |
+| Limit | Free | With a vote | Premium |
+| --- | --- | --- | --- |
+| Daily voice time, shared with `/transcribe`, reading aloud and recording (per server, UTC day) | 1 h 30 | 3 h | Unlimited |
+| People transcribed at the same time | 5 | 5 | 25 |
+| Translation of the lines (languages translated at the same time, per server) | Not available | Not available | 4 |
+| Viewers in the same Activity | 100 | 100 | 100 |
+| Lines kept on screen | 30 to 200 (dashboard) | 30 to 200 (dashboard) | 30 to 200 (dashboard) |
+| Recording, daily time | Included in the voice time | Included in the voice time | 6 hours |
+| Recording, length of one recording | 24 hours at most | 24 hours at most | 24 hours at most |
+| Recording, continuous mode | Not available | Not available | Available, it keeps recording when the channel is empty |
 
-When the daily voice time is used up, the transcription stops, the bot leaves the voice channel and the Activity shows *The transcription has ended.* until the next day (midnight UTC). Five minutes before the end, the text channel is warned, in writing and out loud.
+When the daily voice time is used up, the transcription stops, the bot leaves the voice channel and the Activity shows *The transcription has ended.* until the next day (midnight UTC). Five minutes before the end, the text channel is warned, in writing and out loud. On a free server, the transcription can be full at busy times: Premium servers come first.
 
 ## Troubleshooting
 
@@ -148,7 +148,7 @@ When the daily voice time is used up, the transcription stops, the bot leaves th
 | *A transcription is already running on this server.* | The conversation is shown. Nothing to start. |
 | *I'm transcribing another voice channel. Join it to open the live transcription.* | The bot is busy in another voice channel of the server. Join that channel. |
 | *The bot lacks the permissions needed in this voice channel or text channel.* | Give the bot **Connect** and **Speak** in the voice channel, and the permissions of the text channel (see [Requirements](#requirements)). |
-| *This server's free voice time is over for today.* | Wait for the reset at midnight UTC. A vote on [top.gg](https://top.gg/bot/893494390142697493/vote) gives 1 hour for the day, and [Premium](../premium/premium.md) makes the voice time unlimited. |
+| *The voice time of this server is over for today.* | Wait for the reset at midnight UTC. A vote on [top.gg](https://top.gg/bot/893494390142697493/vote) gives 3 h for the day, and [Premium](../premium/premium.md) makes the voice time unlimited. |
 | *Too many transcriptions running, or the request was too soon.* | Wait a few seconds and try again. |
 | The lines do not appear while people speak | Nobody is heard by the bot (the **Halo** does not light up): check that the speakers are in the voice channel and that the bot is connected to it. Very quiet speech is ignored. |
 | Only one language is translated for some viewers | The server translates at most 4 languages at the same time (see [Reading in your own language](#reading-in-your-own-language-premium)). |

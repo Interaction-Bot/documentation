@@ -42,9 +42,9 @@ Click **Add a rule**, or the **Add** button of a section, and choose the type of
 
 A channel can have only one channel rule: if it already has one, the page offers to **Replace** it.
 
-### The rule of a new server
+### A new server
 
-When the bot joins a server that has no translation rule, it creates one **Whole server** rule into the language of the server on Discord (for example English for an English server). A message written in another language is translated into that language; the others are left alone. It is an ordinary rule: change it, pause it or delete it on this page, with `/rules` or with the AI setup. The welcome message of the bot says so.
+When the bot joins a server, it creates no translation rule: nothing is translated until you make one, here, with `/rules` or with the AI setup.
 
 The popup asks first for what the rule applies to (the channel, the category, the role, or the languages), then for the languages. Then you can open **More options**.
 
@@ -52,7 +52,7 @@ The popup asks first for what the rule applies to (the channel, the category, th
 
 The popup holds the options you change often. **More options** holds three groups:
 
-* **Sending**: the **channel** where the translations are sent (*The same channel* by default); the **style**: *As the author* (name and avatar of the author), *Bot message*, or *Bot card* (an embed).
+* **Sending**: the **channel** where the translations are sent (*The same channel* by default); the **style**: *As the author* (name and avatar of the author), *Bot message*, or *Bot card* (an embed). With the bot card, **Group the languages in one card** sends one card with a section per language instead of one message per language, and **Show the original message in the card** adds the original text at the top (it is always shown when the rule deletes the original message). See [The grouped card](../../translation/styles-and-options.md#the-grouped-card).
 * **Deletion**: **Delete the translation after**: *Never*, *Automatic (reading time)*, or *After N seconds* (from 5 seconds to 24 hours); and **Delete the original message** (needs the *Manage Messages* permission).
 * **Advanced**: **In a thread under the original message** (channel rules only, the original message is kept), with its look, archive delay and language label; **Translate bots** (Premium); **Send even if the text seems already translated**; and, for linked channels, **Translate in the original channel too**.
 
@@ -82,7 +82,7 @@ If saving fails, the page shows *Saving failed. Your changes are still here: try
 | Rules per server                                      | 30    | 200     |
 | Languages in one rule (in the form)                   | 5     | 20      |
 | Translations of one message (sent by the bot)         | 3     | 20      |
-| Linked channels: links per server, channels per link  | 1, with 3 channels | 5, with 5 channels |
+| Linked channels: links per server, channels per link  | 1, with 3 channels | 25, with 10 channels |
 
 A message is translated into **3 languages at most** on a free server. When a rule would go over this, the notice at the top of the page lists the affected channels, with a **See Premium** button on a free server. The translations beyond the limit are not sent.
 

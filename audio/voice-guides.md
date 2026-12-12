@@ -15,7 +15,7 @@ Each guide starts from a server where the bot is installed, with the permissions
 5. To stop the speech and empty the queue, run `/tts stop`. To make the bot leave, run `/tts stop` or `/disconnect`, or wait: it leaves when nobody but bots is left in the channel for the delay of the server (30 seconds by default, see [Leave the voice channel](../website/dashboard/overview.md#leave-the-voice-channel)).
 
 {% hint style="info" %}
-`/tts say` needs no vote. It uses the daily voice time of the server: 30 minutes a day on a free server, 1 hour on a day when someone has voted on top.gg, and unlimited on Premium.
+`/tts say` needs no vote. It uses the daily voice time of the server: 1 hour 30 minutes a day on a free server, 3 hours on a day when someone has voted on top.gg, and unlimited on Premium. A message is read for 60 seconds at most on a free server, and for up to 2 minutes with Premium.
 {% endhint %}
 
 ## 2. Read a text channel aloud (TTS rule)
@@ -44,7 +44,7 @@ A message is read only if it has text, does not start with `/`, `!`, `.` or `$`,
    * `language`: the spoken language (detected automatically if empty);
    * `style`: `webhook` (default, under the speaker's name), `message` or `embed`.
 4. Speak. The transcriptions appear in the text channel.
-5. Run `/transcribe stop` when you are done. The transcription also stops when the daily voice time of the server is used up: 30 minutes on a free server, 1 hour on a day with a vote, and unlimited on Premium, counted per UTC day. The time starts again at midnight UTC; see [Daily time and stop](voice.md#daily-time-and-stop).
+5. Run `/transcribe stop` when you are done. The transcription also stops when the daily voice time of the server is used up: 1 h 30 on a free server, 3 h on a day with a vote, and unlimited on Premium, counted per UTC day. The time starts again at midnight UTC; see [Daily time and stop](voice.md#daily-time-and-stop).
 
 {% hint style="info" %}
 `/transcribe start` uses the daily voice time of the server, and needs no vote from the member who runs it. Only one transcription runs per server at a time.

@@ -17,7 +17,7 @@ When a message is posted in a server, the bot goes through these steps. At any s
 5. **Bots.** A message from a bot is ignored on a server without Premium. On Premium, it is translated only by the rules with the _Translate bots_ option.
 6. **Language detection.** The language of the message is detected (see [language detection](language-detection.md)). If the bot is not sure (a very short message, only emojis, mixed languages), the message is skipped, unless the rule has _Send even if the text seems already translated_.
 7. **For each rule**, the bot checks that the message is not already in the target language (unless the rule says otherwise), then translates it. If the translation is almost identical to the original (a similarity of 60 % or more), it is considered already translated and is not sent.
-8. **Sending.** The translation is sent in the target channel with the chosen [style](styles-and-options.md). _Delete the original message_ and _Delete the translation after_ are applied.
+8. **Sending.** The translation is sent in the target channel with the chosen [style](styles-and-options.md). _Delete the original message_ and _Delete the translation after_ are applied. A rule with the bot card style and _Group the languages in one card_ translates its languages together and sends [one card](styles-and-options.md#the-grouped-card) for all of them.
 
 {% hint style="info" %}
 While a translation is prepared, the bot shows **"Interaction Bot is typing…"** in the target channel, so members know that a translation is coming.
@@ -30,7 +30,7 @@ While a translation is prepared, the bot shows **"Interaction Bot is typing…"*
 | Translations produced by one message                   | 3     | 20      |
 | Translation rules per server                           | 30    | 200     |
 | Languages in one rule                                  | 5     | 20      |
-| Linked channels (links per server, channels per link)  | 1, 3 channels | 5, 5 channels |
+| Linked channels (links per server, channels per link)  | 1, 3 channels | 25, 10 channels |
 
 When a message needs more translations than the limit allows, the bot sends the translations in the order of the rules (the two languages of a channel, the channel, the category, the server, then the roles) and stops at the limit. It then posts a short notice, at most once a day per server. The notice can be turned off with the *Simultaneous Translation Warning* option of the [Overview](../website/dashboard/overview.md) page.
 
@@ -74,4 +74,4 @@ The translation keeps the message readable:
 
 ## Translation quality
 
-Interaction Bot uses neural translation models. Short messages, slang, abbreviations and words that exist in several languages are the hardest cases. The language is generally detected right from about ten characters. Premium servers always get the best model and a priority when the service is busy.
+Interaction Bot uses neural translation models. Short messages, slang, abbreviations and words that exist in several languages are the hardest cases. The language is generally detected right from about ten characters.

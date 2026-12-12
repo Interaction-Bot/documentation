@@ -40,6 +40,8 @@ Every rule has the same options. They are in the popup of the rule, and the less
 | **Languages**                | The target language(s). Up to 5 languages per rule (20 with Premium). A message is still translated into 3 languages at most (20 with Premium). |
 | **Send the translations to** | The channel where the translation is posted. _The same channel_ by default. Not used by linked channels, or by a rule of two languages.      |
 | **Send style**               | *As the author* (name and avatar of the author, the default), *Bot message* (plain message), *Bot card* (embed with the languages), or, for a channel rule, *In a thread* (see [threads](threads.md)). |
+| **Group the languages in one card** | With the *Bot card* style: one card with a section per language instead of one message per language. See [The grouped card](styles-and-options.md#the-grouped-card). |
+| **Show the original message in the card** | With the grouped card: the original text is shown at the top of the card (always, when the rule deletes the original message). |
 | **Delete the original message** | The original message is deleted once a translation is sent. Needs the *Manage Messages* permission. Not available with the thread style.   |
 | **Delete the translation after** | *Never*, *Automatic (reading time)* (0.13 second per character, 25 seconds at least), or *After N seconds* (from 5 seconds to 24 hours).     |
 | **Translate bots**           | Also translate the messages of bots (Premium).                                                                                                 |
@@ -78,7 +80,9 @@ Example: `#english` (English), `#francais` (French) and `#espanol` (Spanish) are
 
 In **More options > Advanced**, the option **Translate in the original channel too** translates a message written in another language than the one of its channel into the language of that channel first, then sends it to the other channels as usual. It is used only when the language is detected with confidence.
 
-Limits: a free server can have **one link of 3 channels**; a Premium server **5 links of 5 channels**.
+Pictures and files sent **without text** have no language to detect: they are copied to the other channels when **Always send** is on in the options of the link. It is on for a new link. A picture sent with text always goes with its translation (8 MB of files at most per message).
+
+Limits: a free server can have **one link of 3 channels**; a Premium server **25 links of 10 channels**.
 
 ## Categories and the whole server
 

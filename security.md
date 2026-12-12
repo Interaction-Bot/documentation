@@ -24,9 +24,9 @@ The bot keeps **your configuration** (channels, roles, languages, rules, options
 | --- | --- |
 | **Messages to translate** | Not kept. They are not stored in a database and do not appear in the logs. |
 | **Context of the language detection**: the last messages of a member, to read a short message in the right language | In memory only, for 10 minutes. Never in a database or a file. A server can set how many messages are used. |
-| **Recordings** of a voice channel (one track per speaker, encrypted) | 24 hours, or 7 days on a Premium server. |
+| **Recordings** of a voice channel (one track per speaker, encrypted) | 7 days, or 30 days on a Premium server. |
 | **Transcriptions of a recording** (encrypted) | With the recording they belong to. |
-| **Cloned voices** and their voice sample | Until you delete them, and at most 30 days after the end of the Premium they need. |
+| **Cloned voices** and their voice sample (the feature is no longer offered) | Until you delete them. |
 | **Invitation journal** (who joined with which invitation) | The period chosen by the server (30, 90, 180 or 365 days), or until the server deletes it. |
 | **Honeypot catches**, with the first 300 characters of the message as evidence | 30 days. |
 | **Banner images** of the welcome messages | Until they are deleted, or the bot leaves the server. Up to 10 per server. |
@@ -45,8 +45,16 @@ Discord also keeps the messages that the event log writes to your channels: they
 ## Who can read the data
 
 * The data is only accessible to the administrators of Interaction Bot.
-* Translation, language detection, text to speech, transcription and voice cloning run on **our own** models and servers. No third-party AI provider receives your messages or your voice.
-* **The AI configuration assistant is the exception.** When you use it (on the dashboard or with `/ai setup`), the messages of the administrator who started the conversation, the earlier messages of that conversation, and the settings it reads or changes are sent to an AI model provider, OpenRouter, which forwards them to the host of the model. Nothing else you write on Discord is sent to it. See [AI setup](management/ai-setup.md#privacy).
+* Language detection runs on **our own** server. This data is not sent anywhere.
+* **AI model providers** receive some data, through OpenRouter, a service that forwards each request to the company that hosts the model. They receive only what a feature needs:
+  * **translation**: the text of the message to translate;
+  * **text to speech**: the text to read aloud, for every voice, and never anyone's voice;
+  * **speech to text**: the voice to transcribe (live transcription, voice messages, and the tracks of a recording when its member asks for the transcription);
+  * the **AI configuration assistant**: the messages of the administrator who started the conversation, the earlier messages of that conversation, and the settings it reads or changes. See [AI setup](management/ai-setup.md#privacy).
+* **What protects it.** A request carries no Discord ID: in a text to translate, mentions, channels, roles and custom emojis are replaced by numbers. On every request, OpenRouter must use only hosts that declare *zero data retention* (they do not store the text, the audio or the answer once processed, and they do not train on it). Google's hosts are excluded, except for text to speech (below). If no host meets this, nothing is sent and the feature does not answer. A member who opted out of message or voice processing is not sent.
+* **Google, for text to speech only.** The free voices that Kokoro does not cover (Kokoro makes the free standard voices in English, Spanish, Italian, Portuguese, Japanese, Chinese and the French woman's voice) and all premium voices are made by Google's Gemini text to speech, on a Google endpoint with zero data retention. Only the text read aloud is sent, never anyone's voice or a Discord ID. Under the terms of OpenRouter and Google, Google may keep for up to 90 days a request that its safety filters flag as abusive.
+* **What it does not promise.** OpenRouter keeps technical information about each request (model, number of tokens or seconds, time, cost), without your message, your voice or a Discord ID. OpenRouter and the hosts can check requests for abuse, in particular child sexual abuse material, and keep what is flagged as the law requires (for Google, see above). These providers are outside the European Union, in particular in the United States; the transfers rely on the safeguards of the GDPR (the EU-US Data Privacy Framework or standard contractual clauses). The models, and so the hosts, can change: the [Privacy Policy](https://interaction-bot.com/privacy) names the current ones.
+* The bot never uses your data to train models.
 * Recordings are encrypted. A recording can only be downloaded by the member who started it.
 * The bot never sells your data and never uses it for advertising.
 
@@ -61,12 +69,12 @@ Discord also keeps the messages that the event log writes to your channels: they
 
 * The bot listens to a voice channel **only while a transcription or a recording is running**: started by a command, by the automatic mode you enabled, or from the Activity.
 * A recording is announced: a message in the text channel, a spoken announcement, and the nickname of the bot (*Recording*) for as long as it records.
-* Voice time is limited per server and per day: 30 minutes on a free server, 1 hour on a day with a vote on top.gg, and unlimited on Premium. The counter restarts at midnight UTC. The bot leaves when no human remains.
+* Voice time is limited per server and per day: 1 h 30 on a free server, 3 h on a day with a vote on top.gg, and unlimited on Premium. The counter restarts at midnight UTC. The bot leaves when no human remains.
 
 ## Premium and ages
 
 * Discord requires its users to be at least 13 years old.
-* Buying Premium and cloning a voice are reserved for people aged **18 or over**. You confirm it before you clone a voice.
+* Buying Premium is reserved for people aged **18 or over**. You confirm it when you buy.
 
 ## Your rights
 
