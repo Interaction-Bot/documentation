@@ -71,6 +71,7 @@ The **Settings** tab holds the reading options. Each has a switch, and all the s
 | Read translations aloud | On | **Premium.** On a premium server, the translations made by the bot are read after the original message, with the voice of the server. |
 | Read mentions as words | On | A mention is read "mention <name>" in the language of the server, instead of "@name". |
 | Expand chat abbreviations | On | Abbreviations like *idk*, *lol* or *vc* are read as full words, because the voices do not know them. |
+| Members can choose their voice | On | **Premium.** Members can pick their own voice with `/tts voice`. Without Premium the switch is locked and its value is kept. |
 | Different voice for each member | On | In a `/tts start` session, every member is read with a voice of their own. Off: everybody has the voice of the server. |
 
 **Prefix** (optional): when set, only the messages that start with it are read, and the prefix itself is not read. Leave it empty to read every message.
@@ -115,12 +116,13 @@ See [Voices](../../audio/voices.md#the-voice-catalogue) for the catalogue.
 
 ## Permissions
 
-The **Permissions** tab has two rules. Each one is set to *Everyone* or *Only the chosen roles and members*:
+The **Permissions** tab has three rules. Each one is set to *Everyone* or *Only the chosen roles and members*:
 
 | Rule | Command | Who it allows |
 | --- | --- | --- |
 | **Start and stop** | `/tts start`, `/tts stop` | Who can make the bot join or leave a voice channel for a session. |
 | **Automatic reading** | Messages read in a session | Whose messages are read automatically. |
+| **Choose a voice** | `/tts voice` (Premium) | Who can change the voice used for their messages. |
 
 For *Only the chosen roles and members*, choose roles, or add members by their Discord ID. Members with the *Manage Server* permission are always allowed.
 

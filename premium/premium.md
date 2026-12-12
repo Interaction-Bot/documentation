@@ -51,6 +51,7 @@ A **top.gg vote**, which lasts 24 hours, also gives the 20 Premium voices and ra
 | Feature | Free | Premium |
 | --- | --- | --- |
 | Voices | 2 standard voices | All voices |
+| Each member chooses their own voice (`/tts voice`) | No | Yes |
 | Best text to speech model | No | Yes. Reading aloud uses Google Gemini, a more natural model, in every language. |
 | Voice time per day, shared by reading, transcription and recording | 1 h 30, or 3 h with a top.gg vote | Unlimited |
 | Length of a message read aloud (`/tts say`, `/tts start`, TTS channels) | 60 seconds | Up to 2 minutes |

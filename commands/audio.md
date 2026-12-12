@@ -19,6 +19,7 @@ See [Voice](../audio/voice.md) and [Voices](../audio/voices.md).
 | `/tts say <query> [language] [voice]` | Sends a message in your voice channel. The language is detected when you leave it empty. | Voice time |
 | `/tts start` | Joins your voice channel and reads the messages of this chat aloud. | Voice time |
 | `/tts stop` | Leaves the voice channel, ends the session and cuts the speech in progress. | — |
+| `/tts voice [voice] [reset]` | Chooses the voice that reads your messages. See [Your own voice](../audio/voices.md#your-own-voice-tts-voice-premium). | Premium |
 
 The text to speech rules (which channels are read aloud, and with which voice) are set on the dashboard, see [Text to speech](../website/dashboard/tts-channels.md).
 
