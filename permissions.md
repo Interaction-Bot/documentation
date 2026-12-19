@@ -46,7 +46,7 @@ The dashboard lists, for each feature, the permissions it is missing. Each entry
 The link of the bot asks for the permissions of its features, so that a new server can use all of them from the first day.
 
 * **New servers** get the base link of the website. It contains the permissions of the features above, plus, among others: **View Audit Log** (who did what), **Manage Nicknames**, **Manage Expressions** (emojis and stickers), **Manage Events** (scheduled events), **Send Voice Messages**, **Set Voice Channel Status** (status of a temporary voice channel), **Mute Members**, **Deafen Members**, **Priority Speaker** and **Use Soundboard** (the rights of the owner of a temporary voice channel).
-* **Kick Members, Ban Members, Mention Everyone and Administrator are never in the base link.** The bot asks for them only for the feature that needs them, when you turn that feature on (for example the sanctions *Kick* and *Ban* of the honeypot, or the moderation actions). Without them, those actions say what is missing.
+* **Kick Members and Ban Members are in the base link**, for the sanctions *Kick* and *Ban* of the [honeypot](management/honeypot.md). **Mention Everyone and Administrator are never in it.** You can untick any permission on Discord's authorization screen: the bot then says what is missing for the feature that needs it.
 * **Servers that already have the bot** keep the permissions they granted. For a feature that needs more, the dashboard shows a link that asks only for what that feature needs.
 
 {% hint style="info" %}
